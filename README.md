@@ -125,6 +125,10 @@ Photographs are representative images of wider Ethiopian Orthodox Tewahedo herit
 
 Fonts are self-hosted from Google Fonts under the SIL Open Font License 1.1.
 
+## Site credit
+
+Website powered by **Andarg Worku** — phone `0918883711` (`tel:+251918883711`), email `andargworku8240@gmail.com`. The credit is shown in the footer and configured under `footer` in `app/data/ui.json`.
+
 ## Project structure
 
 ```text

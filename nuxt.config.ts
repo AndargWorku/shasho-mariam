@@ -4,9 +4,9 @@ export default defineNuxtConfig({
   compatibilityDate: '2026-01-01',
   devtools: { enabled: false },
 
-  modules: ['@nuxt/eslint', '@nuxtjs/sitemap'],
+  modules: ['@nuxt/eslint', '@nuxtjs/sitemap', '@nuxtjs/leaflet'],
 
-  css: ['~/assets/css/main.css'],
+  css: ['leaflet/dist/leaflet.css', '~/assets/css/main.css'],
 
   vite: {
     plugins: [tailwindcss()],

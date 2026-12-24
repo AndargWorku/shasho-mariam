@@ -142,12 +142,11 @@ onBeforeUnmount(() => {
 
         <div class="reveal">
           <div class="surface-card overflow-hidden p-2">
-            <iframe
-              :src="church.mapEmbedUrl"
+            <ChurchMap
               :title="t(visit.map.mapTitle)"
-              class="h-[380px] w-full rounded-sm border-0 sm:h-[460px] lg:h-[520px]"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
+              :marker-label="t(church.fullName)"
+              height="380px"
+              class="sm:!h-[460px] lg:!h-[520px]"
             />
             <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-3 text-xs text-cocoa-soft">
               <span>{{ t(church.address) }}</span>

@@ -69,7 +69,12 @@
       "en": "Shasho Mariam Church. All rights reserved.",
       "am": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን። መብቱ በሕግ የተጠበቀ ነው።"
     },
-    "mapLink": { "en": "Open map", "am": "ካርታ ይክፈቱ" }
+    "mapLink": { "en": "Open map", "am": "ካርታ ይክፈቱ" },
+    "poweredBy": { "en": "Powered by", "am": "የተዘጋጀው በ" },
+    "developerName": "Andarg Worku",
+    "developerPhone": "0918883711",
+    "developerPhoneHref": "tel:+251918883711",
+    "developerEmail": "andargworku8240@gmail.com"
   },
   "notFound": {
     "eyebrow": { "en": "Page not found", "am": "ገጹ አልተገኘም" },

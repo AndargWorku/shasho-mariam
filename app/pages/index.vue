@@ -458,12 +458,11 @@ const lightboxIndex = ref<number | null>(null)
 
         <div class="reveal">
           <div class="surface-card overflow-hidden p-2">
-            <iframe
-              :src="church.mapEmbedUrl"
+            <ChurchMap
               :title="`${t(church.fullName)} — ${t(home.visit.addressLabel)}`"
-              class="h-[380px] w-full rounded-sm border-0 sm:h-[440px]"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
+              :marker-label="t(church.fullName)"
+              height="380px"
+              class="sm:!h-[440px]"
             />
             <div class="flex flex-wrap items-center justify-between gap-3 px-3 py-3">
               <p class="flex items-start gap-2 text-xs text-cocoa-soft">

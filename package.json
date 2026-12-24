@@ -13,6 +13,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
+    "@nuxtjs/leaflet": "^1.3.3",
     "@nuxtjs/sitemap": "^9.4.1",
     "lucide-vue-next": "^1.0.0",
     "nuxt": "^4.7.1",

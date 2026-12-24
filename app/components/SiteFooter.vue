@@ -95,6 +95,29 @@ const year = new Date().getFullYear()
           {{ t(ui.footer.credits) }}
         </NuxtLink>
       </div>
+
+      <div class="mt-4 flex flex-col gap-2.5 text-xs text-ivory/50 sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          {{ t(ui.footer.poweredBy) }}
+          <span class="font-semibold text-ivory/70">{{ ui.footer.developerName }}</span>
+        </p>
+        <p class="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <a
+            :href="ui.footer.developerPhoneHref"
+            class="inline-flex items-center gap-1.5 transition-colors hover:text-gold-light"
+          >
+            <AppIcon name="phone" :size="12" />
+            {{ ui.footer.developerPhone }}
+          </a>
+          <a
+            :href="`mailto:${ui.footer.developerEmail}`"
+            class="inline-flex items-center gap-1.5 transition-colors hover:text-gold-light"
+          >
+            <AppIcon name="mail" :size="12" />
+            {{ ui.footer.developerEmail }}
+          </a>
+        </p>
+      </div>
     </div>
   </footer>
 </template>

@@ -5,8 +5,8 @@
       "am": "በዓላትና ክብረ በዓላት"
     },
     "description": {
-      "en": "Explore the feasts that shape the Ethiopian Orthodox year — Timket, Meskel, Gena, Fasika and the feasts of Saint Mary — and how Shasho Mariam Church celebrates them.",
-      "am": "የኢትዮጵያ ኦርቶዶክስን ዓመት የሚቀርጹ በዓላት — ጥምቀት፣ መስቀል፣ ገና፣ ፋሲካና የቅድስት ድንግል ማርያም በዓላት — እና ሻሾ ቅድስት ማርያም ቤተክርስቲያን እንዴት እንደምታከብራቸው ይወቁ።"
+      "en": "Explore the feasts that shape the Ethiopian Orthodox year — Asteryo Mariam, Timket, Meskel, Gena, Fasika and the feasts of Saint Mary — and how Shasho Mariam Church celebrates them.",
+      "am": "የኢትዮጵያ ኦርቶዶክስን ዓመት የሚቀርጹ በዓላት — አስተርእዮ ማርያም፣ ጥምቀት፣ መስቀል፣ ገና፣ ፋሲካና የቅድስት ድንግል ማርያም በዓላት — እና ሻሾ ቅድስት ማርያም ቤተክርስቲያን እንዴት እንደምታከብራቸው ይወቁ።"
     }
   },
   "hero": {
@@ -63,6 +63,49 @@
     "am": "የበዓላት መግለጫዎች ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሰፊ ትምህርት የተወሰዱ ናቸው፤ የአካባቢው ክብረ በዓል የቤተክርስቲያኗን ዓመታዊ ማስታወቂያ ይከተላል።"
   },
   "items": [
+    {
+      "id": "asteryo-mariam",
+      "image": "gallery/entoto-maryam-720.webp",
+      "imageAlt": {
+        "en": "Entoto Maryam Church in Addis Ababa, dedicated to the Virgin Mary.",
+        "am": "በአዲስ አበባ የሚገኘው የእንጦጦ ማርያም ቤተክርስቲያን፣ ለቅድስት ድንግል ማርያም የተሰየመ።"
+      },
+      "imageCredit": {
+        "en": "Entoto Maryam Church, Addis Ababa · Photo: Ninaras · CC BY 4.0",
+        "am": "የእንጦጦ ማርያም ቤተክርስቲያን፣ አዲስ አበባ · ፎቶ፦ Ninaras · CC BY 4.0"
+      },
+      "title": {
+        "en": "Asteryo Mariam — Departure of St. Mary",
+        "am": "አስተርእዮ ማርያም — የእመቤታችን ዕረፍት"
+      },
+      "amharicName": "አስተርእዮ ማርያም",
+      "when": {
+        "en": "21 Tir (29 January; 30 January in leap years)",
+        "am": "21 ጥር (29 ጃንዋሪ፤ በዘመነ ሉዓላዊ ሲሆን 30 ጃንዋሪ)"
+      },
+      "summary": {
+        "en": "The Church remembers the departure of the Mother of God on Tir 21, a feast known as Asteryo — revelation and hope.",
+        "am": "ቤተክርስቲያኗ በጥር 21 የእመቤታችንን ዕረፍት ታስባለች፤ አስተርእዮ ተብሎ የሚከበረው ይህ ቀን የመገለጥና የተስፋ በዓል ነው።"
+      },
+      "description": {
+        "en": "Asteryo Mariam is kept on 21 Tir, within the season of Aster'eyo when the Church celebrates the manifestation of Christ's glory. According to the Synaxarium, the Holy Spirit told the Virgin Mary that her time to depart had come; the apostles gathered around her, and Christ came with the angels to receive her soul. The Church keeps this feast with liturgy, hymns and veneration of the Mother of God.",
+        "am": "አስተርእዮ ማርያም በዘመነ አስተርእዮ — ቤተክርስቲያኗ የክርስቶስን መገለጥ በምታከብርበት ወቅት — ጥር 21 ቀን ይከበራል። እንደ ስንክሳር ትረካ መንፈስ ቅዱስ ለእመቤታችን የመለያያ ጊዜዋ መድረሱን ነገራት፤ ሐዋርያትም በዙሪያዋ ተሰበሰቡ፣ ክርስቶስም ከመላእክት ጋር መጥቶ ነፍሷን ተቀበለ። ቤተክርስቲያኗም ይህን በዓል በቅዳሴ፣ በዝማሬና ለእመቤታችን በሚቀርብ አክብሮት ታከብራለች።"
+      },
+      "customs": {
+        "en": [
+          "Divine Liturgy for the feast",
+          "Hymns and praise of the Virgin Mary",
+          "Veneration of her icon",
+          "Prayer and hope in her intercession"
+        ],
+        "am": [
+          "የበዓሉ ቅዳሴ",
+          "የእመቤታችን ምስጋናና ዝማሬ",
+          "የእመቤታችን ሥዕል አክብሮት",
+          "በአማላጅነቷ ተስፋ የሚደረግበት ጸሎት"
+        ]
+      }
+    },
     {
       "id": "timket",
       "image": "gallery/timkat-procession-720.webp",

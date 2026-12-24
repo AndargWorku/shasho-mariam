@@ -25,7 +25,6 @@
     "lat": 11.2244948,
     "lng": 38.3597003
   },
-  "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=38.349700%2C11.216495%2C38.369700%2C11.232495&layer=mapnik&marker=11.2244948%2C38.3597003",
   "mapUrl": "https://www.openstreetmap.org/?mlat=11.2244948&mlon=38.3597003#map=14/11.22449/38.35970",
   "listingUrl": "https://www.google.com/maps/place?q=place_id:ChIJD2kYtxbLRRYRf9mkNxeOcWU",
   "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=11.2244948,38.3597003"

@@ -20,7 +20,6 @@ export interface ChurchInfo {
   address: Localized
   addressNote: Localized
   coordinates: { lat: number; lng: number }
-  mapEmbedUrl: string
   mapUrl: string
   listingUrl: string
   directionsUrl: string
@@ -370,6 +369,11 @@ export interface UiContent {
     credits: Localized
     rights: Localized
     mapLink: Localized
+    poweredBy: Localized
+    developerName: string
+    developerPhone: string
+    developerPhoneHref: string
+    developerEmail: string
   }
   notFound: {
     eyebrow: Localized
