@@ -5,6 +5,8 @@
   "openMenu": { "en": "Open menu", "am": "ምናሌ ክፈት" },
   "closeMenu": { "en": "Close menu", "am": "ምናሌ ዝጋ" },
   "language": { "en": "Language", "am": "ቋንቋ" },
+  "darkMode": { "en": "Switch to dark mode", "am": "ወደ ጨለማ ሁነታ ቀይር" },
+  "lightMode": { "en": "Switch to light mode", "am": "ወደ ብርሃን ሁነታ ቀይር" },
   "english": "English",
   "amharic": "አማርኛ",
   "backToTop": { "en": "Back to top", "am": "ወደ ላይ ተመለስ" },

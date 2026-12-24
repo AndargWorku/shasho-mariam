@@ -30,10 +30,12 @@ import {
   Maximize2,
   Menu,
   Music,
+  Moon,
   Navigation,
   Phone,
   Quote,
   Sunrise,
+  Sun,
   X,
 } from 'lucide-vue-next'
 
@@ -75,10 +77,12 @@ const icons: Record<string, Component> = {
   'maximize-2': Maximize2,
   'menu': Menu,
   'music': Music,
+  'moon': Moon,
   'navigation': Navigation,
   'phone': Phone,
   'quote': Quote,
   'sunrise': Sunrise,
+  'sun': Sun,
   'x': X,
 }
 </script>

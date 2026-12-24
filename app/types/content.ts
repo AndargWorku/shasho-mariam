@@ -322,6 +322,8 @@ export interface UiContent {
   openMenu: Localized
   closeMenu: Localized
   language: Localized
+  darkMode: Localized
+  lightMode: Localized
   english: string
   amharic: string
   backToTop: Localized

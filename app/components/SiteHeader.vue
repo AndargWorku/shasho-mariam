@@ -2,6 +2,7 @@
 import { church, navigation, ui } from '~/data'
 
 const { locale, t, setLocale } = useLocale()
+const { isDark, toggleTheme } = useTheme()
 const route = useRoute()
 
 const mobileOpen = ref(false)
@@ -79,7 +80,7 @@ onBeforeUnmount(() => {
         class="flex min-w-0 shrink items-center gap-2.5 sm:gap-3"
         :aria-label="t(church.name)"
       >
-        <BrandMark :size="42" class="shrink-0" />
+        <BrandMark :size="42" :tone="isDark ? 'light' : 'color'" class="shrink-0" />
         <span class="flex min-w-0 flex-col leading-none">
           <span
             class="truncate font-display text-[1.45rem] font-semibold tracking-wide text-burgundy sm:text-[1.6rem]"
@@ -122,6 +123,15 @@ onBeforeUnmount(() => {
       </nav>
 
       <div class="flex shrink-0 items-center gap-2">
+        <button
+          type="button"
+          class="flex h-10 w-10 items-center justify-center rounded-sm border border-gold/45 bg-ivory text-burgundy transition-colors hover:bg-gold-pale/50"
+          :aria-label="t(isDark ? ui.lightMode : ui.darkMode)"
+          :title="t(isDark ? ui.lightMode : ui.darkMode)"
+          @click="toggleTheme"
+        >
+          <AppIcon :name="isDark ? 'sun' : 'moon'" :size="18" />
+        </button>
         <div
           class="flex items-center rounded-sm border border-gold/45 bg-ivory p-0.5"
           role="group"

@@ -74,6 +74,30 @@
   --ease-sacred: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-burgundy: #e18b9b;
+  --color-burgundy-dark: #c66a7d;
+  --color-burgundy-deep: #211419;
+  --color-gold: #d7b65f;
+  --color-gold-light: #f0d994;
+  --color-gold-pale: #493d28;
+  --color-gold-dark: #e3c16f;
+  --color-ivory: #171514;
+  --color-ivory-soft: #201c1a;
+  --color-ivory-deep: #2b2521;
+  --color-ivory-dark: #3a302a;
+  --color-cocoa: #f4ede3;
+  --color-cocoa-soft: #d4c8ba;
+  --color-cocoa-muted: #b4a79b;
+  --color-forest: #8ec9a0;
+  --color-forest-dark: #b2dfbd;
+  --color-forest-soft: #203126;
+  --shadow-soft: 0 24px 60px -32px rgb(0 0 0 / 0.55);
+  --shadow-card: 0 16px 40px -24px rgb(0 0 0 / 0.5);
+  --shadow-lift: 0 28px 60px -28px rgb(0 0 0 / 0.65);
+}
+
 html[lang="am"] {
   --font-display: "Noto Serif Ethiopic", "Cormorant Garamond", Georgia, serif;
 }
@@ -282,7 +306,7 @@ html[lang="am"] {
   }
 
   .surface-card {
-    background-color: #fffdf8;
+    background-color: var(--color-ivory);
     border: 1px solid rgb(201 164 76 / 0.26);
     box-shadow: var(--shadow-card);
   }
