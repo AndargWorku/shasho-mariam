@@ -33,21 +33,54 @@ export function usePageSeo(options: SeoOptions) {
 
   const structuredData = computed(() => ({
     '@context': 'https://schema.org',
-    '@type': 'Church',
-    name: t(church.fullName),
-    alternateName: church.amharicName,
-    url: siteUrl,
-    image: imageUrl,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: t(church.address),
-      addressCountry: 'ET',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: church.coordinates.lat,
-      longitude: church.coordinates.lng,
-    },
+    '@graph': [
+      {
+        '@type': 'Church',
+        '@id': `${siteUrl}/#church`,
+        name: church.englishName,
+        alternateName: [church.amharicName, church.fullName.en],
+        url: siteUrl,
+        description: description.value,
+        image: imageUrl,
+        hasMap: church.mapUrl,
+        sameAs: [church.mapUrl, church.listingUrl],
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Shasho, Kebele 36, Simada Woreda',
+          addressRegion: 'Amhara Region',
+          addressCountry: 'ET',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: church.coordinates.lat,
+          longitude: church.coordinates.lng,
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
+        name: church.englishName,
+        inLanguage: ['en', 'am'],
+        publisher: { '@id': `${siteUrl}/#church` },
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: fullTitle.value,
+        description: description.value,
+        inLanguage: locale.value === 'am' ? 'am' : 'en',
+        isPartOf: { '@id': `${siteUrl}/#website` },
+        about: { '@id': `${siteUrl}/#church` },
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+        },
+      },
+    ],
   }))
 
   useHead(() => ({
@@ -62,6 +95,8 @@ export function usePageSeo(options: SeoOptions) {
       { property: 'og:url', content: pageUrl },
       { property: 'og:image', content: imageUrl },
       { property: 'og:image:alt', content: t(church.fullName) },
+      { property: 'og:image:width', content: '1200' },
+      { property: 'og:image:height', content: '630' },
       { property: 'og:site_name', content: t(church.name) },
       { property: 'og:locale', content: locale.value === 'am' ? 'am_ET' : 'en_US' },
       { property: 'og:locale:alternate', content: locale.value === 'am' ? 'en_US' : 'am_ET' },
