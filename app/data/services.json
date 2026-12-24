@@ -44,17 +44,17 @@
     "paragraphs": {
       "en": [
         "The Church's first work is worship: to stand before God on behalf of the world and to receive his grace in the sacraments. From that fountain flow teaching, fellowship and service to those in need.",
-        "Below is an introduction to the main services of parish life. Service times are being confirmed with the church office; please contact the parish before planning your visit."
+        "Below is an introduction to the main services of parish life, together with the Church's usual pattern. Exact local start times follow the parish calendar, so please speak with a priest or the church office before planning your visit."
       ],
       "am": [
         "የቤተክርስቲያኗ የመጀመሪያ ሥራ አምልኮ ነው፤ ማለትም ስለ ዓለሙ በእግዚአብሔር ፊት መቆምና በምሥጢራት ጸጋውን መቀበል። ከዚያ ምንጭ ትምህርት፣ ኅብረትና ለችግረኞች አገልግሎት ይፈሳሉ።",
-        "ከዚህ በታች የቤተክርስቲያኗ ዋና ዋና አገልግሎቶች መግቢያ ቀርቧል። የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ቢሮ ጋር በማረጋገጥ ላይ ናቸው፤ እባክዎ ከመምጣትዎ በፊት ቤተክርስቲያኗን ያግኙ።"
+        "ከዚህ በታች የቤተክርስቲያኗ ዋና ዋና አገልግሎቶች መግቢያ ከቤተክርስቲያኗ የተለመደ ሥርዓት ጋር ቀርቧል። ትክክለኛዎቹ የአካባቢው መነሻ ሰዓታት እንደ ቤተክርስቲያኗ የቀን አቆጣጠር ይሆናሉ፤ ስለዚህ ጉብኝትዎን ከማቀድዎ በፊት ካህኑን ወይም የቤተክርስቲያኗን ቢሮ ያነጋግሩ።"
       ]
     }
   },
   "scheduleNote": {
-    "en": "Service times are being confirmed with the parish. Please check back soon or contact the church office before travelling.",
-    "am": "የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ናቸው። እባክዎ በቅርቡ ተመልሰው ይመልከቱ ወይም ከመንቀሳቀስዎ በፊት የቤተክርስቲያኗን ቢሮ ያግኙ።"
+    "en": "Divine Liturgy is normally celebrated on Sundays and major feast days; daily prayers and classes follow the parish's own timetable. Please confirm local times with the church office before travelling.",
+    "am": "ቅዱስ ቁርባን በተለምዶ እሁድና በታላላቅ በዓላት ይከበራል፤ ዕለታዊ ጸሎቶችና ትምህርቶችም የቤተክርስቲያኗን መርሐ ግብር ይከተላሉ። እባክዎ ከመንቀሳቀስዎ በፊት የአካባቢውን ሰዓታት ከቤተክርስቲያኗ ቢሮ ጋር ያረጋግጡ።"
   },
   "items": [
     {
@@ -69,7 +69,10 @@
         "en": "Celebrated in Ge'ez with solemn prayers, Scripture, chant, incense and the veneration of the tabot. The faithful gather to receive the Body and Blood of Christ and to be sent out in love.",
         "am": "በግዕዝ ቋንቋ በከበረ ጸሎት፣ በመጽሐፍ ቅዱስ ንባብ፣ በዜማ፣ በዕጣንና በታቦት አክብሮት ይከበራል። ምእመናን የክርስቶስን ሥጋና ደም ለመቀበልና በፍቅር ወደ ውጭ ለመላክ ይሰበሰባሉ።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Sundays and major feast days — confirm the local start time",
+        "am": "እሁድና ታላላቅ በዓላት — የአካባቢውን መነሻ ሰዓት ያረጋግጡ"
+      }
     },
     {
       "id": "daily-prayers",
@@ -83,7 +86,10 @@
         "en": "The Church's daily offices of praise, thanksgiving and intercession gather the faithful at the hours of the day and keep the community close to God.",
         "am": "የቤተክርስቲያኗ ዕለታዊ የምስጋና፣ የአመልካችነትና የማማለድ ጸሎቶች ምእመናንን በቀኑ ሰዓታት የሚሰበስቡና ማኅበረሰቡን ከእግዚአብሔር አቅራቢያ የሚያደርጉ ናቸው።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Daily prayer hours — ask the parish for local times",
+        "am": "የዕለታዊ ጸሎት ሰዓታት — የአካባቢውን ሰዓት ከቤተክርስቲያኗ ይጠይቁ"
+      }
     },
     {
       "id": "sunday-school",
@@ -97,7 +103,10 @@
         "en": "Children and young people learn Scripture, Church history, Ge'ez reading, hymns and the teachings of the Tewahedo tradition in a warm, structured setting.",
         "am": "ልጆችና ወጣቶች የመጽሐፍ ቅዱስን ትምህርት፣ የቤተክርስቲያንን ታሪክ፣ የግዕዝን ንባብ፣ ዝማሬዎችንና የተዋሕዶን ወግ በሞቀና በተደራጀ መልኩ ይማራሉ።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Sundays — confirm the local timetable",
+        "am": "እሁድ — የአካባቢውን መርሐ ግብር ያረጋግጡ"
+      }
     },
     {
       "id": "religious-education",
@@ -111,7 +120,10 @@
         "en": "Classes and study circles for adults and older students who wish to understand the faith more deeply — its Scripture, doctrine, worship and history.",
         "am": "እምነቱን — መጽሐፍ ቅዱሱን፣ ትምህርቱን፣ አምልኮቱንና ታሪኩን — በጥልቀት ለመረዳት ለሚፈልጉ ጎልማሶችና ትልቅ ተማሪዎች የሚሰጡ ክፍሎችና የጥናት ክበቦች።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Scheduled classes — ask the parish office",
+        "am": "በመርሐ ግብር የሚሰጡ ክፍሎች — የቤተክርስቲያኗን ቢሮ ይጠይቁ"
+      }
     },
     {
       "id": "zema-choir",
@@ -125,7 +137,10 @@
         "en": "The Church's ancient chant is sung by trained choirs and congregants, accompanied by the kebero drum and tsenatsel sistrum, carrying the prayers of the liturgy.",
         "am": "የቤተክርስቲያኗ ጥንታዊ ዜማ በሰለጠኑ መዘምራንና በምእመናን ይዘመራል፤ በከበሮና በጸናጽል ተጨምሮ የሥነ ሥርዓቱን ጸሎቶች ይሸከማል።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Rehearsals and feast-day chant — ask the parish office",
+        "am": "የልምምድና የበዓል ዝማሬ ሰዓታት — የቤተክርስቲያኗን ቢሮ ይጠይቁ"
+      }
     },
     {
       "id": "pastoral-care",
@@ -139,7 +154,10 @@
         "en": "Prayer, counsel and practical support for the sick, the bereaved, families and anyone in need. Please speak with a priest or the parish office.",
         "am": "ለታመሙ፣ ለሐዘንተኞች፣ ለቤተሰቦችና ችግር ላጋጠማቸው ሁሉ ጸሎት፣ ምክርና ተግባራዊ ድጋፍ። እባክዎ ከካህን ወይም ከቤተክርስቲያኗ ቢሮ ጋር ይነጋገሩ።"
       },
-      "schedule": null
+      "schedule": {
+        "en": "Available on request — speak with a priest",
+        "am": "በጥያቄ ይገኛል — ከካህን ጋር ይነጋገሩ"
+      }
     }
   ],
   "expect": {

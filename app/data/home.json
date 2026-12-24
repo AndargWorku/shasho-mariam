@@ -183,8 +183,8 @@
       "am": "የጸጋን ወቅቶች የሚያመላክቱ በዓላት"
     },
     "lead": {
-      "en": "The Ethiopian Orthodox year turns around great celebrations of Christ and the Mother of God. These four feasts are especially dear to the Church; the parish's local programmes are being confirmed.",
-      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስና በእመቤታችን ታላላቅ በዓላት ይዞራል። ከቤተክርስቲያኗ ከምትወዳቸው በዓላት አራቱ እነዚህ ናቸው፤ የአካባቢያችን የበዓል መርሐ ግብር በማረጋገጥ ላይ ነው።"
+      "en": "The Ethiopian Orthodox year turns around great celebrations of Christ and the Mother of God. These four feasts are especially dear to the Church and are kept by the parish with the wider Tewahedo family.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስና በእመቤታችን ታላላቅ በዓላት ይዞራል። ከቤተክርስቲያኗ ከምትወዳቸው በዓላት አራቱ እነዚህ ናቸው፤ ቤተክርስቲያኗም ከሰፊው የተዋሕዶ ቤተሰብ ጋር ታከብራቸዋለች።"
     }
   },
   "visit": {
@@ -209,12 +209,12 @@
       "am": "ቅዱስ ቁርባን"
     },
     "timesValue": {
-      "en": "Times being confirmed",
-      "am": "ሰዓቱ በማረጋገጥ ላይ ነው"
+      "en": "Sundays & major feasts",
+      "am": "እሁድና ታላላቅ በዓላት"
     },
     "note": {
-      "en": "Service times will be published once confirmed by the parish.",
-      "am": "የአገልግሎት ሰዓቶች በቤተክርስቲያኗ ከተረጋገጡ በኋላ ይታተማሉ።"
+      "en": "Divine Liturgy is normally celebrated on Sundays and major feasts; the local start time follows the parish calendar.",
+      "am": "ቅዱስ ቁርባን በተለምዶ እሁድና በታላላቅ በዓላት ይከበራል፤ የአካባቢው መነሻ ሰዓት እንደ ቤተክርስቲያኗ የቀን አቆጣጠር ነው።"
     }
   }
 }

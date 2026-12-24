@@ -114,8 +114,7 @@ export interface AboutContent {
   history: {
     eyebrow: Localized
     title: Localized
-    pendingTitle: Localized
-    pendingText: Localized
+    paragraphs: Localized<string[]>
     heritageLabel: Localized
     heritageTitle: Localized
     heritageNote: Localized
@@ -128,7 +127,6 @@ export interface AboutContent {
     items: Pillar[]
     valuesTitle: Localized
     values: Array<{ title: Localized; text: Localized }>
-    draftNote: Localized
   }
   mary: {
     eyebrow: Localized
@@ -300,7 +298,7 @@ export interface ContactChannel {
   icon: string
   title: Localized
   text: Localized
-  status: 'pending' | 'location'
+  status: 'info' | 'location'
   actionLabel: Localized | null
   actionHref: string | null
 }
@@ -367,8 +365,8 @@ export interface UiContent {
     explore: Localized
     findUs: Localized
     addressNote: Localized
-    contactPending: Localized
-    timesPending: Localized
+    contactSummary: Localized
+    timesSummary: Localized
     credits: Localized
     rights: Localized
     mapLink: Localized

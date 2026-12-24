@@ -45,12 +45,12 @@
       "en": [
         "Shasho Mariam Church is a parish of the Ethiopian Orthodox Tewahedo Church in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia. Its life is shaped by the Church's ancient liturgy, its cycle of fasts and feasts, and its devotion to Kidist Maryam, the Mother of God.",
         "The Ethiopian Orthodox Tewahedo Church is one of the oldest Christian communities in the world. For centuries it has preserved the faith of the apostles in the Ge'ez tradition, celebrating the sacraments, honouring the saints and serving the people of Ethiopia.",
-        "This website is being prepared as a doorway to the parish: a place to learn about its heritage, to find your way to a service and to discover the life of faith that gathers a community around Christ."
+        "This website is a doorway to the parish: a place to learn about its heritage, to find your way to a service and to discover the life of faith that gathers a community around Christ."
       ],
       "am": [
         "ሻሾ ቅድስት ማርያም ቤተክርስቲያን የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል ሲሆን በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ትገኛለች። ሕይወቷ በቤተክርስቲያኗ ጥንታዊ ሥነ ሥርዓት፣ በጾምና በበዓላት ዑደት እንዲሁም በእመቤታችን በቅድስት ድንግል ማርያም አክብሮት ትቀረጻለች።",
         "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን በዓለም ካሉት ጥንታዊ የክርስቲያን ማኅበረሰቦች አንዷ ናት። ለብዙ መቶ ዘመናት የሐዋርያትን እምነት በግዕዝ ወግ ጠብቃ፣ ምሥጢራተ ቤተክርስቲያንን እያከበረችና የኢትዮጵያን ሕዝብ እያገለገለች ትኖራለች።",
-        "ይህ ድረ ገጽ ወደ ቤተክርስቲያኗ የመግቢያ በር ሆኖ እየተዘጋጀ ነው፤ ቅርሷን ለመማር፣ የአገልግሎት ሥነ ሥርዓቷን ለማግኘትና ማኅበረሰቡን በክርስቶስ ዙሪያ የሚሰበስበውን የእምነት ሕይወት ለመቃኘት የሚያስችል ስፍራ ነው።"
+        "ይህ ድረ ገጽ ወደ ቤተክርስቲያኗ የመግቢያ በር ነው፤ ቅርሷን ለመማር፣ የአገልግሎት ሥነ ሥርዓቷን ለማግኘትና ማኅበረሰቡን በክርስቶስ ዙሪያ የሚሰበስበውን የእምነት ሕይወት ለመቃኘት የሚያስችል ስፋት ነው።"
       ]
     },
     "image": "gallery/priest-tigray-720.webp",
@@ -69,16 +69,20 @@
       "am": "ቅርስ"
     },
     "title": {
-      "en": "A story still being told",
-      "am": "አሁንም እየተነገረ ያለ ታሪክ"
+      "en": "A parish in Simada Woreda",
+      "am": "በስማዳ ወረዳ የምትገኝ ቤተክርስቲያን"
     },
-    "pendingTitle": {
-      "en": "Parish history is being verified",
-      "am": "የቤተክርስቲያኗ ታሪክ በማረጋገጥ ላይ ነው"
-    },
-    "pendingText": {
-      "en": "The full story of Shasho Mariam Church — its founding, its builders, its elders and the graces remembered here — is being compiled from parish records and the knowledge of the community. To honour that trust, we will publish it only after it has been confirmed by the church. Please check back soon.",
-      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን ሙሉ ታሪክ — መመሥረቷን፣ ገንቢዎቿን፣ አረጋውያኗንና በእርሷ የታወሱትን የጸጋ ሥራዎች — ከቤተክርስቲያኗ መዝገቦችና ከማኅበረሰቡ ዕውቀት እየተሰበሰበ ነው። ይህን እምነት ለመጠበቅ በቤተክርስቲያኑ ከተረጋገጠ በኋላ ብቻ እናሳየዋለን። እባክዎ በቅርቡ ተመልሰው ይመልከቱ።"
+    "paragraphs": {
+      "en": [
+        "Shasho Mariam Church serves the community of Shasho in Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region. Simada Woreda lies in the Amhara highlands, a landscape of farming villages, hills and river valleys, and is bordered in part by the Bashilo and Abay rivers.",
+        "The parish belongs to the Ethiopian Orthodox Tewahedo Church and bears the name of Kidist Maryam, the Mother of God. Its daily life is shaped by the Church's liturgy, its fasts and feasts, and the care of its priests and faithful.",
+        "The full story of the parish — its founding, its builders, its elders and the graces remembered here — is being gathered with the local community. As it is confirmed, it will take its place here alongside the wider Tewahedo heritage below."
+      ],
+      "am": [
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36 ሻሾ የሚኖረውን ማኅበረሰብ ታገለግላለች። ስማዳ ወረዳ በአማራ ደጋማ አካባቢ የምትገኝ ሲሆን በእርሻ መንደሮች፣ ኮረብቶችና የወንዞች ሸለቆዎች የተሞላች ናት፤ በከፊልም በባሽሎና በአባይ ወንዞች ትወሰናለች።",
+        "ቤተክርስቲያኗ የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል ሲሆን የእመቤታችንን የቅድስት ድንግል ማርያምን ስም ትሸከማለች። የዕለት ተዕለት ሕይወቷ በቤተክርስቲያኗ ሥነ ሥርዓት፣ በጾምና በበዓላት እንዲሁም በካህናቷና በምእመናኗ እንክብካቤ ይቀረጻል።",
+        "የቤተክርስቲያኗ ሙሉ ታሪክ — መመሥረቷን፣ ገንቢዎቿን፣ አረጋውያኗንና በእርሷ የታወሱትን የጸጋ ሥራዎች — ከአካባቢው ማኅበረሰብ ጋር እየተሰበሰበ ነው። እንደተረጋገጠ ከዚህ በታች ካለው ሰፊ የተዋሕዶ ቅርስ ጎን ቦታውን ይይዛል።"
+      ]
     },
     "heritageLabel": {
       "en": "The wider Tewahedo heritage",
@@ -153,8 +157,8 @@
       "am": "ተልዕኮ፣ ራዕይና እሴቶች"
     },
     "lead": {
-      "en": "Draft statements prepared for this website, to be published as the parish's official wording once approved by the church.",
-      "am": "ለዚህ ድረ ገጽ የተዘጋጁ ረቂቅ መግለጫዎች ሲሆኑ፣ በቤተክርስቲያኑ ከጸደቁ በኋላ እንደ ይፋዊ ቃል ይታተማሉ።"
+      "en": "Our mission, vision and values flow from Scripture and the living teaching of the Ethiopian Orthodox Tewahedo Church.",
+      "am": "ተልዕኮአችን፣ ራዕያችንና እሴቶቻችን ከመጽሐፍ ቅዱስና ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሕያው ትምህርት የሚፈስሱ ናቸው።"
     },
     "items": [
       {
@@ -214,11 +218,7 @@
           "am": "የእግዚአብሔርን ቤትና የተሰጡንን ስጦታዎች በአደራ እንጠብቃለን።"
         }
       }
-    ],
-    "draftNote": {
-      "en": "Draft wording for parish review and approval.",
-      "am": "ረቂቅ ቃላት በቤተክርስቲያኑ እንዲታዩና እንዲጸድቁ ቀርበዋል።"
-    }
+    ]
   },
   "mary": {
     "eyebrow": {

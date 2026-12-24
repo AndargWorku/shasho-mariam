@@ -4,15 +4,15 @@ A static, bilingual (English / Amharic), accessible informational website for **
 
 Built with Nuxt 4, Vue 3, TypeScript and Tailwind CSS. All content lives in local JSON files under `app/data/`, and the site is deployed as plain static files.
 
-## Important: confirmed and pending content
+## Important: confirmed and general content
 
 The church location is:
 
 **Shasho Mariam, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia**
 
-The map pin uses coordinates `11.2244948, 38.3597003` from the public Google Maps listing (`ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church`); local road names, entrances and transport advice are still being confirmed.
+The map pin uses coordinates `11.2244948, 38.3597003` from the public Google Maps listing (`ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church`). Local road names and entrance details are not yet published and are marked as to be confirmed locally.
 
-Everything else specific to the parish — service times, phone, email, social media, local history, landmarks, local feast programmes and approved recordings — is **intentionally marked as pending confirmation** and must not be invented.
+Parish-specific phone, email, social links, exact service times, local history, local feast programmes and approved recordings are not publicly available and have **not** been invented. The site uses general Ethiopian Orthodox Tewahedo Church practice (for example, Sunday and major-feast Divine Liturgy) and clearly tells visitors to confirm local times and contacts before travelling. Add the real details when the parish supplies them.
 
 The wider Ethiopian Orthodox Tewahedo Church background copy (history context, feasts, teachings and worship customs) is general heritage material. It is not an official statement from the parish or the Church, and the Amharic copy has not been reviewed by a native Amharic or Church reviewer. Both should be reviewed before launch.
 
@@ -21,14 +21,14 @@ The wider Ethiopian Orthodox Tewahedo Church background copy (history context, f
 | Route | Page |
 | --- | --- |
 | `/` | Home: hero, welcome, pillars, explore cards, feasts preview, quick info |
-| `/about` | About: wider heritage, parish history placeholder, mission, St Mary |
+| `/about` | About: wider heritage, parish context, mission, St Mary |
 | `/services` | Services: worship, liturgy, sacraments, what to expect |
 | `/events` | Feasts and celebrations: Timkat, Meskel, Genna, Fasika, Marian feasts |
 | `/teachings` | Teachings listing |
 | `/teachings/[slug]` | Teaching article (generated from `teachings.json`) |
 | `/gallery` | Gallery with category filters and keyboard-accessible lightbox |
 | `/visit` | Visit Us: address, map, directions, etiquette |
-| `/contact` | Contact channels (pending placeholders) and FAQ |
+| `/contact` | Contact channels and FAQ |
 | `/credits` | Photo credits, licences and typefaces (excluded from sitemap) |
 
 Generated extras: `/robots.txt`, `/sitemap.xml`, `404.html`, `200.html`.
@@ -95,10 +95,10 @@ The photo automatically appears in the gallery, lightbox and credits page. Use a
 
 Hero and other large images live in `public/images/`. Referencing a path ending in `-720.webp` in a `PageHero` will automatically use the `-1440.webp` version where available (see `app/utils/media.ts`).
 
-### Replacing pending parish details
+### Replacing general or unconfirmed parish details
 
-- Service times: `services.json` (`items[].schedule`), `home.json` (`visit.timesValue`) and `visit.json` cards.
-- Phone, email and social links: `contact.json` `channels` and `visit.json` cards. Change `status` to `location` or update the placeholder text and set `actionLabel` / `actionHref`.
+- Service times: `services.json` (`items[].schedule`, `scheduleNote`), `home.json` (`visit.timesValue`, `visit.note`), `events.json` (`dateNote`) and `visit.json` cards.
+- Phone, email and social links: `contact.json` `channels` and `visit.json` cards. Update the text and set `status` to `location` and `actionLabel` / `actionHref` when a live link exists.
 - Map pin, local directions and travel advice: update `church.json` coordinates/links and the travel wording in `visit.json` once the parish confirms them.
 - Recordings: no approved audio was supplied, so no audio player is included yet. Add an audio field to `TeachingArticle` in `app/types/content.ts` and render it in `app/pages/teachings/[slug].vue` once recordings are approved.
 

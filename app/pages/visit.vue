@@ -50,17 +50,9 @@ onBeforeUnmount(() => {
           :key="card.id"
           class="surface-card flex h-full flex-col p-6"
         >
-          <div class="flex items-center justify-between gap-3">
-            <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gold/45 bg-gold-pale/50 text-burgundy">
-              <AppIcon :name="card.icon" :size="20" />
-            </span>
-            <span
-              v-if="card.id === 'times' || card.id === 'contact'"
-              class="rounded-full border border-cocoa/15 bg-ivory px-2.5 py-1 text-[10px] font-semibold text-cocoa-muted"
-            >
-              {{ t(ui.pendingConfirmation) }}
-            </span>
-          </div>
+          <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gold/45 bg-gold-pale/50 text-burgundy">
+            <AppIcon :name="card.icon" :size="20" />
+          </span>
           <h2 class="mt-4 font-display text-xl leading-tight font-semibold text-cocoa">
             {{ t(card.title) }}
           </h2>

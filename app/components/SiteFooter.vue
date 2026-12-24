@@ -64,11 +64,11 @@ const year = new Date().getFullYear()
             </p>
             <p class="flex gap-3">
               <AppIcon name="clock" :size="17" class="mt-0.5 shrink-0 text-gold" />
-              <span class="text-ivory/75">{{ t(ui.footer.timesPending) }}</span>
+              <span class="text-ivory/75">{{ t(ui.footer.timesSummary) }}</span>
             </p>
             <p class="flex gap-3">
-              <AppIcon name="mail" :size="17" class="mt-0.5 shrink-0 text-gold" />
-              <span class="text-ivory/75">{{ t(ui.footer.contactPending) }}</span>
+              <AppIcon name="info" :size="17" class="mt-0.5 shrink-0 text-gold" />
+              <span class="text-ivory/75">{{ t(ui.footer.contactSummary) }}</span>
             </p>
           </address>
           <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">

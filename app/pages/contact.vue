@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { contact, ui } from '~/data'
 
-const { locale, t } = useLocale()
+const { t } = useLocale()
 
 usePageSeo({
   title: contact.seo.title,
@@ -45,12 +45,10 @@ usePageSeo({
                 <AppIcon :name="channel.icon" :size="22" />
               </span>
               <span
-                class="rounded-full border px-2.5 py-1 text-[10px] font-semibold"
-                :class="channel.status === 'location'
-                  ? 'border-forest/30 bg-forest-soft text-forest-dark'
-                  : 'border-gold/50 bg-gold-pale/40 text-gold-dark'"
+                v-if="channel.status === 'location'"
+                class="rounded-full border border-forest/30 bg-forest-soft px-2.5 py-1 text-[10px] font-semibold text-forest-dark"
               >
-                {{ channel.status === 'location' ? t(ui.footer.mapLink) : t(ui.pendingConfirmation) }}
+                {{ t(ui.footer.mapLink) }}
               </span>
             </div>
 
@@ -61,9 +59,8 @@ usePageSeo({
               {{ t(channel.text) }}
             </p>
 
-            <div class="mt-5 border-t border-gold/25 pt-4">
+            <div v-if="channel.actionLabel && channel.actionHref" class="mt-5 border-t border-gold/25 pt-4">
               <a
-                v-if="channel.actionLabel && channel.actionHref"
                 :href="channel.actionHref"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -72,13 +69,6 @@ usePageSeo({
                 {{ t(channel.actionLabel) }}
                 <AppIcon name="external-link" :size="12" />
               </a>
-              <span
-                v-else
-                class="text-xs text-cocoa-muted"
-                :class="locale === 'am' ? 'text-sm' : 'uppercase tracking-[0.14em]'"
-              >
-                {{ t(ui.pendingConfirmation) }}
-              </span>
             </div>
           </article>
         </div>

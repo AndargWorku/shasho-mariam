@@ -19,8 +19,8 @@
       "am": "በዓላትና ክብረ በዓላት"
     },
     "lead": {
-      "en": "The Ethiopian Orthodox year is a journey through the life of Christ, his Mother and the saints. These are some of the celebrations that shape the parish's year; local dates and programmes are being confirmed with the church.",
-      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስ፣ በእናቱና በቅዱሳን ሕይወት የሚያልፍ ጉዞ ነው። እነዚህ የቤተክርስቲያኗን ዓመት የሚቀርጹ ከበዓላት መካከል ናቸው፤ የአካባቢያችን ቀኖችና መርሐ ግብሮች ከቤተክርስቲያኑ ጋር በማረጋገጥ ላይ ናቸው።"
+      "en": "The Ethiopian Orthodox year is a journey through the life of Christ, his Mother and the saints. These are some of the celebrations that shape the parish's year.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስ፣ በእናቱና በቅዱሳን ሕይወት የሚያልፍ ጉዞ ነው። እነዚህ የቤተክርስቲያኗን ዓመት የሚቀርጹ ከበዓላት መካከል ናቸው።"
     },
     "image": "gallery/timkat-procession-720.webp",
     "imageAlt": {
@@ -49,18 +49,18 @@
       "en": [
         "The Church's calendar is a living catechism. Beginning with the birth of Christ at Gena, it moves through his baptism at Timket, his public ministry and miracles, his Passion and Resurrection at Fasika, and the gift of the Holy Spirit at Peraklitos — the feast of Pentecost.",
         "Woven through the year are the fasts that train the body and soul, the weekly rhythm of Sunday worship, and the feasts of the Mother of God and the saints. Two celebrations are especially beloved in Ethiopia: Epiphany (Timket) and the Finding of the True Cross (Meskel).",
-        "Each parish keeps these feasts with its own customs — processions, shared meals, songs and acts of charity. Details of how Shasho Mariam Church celebrates them will be published once confirmed by the church."
+        "Each parish keeps these feasts with its own customs — processions, shared meals, songs and acts of charity. Shasho Mariam Church shares in this wider observance, and local details are announced by the parish each year."
       ],
       "am": [
         "የቤተክርስቲያኗ የቀን አቆጣጠር ሕያው የእምነት ትምህርት ነው። በገና ከክርስቶስ ልደት ጀምሮ በጥምቀት ወደ ተጠመቀበት፣ በዓምና አገልግሎቱና ተአምራቱ፣ በፋሲካ በስቃዩና በትንሣኤው እንዲሁም በጰራቅሊጦስ — በጰንጠቆስጤ በዓል — በመንፈስ ቅዱስ ስጦታ ያልፋል።",
         "በዓመቱ ውስጥ ሰውነትንና ነፍስን የሚያሠለጥኑ ጾማት፣ የሰንበት አምልኮ ሳምንታዊ ሥርዓት፣ የእመቤታችን የቅድስት ድንግል ማርያምና የቅዱሳን በዓላት ተሳስረው ይገኛሉ። በኢትዮጵያ በተለይ የሚወደዱ ሁለት በዓላት አሉ፦ ጥምቀትና መስቀል።",
-        "እያንዳንዱ ቤተክርስቲያን እነዚህን በዓላት በራሱ ልማዶች — ሰልፍ፣ የጋራ ምግብ፣ ዝማሬና የበጎ አድራጎት ሥራዎች — ያከብራል። ሻሾ ቅድስት ማርያም ቤተክርስቲያን እነዚህን እንዴት እንደምታከብር የሚገልጹ ዝርዝሮች በቤተክርስቲያኑ ከተረጋገጡ በኋላ ይታተማሉ።"
+        "እያንዳንዱ ቤተክርስቲያን እነዚህን በዓላት በራሱ ልማዶች — ሰልፍ፣ የጋራ ምግብ፣ ዝማሬና የበጎ አድራጎት ሥራዎች — ያከብራል። ሻሾ ቅድስት ማርያም ቤተክርስቲያንም በዚህ ሰፊ ክብረ በዓል ትካፈላለች፤ የአካባቢው ዝርዝር በየዓመቱ በቤተክርስቲያኗ ይነገራል።"
       ]
     }
   },
   "cardsNote": {
-    "en": "Feast descriptions come from the wider teaching of the Ethiopian Orthodox Tewahedo Church. Parish-specific programmes are pending confirmation.",
-    "am": "የበዓላት መግለጫዎች ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሰፊ ትምህርት የተወሰዱ ናቸው። የቤተክርስቲያኗ ልዩ መርሐ ግብር በማረጋገጥ ላይ ነው።"
+    "en": "Feast descriptions come from the wider teaching of the Ethiopian Orthodox Tewahedo Church; local celebrations follow the parish's annual announcements.",
+    "am": "የበዓላት መግለጫዎች ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሰፊ ትምህርት የተወሰዱ ናቸው፤ የአካባቢው ክብረ በዓል የቤተክርስቲያኗን ዓመታዊ ማስታወቂያ ይከተላል።"
   },
   "items": [
     {

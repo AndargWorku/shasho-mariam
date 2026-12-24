@@ -56,13 +56,13 @@
       "en": "Map pin based on the public Google Maps listing for Shasho St. Maryam Church.",
       "am": "የካርታው መለያ ለሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው።"
     },
-    "contactPending": {
-      "en": "Phone and email are being confirmed.",
-      "am": "ስልክና ኢሜይል በማረጋገጥ ላይ ናቸው።"
+    "contactSummary": {
+      "en": "Visit in person or use the public map listing.",
+      "am": "በአካል ይጎብኙ ወይም የካርታውን ሕዝባዊ መዝገብ ይጠቀሙ።"
     },
-    "timesPending": {
-      "en": "Service times are being confirmed.",
-      "am": "የአገልግሎት ሰዓቶች በማረጋገጥ ላይ ናቸው።"
+    "timesSummary": {
+      "en": "Divine Liturgy: Sundays and major feasts.",
+      "am": "ቅዱስ ቁርባን፦ እሁድና ታላላቅ በዓላት።"
     },
     "credits": { "en": "Photo credits & licences", "am": "የፎቶ ክሬዲቶችና ፈቃዶች" },
     "rights": {

@@ -5,8 +5,8 @@
       "am": "አግኙን"
     },
     "description": {
-      "en": "How to get in touch with Shasho Mariam Church in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia. Direct contact details are pending confirmation; the public map listing and quick answers are available now.",
-      "am": "በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ከሚገኘው ሻሾ ቅድስት ማርያም ቤተክርስቲያን ጋር እንዴት እንደሚገናኙ። ቀጥተኛ የመገኛ መረጃ በማረጋገጥ ላይ ነው፤ የካርታው ሕዝባዊ መዝገብና አጭር መልሶች አሁን ይገኛሉ።"
+      "en": "How to get in touch with Shasho Mariam Church in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia. Find the public map listing, directions, visiting guidance and quick answers.",
+      "am": "በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ከሚገኘው ሻሾ ቅድስት ማርያም ቤተክርስቲያን ጋር እንዴት እንደሚገናኙ። የካርታውን ሕዝባዊ መዝገብ፣ አቅጣጫዎችን፣ የጉብኝት መመሪያና አጭር መልሶችን ይመልከቱ።"
     }
   },
   "hero": {
@@ -33,8 +33,8 @@
     }
   },
   "intro": {
-    "en": "Direct contact details for the parish — phone, email and social media — are being confirmed and are not yet published. In the meantime, the public map listing and the guidance below are the best ways to reach us.",
-    "am": "የቤተክርስቲያኗ ቀጥተኛ የመገኛ መረጃ — ስልክ፣ ኢሜይልና ማኅበራዊ ሚዲያ — በማረጋገጥ ላይ ሲሆን እስካሁን አልታተመም። በነዚህ ጊዜያት የካርታው ሕዝባዊ መዝገብና ከታች ያለው መመሪያ እኛን ለማግኘት የተሻሉ መንገዶች ናቸው።"
+    "en": "Phone, email and social links for the parish are not yet published. Until they are, you can reach the church through the public Google Maps listing, by visiting in person, or by speaking with a priest at the church.",
+    "am": "የቤተክርስቲያኗ ስልክ፣ ኢሜይልና የማኅበራዊ ሚዲያ አገናኞች እስካሁን አልታተሙም። እስከዚያም ቤተክርስቲያኗን በGoogle Maps ሕዝባዊ መዝገብ፣ በአካል በመጎብኘት ወይም በቤተክርስቲያኗ ካህንን በማነጋገር ማግኘት ይችላሉ።"
   },
   "channels": [
     {
@@ -42,10 +42,10 @@
       "icon": "phone",
       "title": { "en": "Phone", "am": "ስልክ" },
       "text": {
-        "en": "Not yet published — awaiting confirmation from the parish.",
-        "am": "እስካሁን አልታተመም — ከቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+        "en": "Phone details are not yet published. For now, please visit the church in person or use the public map listing.",
+        "am": "የስልክ ዝርዝሩ እስካሁን አልታተመም። ለጊዜው እባክዎ ቤተክርስቲያኗን በአካል ይጎብኙ ወይም የካርታውን ሕዝባዊ መዝገብ ይጠቀሙ።"
       },
-      "status": "pending",
+      "status": "info",
       "actionLabel": null,
       "actionHref": null
     },
@@ -54,10 +54,10 @@
       "icon": "mail",
       "title": { "en": "Email", "am": "ኢሜይል" },
       "text": {
-        "en": "Not yet published — awaiting confirmation from the parish.",
-        "am": "እስካሁን አልታተመም — ከቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+        "en": "Email is not yet published. Please use the public map listing or visit the church in person.",
+        "am": "ኢሜይሉ እስካሁን አልታተመም። እባክዎ የካርታውን ሕዝባዊ መዝገብ ይጠቀሙ ወይም ቤተክርስቲያኗን በአካል ይጎብኙ።"
       },
-      "status": "pending",
+      "status": "info",
       "actionLabel": null,
       "actionHref": null
     },
@@ -78,10 +78,10 @@
       "icon": "globe",
       "title": { "en": "Social media", "am": "ማኅበራዊ ሚዲያ" },
       "text": {
-        "en": "Links to the parish's social pages have not yet been published.",
-        "am": "የቤተክርስቲያኗ የማኅበራዊ ሚዲያ ገጾች አገናኞች እስካሁን አልታተሙም።"
+        "en": "No official social media links are published yet. Please check back later or visit the church in person.",
+        "am": "ኦፊሴላዊ የማኅበራዊ ሚዲያ አገናኞች እስካሁን አልታተሙም። እባክዎ በኋላ ተመልሰው ይመልከቱ ወይም ቤተክርስቲያኗን በአካል ይጎብኙ።"
       },
-      "status": "pending",
+      "status": "info",
       "actionLabel": null,
       "actionHref": null
     },
@@ -90,10 +90,10 @@
       "icon": "heart-handshake",
       "title": { "en": "Pastoral care", "am": "የነፍስ እረኝነት" },
       "text": {
-        "en": "For prayer, counsel or urgent pastoral needs, please speak with a priest at the church. Contact arrangements will be published once confirmed.",
-        "am": "ለጸሎት፣ ለምክር ወይም አስቸኳይ የእረኝነት ፍላጎቶች እባክዎ በቤተክርስቲያኗ ያሉትን ካህን ያነጋግሩ። የመገናኛ ዝግጅቶች ከተረጋገጡ በኋላ ይታተማሉ።"
+        "en": "For prayer, counsel or urgent pastoral needs, please speak with a priest at the church. In an emergency, ask a family member or neighbour to contact the parish on your behalf.",
+        "am": "ለጸሎት፣ ለምክር ወይም አስቸኳይ የእረኝነት ፍላጎቶች እባክዎ በቤተክርስቲያኗ ያሉትን ካህን ያነጋግሩ። በአስቸኳይ ጊዜ የቤተሰብ አባል ወይም ጎረቤት በምትክዎ ቤተክርስቲያኗን እንዲያገኝ ያድርጉ።"
       },
-      "status": "pending",
+      "status": "info",
       "actionLabel": null,
       "actionHref": null
     }
@@ -118,8 +118,8 @@
           "am": "የአገልግሎቶች ሰዓት ስንት ነው?"
         },
         "answer": {
-          "en": "Service times for Shasho Mariam Church are being confirmed with the parish. They will be published here as soon as they are available.",
-          "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ናቸው። እንደተገኙም ወዲያውኑ በዚህ ገጽ ይታተማሉ።"
+          "en": "Divine Liturgy is normally celebrated on Sundays and major feast days. The local start time follows the parish's calendar; please confirm it before travelling.",
+          "am": "ቅዱስ ቁርባን በተለምዶ እሁድና በታላላቅ በዓላት ይከበራል። የአካባቢው መነሻ ሰዓት እንደ ቤተክርስቲያኗ የቀን አቆጣጠር ይሆናል፤ እባክዎ ከመንቀሳቀስዎ በፊት ያረጋግጡ።"
         }
       },
       {

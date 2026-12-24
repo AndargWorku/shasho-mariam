@@ -49,10 +49,10 @@
       "id": "times",
       "icon": "clock",
       "title": { "en": "Divine Liturgy", "am": "ቅዱስ ቁርባን" },
-      "value": { "en": "Times being confirmed", "am": "ሰዓቱ በማረጋገጥ ላይ ነው" },
+      "value": { "en": "Sundays & major feasts", "am": "እሁድና ታላላቅ በዓላት" },
       "note": {
-        "en": "Please contact the parish before travelling.",
-        "am": "እባክዎ ከመንቀሳቀስዎ በፊት ቤተክርስቲያኗን ያግኙ።"
+        "en": "The local start time follows the parish calendar — please confirm before travelling.",
+        "am": "የአካባቢው መነሻ ሰዓት እንደ ቤተክርስቲያኗ የቀን አቆጣጠር ነው — ከመንቀሳቀስዎ በፊት ያረጋግጡ።"
       },
       "actionLabel": null,
       "actionHref": null
@@ -60,14 +60,14 @@
     {
       "id": "contact",
       "icon": "phone",
-      "title": { "en": "Phone & email", "am": "ስልክና ኢሜይል" },
-      "value": { "en": "Not yet published", "am": "እስካሁን አልታተመም" },
+      "title": { "en": "Contact & listing", "am": "መገኛና ሕዝባዊ መዝገብ" },
+      "value": { "en": "Visit in person or use the public listing", "am": "በአካል ይጎብኙ ወይም ሕዝባዊውን መዝገብ ይጠቀሙ" },
       "note": {
-        "en": "Contact details will be added once confirmed by the parish.",
-        "am": "የመገኛ መረጃ በቤተክርስቲያኑ ከተረጋገጠ በኋላ ይታከላል።"
+        "en": "Phone and email will be added once the parish confirms them.",
+        "am": "ስልክና ኢሜይል ቤተክርስቲያኗ ካረጋገጠች በኋላ ይታከላሉ።"
       },
-      "actionLabel": null,
-      "actionHref": null
+      "actionLabel": { "en": "Open Google Maps listing", "am": "የGoogle Maps መዝገብ ይክፈቱ" },
+      "actionHref": "https://www.google.com/maps/place?q=place_id:ChIJD2kYtxbLRRYRf9mkNxeOcWU"
     },
     {
       "id": "directions",
@@ -127,12 +127,12 @@
     },
     "paragraphs": {
       "en": [
-        "The church is in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region. The map uses the coordinates from the public Google Maps listing; local road names, entrances and transport advice are being confirmed.",
-        "If you are planning a first visit, please contact the church office in advance. Once parish directions are available, they will be added here."
+        "The church is in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region. Simada Woreda lies in the Amhara highlands and is bordered in part by the Bashilo and Abay rivers. The map above uses the coordinates from the public Google Maps listing.",
+        "For a first visit, use the Google Maps directions link, travel in daylight, and ask locally for “Shasho St. Maryam Church” or “ሻሾ ቅድስት ማርያም ቤተክርስቲያን”. Please confirm the local service time with the parish before setting out."
       ],
       "am": [
-        "ቤተክርስቲያኗ በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ትገኛለች። ካርታው የGoogle Maps ሕዝባዊ መዝገብ መጋጠሚያዎችን ይጠቀማል፤ የአካባቢው የመንገድ ስሞች፣ የመግቢያ ቦታዎችና የትራንስፖርት ምክሮች በማረጋገጥ ላይ ናቸው።",
-        "የመጀመሪያ ጉብኝት እያቀዱ ከሆነ እባክዎ አስቀድመው የቤተክርስቲያኗን ቢሮ ያግኙ። የቤተክርስቲያኗ አቅጣጫ ሲገኝ እዚህ ይታከላል።"
+        "ቤተክርስቲያኗ በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ትገኛለች። ስማዳ ወረዳ በአማራ ደጋማ አካባቢ የምትገኝ ሲሆን በከፊል በባሽሎና በአባይ ወንዞች ትወሰናለች። ከላይ ያለው ካርታ የGoogle Maps ሕዝባዊ መዝገብ መጋጠሚያዎችን ይጠቀማል።",
+        "ለመጀመሪያ ጉብኝት የGoogle Maps የአቅጣጫ አገናኙን ይጠቀሙ፣ በቀን ብርሃን ይጓዙ፣ በአካባቢውም “Shasho St. Maryam Church” ወይም “ሻሾ ቅድስት ማርያም ቤተክርስቲያን” ብለው ይጠይቁ። ከመነሣትዎ በፊት እባክዎ የአካባቢውን የአገልግሎት ሰዓት ከቤተክርስቲያኗ ጋር ያረጋግጡ።"
       ]
     },
     "landmarksTitle": {
@@ -140,8 +140,8 @@
       "am": "መለያ ምልክቶችና መግቢያዎች"
     },
     "landmarksText": {
-      "en": "A landmark guide for Shasho Mariam Church in Simada Woreda is being prepared with the community. Until it is published, please use the coordinates and contact the parish if you need help finding the church.",
-      "am": "በስማዳ ወረዳ ለሚገኘው የሻሾ ቅድስት ማርያም ቤተክርስቲያን የመለያ ምልክት መመሪያ ከማኅበረሰቡ ጋር እየተዘጋጀ ነው። እስኪታተም ድረስ እባክዎ መጋጠሚያዎቹን ይጠቀሙ፤ ቤተክርስቲያኗን ለማግኘት እርዳታ ከፈለጉ ቤተክርስቲያኗን ያግኙ።"
+      "en": "Use the public map pin (11.2244948, 38.3597003) and ask for Shasho Mariam Church in Kebele 36. Local road names and entrance details are best confirmed with the parish or with people in the community on arrival.",
+      "am": "የሕዝባዊውን የካርታ መለያ (11.2244948, 38.3597003) ይጠቀሙና በቀበሌ 36 የሚገኘውን የሻሾ ቅድስት ማርያም ቤተክርስቲያንን ይጠይቁ። የአካባቢው የመንገድ ስሞችና የመግቢያ ዝርዝሮች ከቤተክርስቲያኗ ወይም በደረሱ ጊዜ ከአካባቢው ሰዎች ጋር ቢረጋገጡ ይሻላል።"
     }
   },
   "etiquette": {

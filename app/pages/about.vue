@@ -60,12 +60,10 @@ usePageSeo({
       <div class="mx-auto max-w-6xl px-6 sm:px-8">
         <div class="reveal">
           <SectionHeading :eyebrow="about.history.eyebrow" :title="about.history.title" />
-          <div class="mt-7 max-w-4xl">
-            <InfoNote
-              :title="about.history.pendingTitle"
-              :text="about.history.pendingText"
-              icon="info"
-            />
+          <div class="mt-6 max-w-4xl space-y-4 text-[1.02rem] leading-relaxed text-cocoa-soft">
+            <p v-for="(paragraph, index) in t(about.history.paragraphs)" :key="index">
+              {{ paragraph }}
+            </p>
           </div>
         </div>
 
@@ -161,9 +159,6 @@ usePageSeo({
           </div>
         </div>
 
-        <div class="reveal mt-8 max-w-3xl">
-          <InfoNote :text="about.mission.draftNote" icon="info" />
-        </div>
       </div>
     </section>
 
