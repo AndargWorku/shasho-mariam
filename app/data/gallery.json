@@ -1,0 +1,346 @@
+{
+  "seo": {
+    "title": {
+      "en": "Gallery",
+      "am": "ምስሎች"
+    },
+    "description": {
+      "en": "A gallery of feasts, worship, sacred art and landscapes of the Ethiopian Orthodox Tewahedo Church, with full photo credits and licences.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን በዓላት፣ አምልኮ፣ ቅርስ ጥበብና መልክዓ ምድር የሚያሳይ ምስሎች ስብስብ፣ ከሙሉ የፎቶ ክሬዲትና ፈቃድ መረጃ ጋር።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Gallery",
+      "am": "ምስሎች"
+    },
+    "title": {
+      "en": "Sacred moments, carried in light",
+      "am": "በብርሃን የተሸከሙ ቅዱስ ጊዜያት"
+    },
+    "lead": {
+      "en": "A window into the feasts, worship, art and landscapes of the Ethiopian Orthodox Tewahedo Church. These photographs represent our wider heritage while images of Shasho Mariam itself are being gathered.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን በዓላት፣ አምልኮ፣ ጥበብና መልክዓ ምድር የሚያሳይ መስኮት። እነዚህ ፎቶግራፎች ሰፊውን ቅርሳችንን ይወክላሉ፤ የሻሾ ቅድስት ማርያም ቤተክርስቲያን ምስሎችም እየተሰበሰቡ ነው።"
+    },
+    "image": "gallery/timkat-dance-1440.webp",
+    "imageAlt": {
+      "en": "Orthodox priests in ceremonial robes dancing during the Timkat procession.",
+      "am": "በጥምቀት ሰልፍ ወቅት በሥነ ሥርዓት ልብስ የሚደንሱ ኦርቶዶክስ ካህናት።"
+    },
+    "imageCredit": {
+      "en": "Photo: Jean Rebiffé · CC BY 4.0",
+      "am": "ፎቶ፦ Jean Rebiffé · CC BY 4.0"
+    }
+  },
+  "note": {
+    "en": "Photographs show the wider heritage and worship of the Ethiopian Orthodox Tewahedo Church. They are representative images, not photographs of Shasho Mariam Church itself, unless noted.",
+    "am": "ምስሎቹ የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን ሰፊ ቅርስና አምልኮ ያሳያሉ። ካልተጠቀሰ በቀር የሻሾ ቅድስት ማርያም ቤተክርስቲያን ራሷ ፎቶግራፎች አይደሉም።"
+  },
+  "creditsCta": {
+    "en": "View photo credits and licences",
+    "am": "የፎቶ ክሬዲቶችንና ፈቃዶችን ይመልከቱ"
+  },
+  "categories": [
+    { "id": "all", "label": { "en": "All", "am": "ሁሉም" } },
+    { "id": "feasts", "label": { "en": "Feasts", "am": "በዓላት" } },
+    { "id": "worship", "label": { "en": "Worship", "am": "አምልኮ" } },
+    { "id": "heritage", "label": { "en": "Heritage & art", "am": "ቅርስና ጥበብ" } },
+    { "id": "places", "label": { "en": "Places", "am": "ስፍራዎች" } }
+  ],
+  "items": [
+    {
+      "slug": "timkat-dance",
+      "category": "feasts",
+      "title": { "en": "Priests dancing for Timkat", "am": "በጥምቀት በዓል የሚደንሱ ካህናት" },
+      "caption": {
+        "en": "Priests of Saint Mary church dance before the tabot during Timkat in Addis Ababa.",
+        "am": "የቅድስት ማርያም ቤተክርስቲያን ካህናት በአዲስ አበባ በጥምቀት ወቅት ከታቦቱ ፊት ሲደንሱ።"
+      },
+      "alt": {
+        "en": "Orthodox priests in ceremonial robes dancing during the Timkat procession.",
+        "am": "በጥምቀት ሰልፍ ወቅት በሥነ ሥርዓት ልብስ የሚደንሱ ኦርቶዶክስ ካህናት።"
+      },
+      "width": 720,
+      "height": 405,
+      "credit": {
+        "author": "Jean Rebiffé",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_-_Priests_dancing_for_Timkat.jpg"
+      }
+    },
+    {
+      "slug": "timkat-procession",
+      "category": "feasts",
+      "title": { "en": "Carrying the tabot at Timket", "am": "በጥምቀት ታቦቱን መሸከም" },
+      "caption": {
+        "en": "A priest carries the tabot under a ceremonial umbrella during Timkat in Gondar.",
+        "am": "ካህን በጎንደር በጥምቀት ወቅት ታቦቱን በሥነ ሥርዓት ጃንጥላ ሥር ይዞ።"
+      },
+      "alt": {
+        "en": "A priest holds the tabot under an ornate umbrella during the Timket ceremony.",
+        "am": "በጥምቀት ሥነ ሥርዓት ወቅት ካህን ታቦቱን በጌጥ ጃንጥላ ሥር ይዞ።"
+      },
+      "width": 720,
+      "height": 480,
+      "credit": {
+        "author": "Jialiang Gao (peace-on-earth.org)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timket_Ceremony_Gondar_Ethio.jpg"
+      }
+    },
+    {
+      "slug": "timkat-pilgrims",
+      "category": "feasts",
+      "title": { "en": "Pilgrims at Timket", "am": "በጥምቀት የሚገኙ ምእመናን" },
+      "caption": {
+        "en": "A congregation gathers in white shawls for the Timket celebration.",
+        "am": "ምእመናን በነጭ ሽማ ተጎናጽፈው ለጥምቀት በዓል ይሰበሰባሉ።"
+      },
+      "alt": {
+        "en": "Crowd of worshippers in white shawls at the Timket celebration.",
+        "am": "በጥምቀት በዓል ላይ ነጭ ሽማ የተጎናጸፉ ብዙ ምእመናን።"
+      },
+      "width": 720,
+      "height": 405,
+      "credit": {
+        "author": "Khajitdadddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_Timket_Celebration.jpg"
+      }
+    },
+    {
+      "slug": "meskel-demera",
+      "category": "feasts",
+      "title": { "en": "The Demera bonfire", "am": "የደመራ እሳት" },
+      "caption": {
+        "en": "A tall Demera is prepared and lit for the feast of Meskel.",
+        "am": "ለመስቀል በዓል ረጅም ደመራ ተደምርሮ ይቀጣጠላል።"
+      },
+      "alt": {
+        "en": "Tall Demera bonfire prepared for the Meskel celebration.",
+        "am": "ለመስቀል በዓል የተዘጋጀ ረጅም ደመራ።"
+      },
+      "width": 720,
+      "height": 405,
+      "credit": {
+        "author": "Khajitdadddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meskel_Damera_Celebration.jpg"
+      }
+    },
+    {
+      "slug": "meskel-square",
+      "category": "feasts",
+      "title": { "en": "Meskel in the city square", "am": "በከተማው አደባባይ መስቀል" },
+      "caption": {
+        "en": "Crowds gather around the Meskel bonfire in Addis Ababa.",
+        "am": "በአዲስ አበባ ብዙ ሰዎች በመስቀል ደመራው ዙሪያ ይሰበሰባሉ።"
+      },
+      "alt": {
+        "en": "Crowds gathered around a large Demera bonfire in Addis Ababa.",
+        "am": "በአዲስ አበባ በታላቅ ደመራ ዙሪያ የተሰበሰቡ ሰዎች።"
+      },
+      "width": 720,
+      "height": 405,
+      "credit": {
+        "author": "DanielGirmaTsige",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meskel_Celebration_Addis.jpg"
+      }
+    },
+    {
+      "slug": "entoto-maryam",
+      "category": "places",
+      "title": { "en": "Entoto Maryam Church", "am": "የእንጦጦ ማርያም ቤተክርስቲያን" },
+      "caption": {
+        "en": "The Maryam Church on the Entoto mountains above Addis Ababa, dedicated to the Mother of God.",
+        "am": "ከአዲስ አበባ በላይ በእንጦጦ ተራሮች ላይ የምትገኘው ለእመቤታችን የተሰየመችው የማርያም ቤተክርስቲያን።"
+      },
+      "alt": {
+        "en": "Stone walls and round thatched roof of Entoto Maryam Church.",
+        "am": "የእንጦጦ ማርያም ቤተክርስቲያን የድንጋይ ግድግዳና ክብ የሆነ የሸንኮላ ጣሪያ።"
+      },
+      "width": 720,
+      "height": 480,
+      "credit": {
+        "author": "Ninaras",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entoto_Maryam_Church_in_Addis_Ababa.jpg"
+      }
+    },
+    {
+      "slug": "debre-damo",
+      "category": "places",
+      "title": { "en": "Debre Damo Monastery", "am": "የደብረ ዳሞ ገዳም" },
+      "caption": {
+        "en": "The ancient monastery of Debre Damo in Tigray, one of the Church's oldest monastic foundations.",
+        "am": "በትግራይ የሚገኘው ጥንታዊው የደብረ ዳሞ ገዳም፣ ከቤተክርስቲያኗ እጅግ ጥንታዊ የገዳማዊ መሠረቶች አንዱ።"
+      },
+      "alt": {
+        "en": "The flat-topped mountain and monastery buildings of Debre Damo in Tigray.",
+        "am": "በትግራይ የሚገኘው ጫፉ ለም ያለው የደብረ ዳሞ ተራራና የገዳሙ ሕንፃዎች።"
+      },
+      "width": 720,
+      "height": 480,
+      "credit": {
+        "author": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Debre_Damo_monastery_(2017).jpg"
+      }
+    },
+    {
+      "slug": "debre-maryam-interior",
+      "category": "worship",
+      "title": { "en": "Interior of Debre Maryam", "am": "የደብረ ማርያም የውስጥ ክፍል" },
+      "caption": {
+        "en": "The painted interior of Debre Maryam near Bahir Dar, where sacred art surrounds the congregation.",
+        "am": "በባሕር ዳር አቅራቢያ የሚገኘው የደብረ ማርያም ቤተክርስቲያን ውስጠኛ ክፍል፣ ቅዱስ ጥበብ ምእመናንን ከቦታው ሁሉ የሚከብብበት።"
+      },
+      "alt": {
+        "en": "Colourful painted walls and ceilings inside Debre Maryam church.",
+        "am": "በደብረ ማርያም ቤተክርስቲያን ውስጥ ባለቀለም የተሳሉ ግድግዳዎችና ጣሪያዎች።"
+      },
+      "width": 720,
+      "height": 540,
+      "credit": {
+        "author": "Adam Jones",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Debre_Maryam_(Church)_-_Near_Bahir_Dar_-_Ethiopia_-_02_(8680672716).jpg"
+      }
+    },
+    {
+      "slug": "mary-triptych",
+      "category": "heritage",
+      "title": { "en": "Triptych icon of the Virgin Mary", "am": "የቅድስት ድንግል ማርያም ሦስት ክፍል ሥዕል" },
+      "caption": {
+        "en": "An Ethiopian triptych icon showing the Virgin and Child with saints and angels, held by the Detroit Institute of Arts.",
+        "am": "ቅድስት ድንግል ማርያምንና ሕፃኑን ከቅዱሳንና ከመላእክት ጋር የሚያሳይ የኢትዮጵያ ሦስት ክፍል ሥዕል፣ በDetroit Institute of Arts የተጠበቀ።"
+      },
+      "alt": {
+        "en": "Ethiopian triptych icon of the Virgin Mary and Christ Child with saints and angels.",
+        "am": "ቅድስት ድንግል ማርያምንና ሕፃኑን ከቅዱሳንና ከመላእክት ጋር የሚያሳይ የኢትዮጵያ ሦስት ክፍል ሥዕል።"
+      },
+      "width": 720,
+      "height": 595,
+      "credit": {
+        "author": "Ethiopian artist (unknown) · Detroit Institute of Arts",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://www.dia.org/art/collection/object/triptych-icon-virgin-mary-93859"
+      }
+    },
+    {
+      "slug": "monk",
+      "category": "worship",
+      "title": { "en": "A monk of Lake Tana", "am": "የጣና ሐይቅ መነኩሴ" },
+      "caption": {
+        "en": "An Ethiopian Orthodox monk in traditional robes near Lake Tana.",
+        "am": "በጣና ሐይቅ አቅራቢያ ባህላዊ ልብስ የለበሰ የኢትዮጵያ ኦርቶዶክስ መነኩሴ።"
+      },
+      "alt": {
+        "en": "An Ethiopian Orthodox monk wearing a white turban and dark robes.",
+        "am": "ነጭ ጥምጥምና ጥቁር ልብስ የለበሰ የኢትዮጵያ ኦርቶዶክስ መነኩሴ።"
+      },
+      "width": 720,
+      "height": 1084,
+      "credit": {
+        "author": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_Orthodox_Monk_(7555821582).jpg"
+      }
+    },
+    {
+      "slug": "liturgy-worshippers",
+      "category": "worship",
+      "title": { "en": "During the Divine Liturgy", "am": "በቅዱስ ቁርባን ወቅት" },
+      "caption": {
+        "en": "Men worshipping at the Divine Liturgy in the Ethiopian Orthodox tradition.",
+        "am": "በኢትዮጵያ ኦርቶዶክስ ወግ መሠረት በቅዱስ ቁርባን ላይ የሚያመልኩ ወንዶች።"
+      },
+      "alt": {
+        "en": "Men in white shawls standing in prayer during the Divine Liturgy.",
+        "am": "በቅዱስ ቁርባን ወቅት በነጭ ሽማ ተጎናጽፈው በጸሎት የቆሙ ወንዶች።"
+      },
+      "width": 720,
+      "height": 480,
+      "credit": {
+        "author": "Solomon.abt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liturgy_Men.jpg"
+      }
+    },
+    {
+      "slug": "liturgical-drums",
+      "category": "heritage",
+      "title": { "en": "Liturgical drums (kebero)", "am": "የአምልኮ ከበሮዎች" },
+      "caption": {
+        "en": "A collection of kebero drums kept at the Monastery of Na'akuto La'ab near Lalibela.",
+        "am": "በላሊበላ አቅራቢያ በሚገኘው በናዓኩቶ ለአብ ገዳም የተጠበቀ የከበሮ ስብስብ።"
+      },
+      "alt": {
+        "en": "A collection of traditional kebero drums and liturgical instruments.",
+        "am": "የባህላዊ ከበሮዎችና የአምልኮ መሣሪያዎች ስብስብ።"
+      },
+      "width": 720,
+      "height": 438,
+      "credit": {
+        "author": "A. Davey",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Collection_of_Ethiopian_Liturgical_Drums_(3424574812).jpg"
+      }
+    },
+    {
+      "slug": "gheralta-cross",
+      "category": "places",
+      "title": { "en": "A cross above Gheralta", "am": "በገርሃልታ ላይ የሚቆመ መስቀል" },
+      "caption": {
+        "en": "An ornate metal cross above a church roof in the Gheralta mountains of Tigray.",
+        "am": "በትግራይ የገርሃልታ ተራሮች ላይ ከቤተክርስቲያን ጣሪያ በላይ የሚቆም ጌጥ የብረት መስቀል።"
+      },
+      "alt": {
+        "en": "Ornate cross with white and orange finials mounted above a church roof overlooking green highlands.",
+        "am": "አረንጓዴ ደጋማ መሬትን ከሚመለከት የቤተክርስቲያን ጣሪያ በላይ ነጭና ብርቱካናማ ጌጦች ያሉት የብረት መስቀል።"
+      },
+      "width": 720,
+      "height": 862,
+      "credit": {
+        "author": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_Roof,_Gheralta_(6191843808).jpg"
+      }
+    },
+    {
+      "slug": "priest-tigray",
+      "category": "worship",
+      "title": { "en": "A priest of Tigray", "am": "የትግራይ ካህን" },
+      "caption": {
+        "en": "An Ethiopian Orthodox priest holding a hand cross, photographed in Tigray.",
+        "am": "የእጅ መስቀል ይዞ በትግራይ የተነሳ የኢትዮጵያ ኦርቶዶክስ ካህን።"
+      },
+      "alt": {
+        "en": "An Ethiopian Orthodox priest in a white turban and dark robe holding a hand cross.",
+        "am": "ነጭ ጥምጥምና ጥቁር ልብስ የለበሰ የእጅ መስቀል ይዞ የቆመ የኢትዮጵያ ኦርቶዶክስ ካህን።"
+      },
+      "width": 720,
+      "height": 1078,
+      "credit": {
+        "author": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_Orthodox_Priest,_Tigray_(9740361094).jpg"
+      }
+    }
+  ]
+}

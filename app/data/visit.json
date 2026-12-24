@@ -1,0 +1,195 @@
+{
+  "seo": {
+    "title": {
+      "en": "Visit Us",
+      "am": "ይጎብኙን"
+    },
+    "description": {
+      "en": "Plan your visit to Shasho Mariam Church in Kebele 36, Ethiopia. Find our provisional map location, learn what to expect and prepare for a respectful first visit.",
+      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን በኢትዮጵያ ቀበሌ 36 ጉብኝትዎን ያቅዱ። ጊዜያዊውን የካርታ ቦታ ያግኙ፣ የሚጠበቀውን ይወቁና ለአክባሪ የመጀመሪያ ጉብኝት ይዘጋጁ።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Visit Us",
+      "am": "ይጎብኙን"
+    },
+    "title": {
+      "en": "Come and see for yourself",
+      "am": "በገዛ ዓይንዎ ይመልከቱ"
+    },
+    "lead": {
+      "en": "Everything you need for a peaceful, respectful first visit — where to find us, what to expect and how to prepare.",
+      "am": "ለሰላማዊና አክባሪ የመጀመሪያ ጉብኝት የሚያስፈልግዎ ሁሉ — የምንገኝበትን ቦታ፣ የሚጠበቀውንና እንዴት እንደሚዘጋጁ።"
+    },
+    "image": "gallery/entoto-maryam-1440.webp",
+    "imageAlt": {
+      "en": "Entoto Maryam Church in Addis Ababa, a round stone church with a thatched roof.",
+      "am": "በአዲስ አበባ የሚገኘው የእንጦጦ ማርያም ቤተክርስቲያን፣ ክብ የድንጋይ ግድግዳና የሸንኮላ ጣሪያ ያለው።"
+    },
+    "imageCredit": {
+      "en": "Entoto Maryam Church, Addis Ababa · Photo: Ninaras · CC BY 4.0",
+      "am": "የእንጦጦ ማርያም ቤተክርስቲያን፣ አዲስ አበባ · ፎቶ፦ Ninaras · CC BY 4.0"
+    }
+  },
+  "cards": [
+    {
+      "id": "address",
+      "icon": "map-pin",
+      "title": { "en": "Address", "am": "አድራሻ" },
+      "value": { "en": "Kebele 36, Ethiopia", "am": "ቀበሌ 36፣ ኢትዮጵያ" },
+      "note": {
+        "en": "From the public Google Maps listing; awaiting confirmation from the parish.",
+        "am": "ከGoogle Maps ሕዝባዊ መዝገብ የተወሰደ፤ በቤተክርስቲያኑ እስኪረጋገጥ ይቀራል።"
+      },
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "times",
+      "icon": "clock",
+      "title": { "en": "Divine Liturgy", "am": "ቅዱስ ቁርባን" },
+      "value": { "en": "Times being confirmed", "am": "ሰዓቱ በማረጋገጥ ላይ ነው" },
+      "note": {
+        "en": "Please contact the parish before travelling.",
+        "am": "እባክዎ ከመንቀሳቀስዎ በፊት ቤተክርስቲያኗን ያግኙ።"
+      },
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "contact",
+      "icon": "phone",
+      "title": { "en": "Phone & email", "am": "ስልክና ኢሜይል" },
+      "value": { "en": "Not yet published", "am": "እስካሁን አልታተመም" },
+      "note": {
+        "en": "Contact details will be added once confirmed by the parish.",
+        "am": "የመገኛ መረጃ በቤተክርስቲያኑ ከተረጋገጠ በኋላ ይታከላል።"
+      },
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "directions",
+      "icon": "navigation",
+      "title": { "en": "Directions", "am": "አቅጣጫ" },
+      "value": { "en": "Open in maps", "am": "በካርታ ይክፈቱ" },
+      "note": null,
+      "actionLabel": { "en": "Get directions", "am": "አቅጣጫ ያግኙ" },
+      "actionHref": "https://www.google.com/maps/dir/?api=1&destination=11.2244948,38.3597003"
+    }
+  ],
+  "map": {
+    "eyebrow": {
+      "en": "Find us",
+      "am": "እኛን ያግኙ"
+    },
+    "title": {
+      "en": "Location and map",
+      "am": "ቦታና ካርታ"
+    },
+    "paragraphs": {
+      "en": [
+        "Shasho Mariam Church is listed at Kebele 36, Ethiopia, on the public Google Maps listing for ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church.",
+        "The map below uses the listing's coordinates. Because local place names and boundaries are still being verified with the parish, please treat the location as provisional and confirm before travelling."
+      ],
+      "am": [
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን በኢትዮጵያ ቀበሌ 36 እንደምትገኝ በGoogle Maps ሕዝባዊ መዝገብ ላይ ተመዝግባለች።",
+        "ከታች ያለው ካርታ የመዝገቡን መጋጠሚያዎች ይጠቀማል። የአካባቢው ስሞችና ወሰኖች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ስለሆኑ ቦታውን ጊዜያዊ አድርገው ያስቡና ከመንቀሳቀስዎ በፊት ያረጋግጡ።"
+      ]
+    },
+    "coordinatesLabel": { "en": "Coordinates", "am": "መጋጠሚያዎች" },
+    "copyLabel": { "en": "Copy coordinates", "am": "መጋጠሚያዎችን ይቅዱ" },
+    "copiedLabel": { "en": "Copied", "am": "ተቀድቷል" },
+    "openMapLabel": { "en": "Open in OpenStreetMap", "am": "በOpenStreetMap ይክፈቱ" },
+    "directionsLabel": { "en": "Directions in Google Maps", "am": "በGoogle Maps አቅጣጫ" },
+    "listingNote": {
+      "en": "Listing: Google Maps place ID ChIJD2kYtxbLRRYRf9mkNxeOcWU",
+      "am": "መዝገብ፦ Google Maps place ID ChIJD2kYtxbLRRYRf9mkNxeOcWU"
+    },
+    "mapTitle": {
+      "en": "Map showing the approximate location of Shasho Mariam Church",
+      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያንን ግምታዊ ቦታ የሚያሳይ ካርታ"
+    },
+    "osmLabel": {
+      "en": "© OpenStreetMap contributors",
+      "am": "© የOpenStreetMap አስተዋጽኦ አድራጊዎች"
+    }
+  },
+  "travelling": {
+    "eyebrow": {
+      "en": "Before you travel",
+      "am": "ከመንቀሳቀስዎ በፊት"
+    },
+    "title": {
+      "en": "Confirming the way",
+      "am": "መንገዱን ማረጋገጥ"
+    },
+    "paragraphs": {
+      "en": [
+        "The coordinates on this page come from a public listing and have not yet been checked on the ground by the parish. Local road names, entrances and transport advice are being confirmed.",
+        "If you are planning a first visit, please contact the church office in advance. Once parish directions are available, they will replace this note."
+      ],
+      "am": [
+        "በዚህ ገጽ ላይ ያሉት መጋጠሚያዎች ከሕዝባዊ መዝገብ የተወሰዱ ሲሆኑ በቤተክርስቲያኗ በመሬት ላይ ገና አልተረጋገጡም። የአካባቢው የመንገድ ስሞች፣ የመግቢያ ቦታዎችና የትራንስፖርት ምክሮች በማረጋገጥ ላይ ናቸው።",
+        "የመጀመሪያ ጉብኝት እያቀዱ ከሆነ እባክዎ አስቀድመው የቤተክርስቲያኗን ቢሮ ያግኙ። የቤተክርስቲያኗ አቅጣጫ ሲገኝ ይህን ማስታወሻ ይተካል።"
+      ]
+    },
+    "landmarksTitle": {
+      "en": "Landmarks and entrances",
+      "am": "መለያ ምልክቶችና መግቢያዎች"
+    },
+    "landmarksText": {
+      "en": "A landmark guide for Shasho Mariam Church is being prepared with the community. Until it is published, please use the coordinates and contact the parish if you need help finding the church.",
+      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን የመለያ ምልክት መመሪያ ከማኅበረሰቡ ጋር እየተዘጋጀ ነው። እስኪታተም ድረስ እባክዎ መጋጠሚያዎቹን ይጠቀሙ፤ ቤተክርስቲያኗን ለማግኘት እርዳታ ከፈለጉ ቤተክርስቲያኗን ያግኙ።"
+    }
+  },
+  "etiquette": {
+    "eyebrow": {
+      "en": "When you arrive",
+      "am": "ሲደርሱ"
+    },
+    "title": {
+      "en": "A respectful first visit",
+      "am": "አክባሪ የመጀመሪያ ጉብኝት"
+    },
+    "lead": {
+      "en": "Customs can differ from parish to parish. These gentle guidelines will help you feel at home.",
+      "am": "ልማዶች ከቤተክርስቲያን ቤተክርስቲያን ሊለያዩ ይችላሉ። እነዚህ ገር መመሪያዎች በቤትዎ እንዲሰማዎት ይረዳዎታል።"
+    },
+    "tips": [
+      {
+        "title": { "en": "Dress modestly", "am": "በአክብሮት ይልበሱ" },
+        "text": {
+          "en": "Wear clean, modest clothing; many women cover their heads with a light shawl (netela).",
+          "am": "ንጹሕና አክባሪ ልብስ ይልበሱ፤ ብዙ ሴቶች ቀላል ነጠላ በራሳቸው ላይ ያደርጋሉ።"
+        }
+      },
+      {
+        "title": { "en": "Remove your shoes", "am": "ጫማዎን ያውልቁ" },
+        "text": {
+          "en": "Worshippers customarily remove their shoes at the entrance.",
+          "am": "ምእመናን በተለምዶ በመግቢያው ጫማቸውን ያወልቃሉ።"
+        }
+      },
+      {
+        "title": { "en": "Keep a quiet spirit", "am": "ፀጥታን ይጠብቁ" },
+        "text": {
+          "en": "Silence your phone, move calmly and avoid photographing people at prayer.",
+          "am": "ስልክዎን ዝም ያድርጉ፣ በፀጥታ ይንቀሳቀሱ፤ በጸሎት ላይ ያሉ ሰዎችን ከመፎቶ ማንሳት ይቆጠቡ።"
+        }
+      },
+      {
+        "title": { "en": "Stay for a blessing", "am": "ለቡራኬ ይቆዩ" },
+        "text": {
+          "en": "Guests may stand toward the back and observe. At the end of the liturgy, you are welcome to ask a priest for a blessing.",
+          "am": "እንግዶች ከኋላ ቆመው ማስተዋል ይችላሉ። ቅዳሴው ሲጠናቀቅ ካህኑን ቡራኬ መጠየቅ ይችላሉ።"
+        }
+      }
+    ],
+    "note": {
+      "en": "If you are unsure about anything, ask a priest or an usher — they will be glad to help.",
+      "am": "በማንኛውም ነገር እርግጠኛ ካልሆኑ ካህኑን ወይም አስተናጋጁን ይጠይቁ — በደስታ ይረዳዎታል።"
+    }
+  }
+}

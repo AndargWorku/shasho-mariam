@@ -1,0 +1,88 @@
+{
+  "skipToContent": { "en": "Skip to content", "am": "ወደ ዋናው ይዘት ዝለል" },
+  "primaryNav": { "en": "Primary navigation", "am": "ዋና ምናሌ" },
+  "menu": { "en": "Menu", "am": "ምናሌ" },
+  "openMenu": { "en": "Open menu", "am": "ምናሌ ክፈት" },
+  "closeMenu": { "en": "Close menu", "am": "ምናሌ ዝጋ" },
+  "language": { "en": "Language", "am": "ቋንቋ" },
+  "english": "English",
+  "amharic": "አማርኛ",
+  "backToTop": { "en": "Back to top", "am": "ወደ ላይ ተመለስ" },
+  "learnMore": { "en": "Learn more", "am": "የበለጠ ይወቁ" },
+  "readMore": { "en": "Read more", "am": "የበለጠ ያንብቡ" },
+  "readArticle": { "en": "Read article", "am": "ጽሑፉን ያንብቡ" },
+  "viewAll": { "en": "View all", "am": "ሁሉንም ይመልከቱ" },
+  "viewAllEvents": { "en": "Explore the feasts", "am": "በዓላቱን ይቃኙ" },
+  "viewAllTeachings": { "en": "Browse all teachings", "am": "ሁሉንም ትምህርቶች ይመልከቱ" },
+  "viewGallery": { "en": "View the gallery", "am": "ምስሎቹን ይመልከቱ" },
+  "planVisit": { "en": "Plan your visit", "am": "ጉብኝትዎን ያቅዱ" },
+  "exploreFaith": { "en": "Explore the faith", "am": "እምነቱን ይቃኙ" },
+  "contactUs": { "en": "Contact us", "am": "አግኙን" },
+  "getDirections": { "en": "Get directions", "am": "አቅጣጫ ያግኙ" },
+  "pendingConfirmation": { "en": "Pending confirmation", "am": "በማረጋገጥ ላይ" },
+  "allWelcome": { "en": "All are welcome", "am": "ሁሉም ተቀባይ ነው" },
+  "quickInfo": { "en": "Parish information", "am": "የቤተክርስቲያን መረጃ" },
+  "minRead": { "en": "min read", "am": "ደቂቃ ንባብ" },
+  "backToTeachings": { "en": "All teachings", "am": "ሁሉም ትምህርቶች" },
+  "relatedTeachings": { "en": "Continue reading", "am": "ቀጥለው ያንብቡ" },
+  "customsLabel": { "en": "Customs & traditions", "am": "ልማዶችና ወጎች" },
+  "cta": {
+    "eyebrow": { "en": "You are welcome", "am": "እንኳን በሰላም መጡ" },
+    "title": { "en": "Come and worship with us", "am": "ኑና አብረን እናምልክ" },
+    "text": {
+      "en": "Whether you are visiting for the first time or returning home, there is a place for you in this parish. Let us help you plan your visit.",
+      "am": "ለመጀመሪያ ጊዜ ቢጎበኙም ወይም ወደ ቤትዎ ቢመለሱም፣ በዚህች ቤተክርስቲያን የእርስዎ ቦታ አለ። ጉብኝትዎን እንዲያቅዱ እንርዳዎታለን።"
+    }
+  },
+  "gallery": {
+    "openImage": { "en": "View image", "am": "ምስሉን ይመልከቱ" },
+    "viewerLabel": { "en": "Image viewer", "am": "የምስል መመልከቻ" },
+    "close": { "en": "Close image viewer", "am": "የምስል መመልከቻውን ዝጋ" },
+    "previous": { "en": "Previous image", "am": "ቀዳሚ ምስል" },
+    "next": { "en": "Next image", "am": "ቀጣይ ምስል" },
+    "photo": { "en": "Photo", "am": "ፎቶ" },
+    "licence": { "en": "Licence", "am": "ፈቃድ" },
+    "source": { "en": "Source", "am": "ምንጭ" },
+    "creditLabel": { "en": "Photo credit", "am": "የፎቶ ክሬዲት" }
+  },
+  "footer": {
+    "description": {
+      "en": "A parish of the Ethiopian Orthodox Tewahedo Church in Kebele 36, Ethiopia — a place of prayer, heritage and welcome.",
+      "am": "በኢትዮጵያ ቀበሌ 36 የሚገኘች የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል — የጸሎት፣ የቅርስና የእንግዳ ተቀባይነት ስፍራ።"
+    },
+    "explore": { "en": "Explore", "am": "ያስሱ" },
+    "findUs": { "en": "Find us", "am": "እኛን ያግኙ" },
+    "addressNote": {
+      "en": "Address from the public listing; awaiting parish confirmation.",
+      "am": "አድራሻው ከሕዝባዊ መዝገብ የተወሰደ፤ በቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+    },
+    "contactPending": {
+      "en": "Phone and email are being confirmed.",
+      "am": "ስልክና ኢሜይል በማረጋገጥ ላይ ናቸው።"
+    },
+    "timesPending": {
+      "en": "Service times are being confirmed.",
+      "am": "የአገልግሎት ሰዓቶች በማረጋገጥ ላይ ናቸው።"
+    },
+    "credits": { "en": "Photo credits & licences", "am": "የፎቶ ክሬዲቶችና ፈቃዶች" },
+    "rights": {
+      "en": "Shasho Mariam Church. All rights reserved.",
+      "am": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን። መብቱ በሕግ የተጠበቀ ነው።"
+    },
+    "mapLink": { "en": "Open map", "am": "ካርታ ይክፈቱ" }
+  },
+  "notFound": {
+    "eyebrow": { "en": "Page not found", "am": "ገጹ አልተገኘም" },
+    "title": { "en": "This path leads nowhere", "am": "ይህ መንገድ ወደ ምንም አይደርስም" },
+    "text": {
+      "en": "The page you are looking for may have moved or never existed. Let us guide you back to the church.",
+      "am": "የሚፈልጉት ገጽ ተዛውሮ ሊሆን ወይም ያልኖረ ሊሆን ይችላል። ወደ ቤተክርስቲያኗ እንዲመለሱ እናድርግ።"
+    },
+    "home": { "en": "Return home", "am": "ወደ መነሻ ተመለስ" },
+    "otherTitle": { "en": "Something went wrong", "am": "የተሳሳተ ነገር ተከስቷል" },
+    "otherText": {
+      "en": "Please try again, or return to the home page.",
+      "am": "እባክዎ እንደገና ይሞክሩ ወይም ወደ መነሻ ገጽ ይመለሱ።"
+    }
+  }
+}

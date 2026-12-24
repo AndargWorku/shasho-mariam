@@ -1,0 +1,167 @@
+{
+  "seo": {
+    "title": {
+      "en": "Contact",
+      "am": "አግኙን"
+    },
+    "description": {
+      "en": "How to get in touch with Shasho Mariam Church in Kebele 36, Ethiopia. Direct contact details are pending confirmation; the public map listing and quick answers are available now.",
+      "am": "በኢትዮጵያ ቀበሌ 36 ከሚገኘው ሻሾ ቅድስት ማርያም ቤተክርስቲያን ጋር እንዴት እንደሚገናኙ። ቀጥተኛ የመገኛ መረጃ በማረጋገጥ ላይ ነው፤ የካርታው ሕዝባዊ መዝገብና አጭር መልሶች አሁን ይገኛሉ።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Contact",
+      "am": "አግኙን"
+    },
+    "title": {
+      "en": "We would love to hear from you",
+      "am": "ከእርስዎ መስማት እንወዳለን"
+    },
+    "lead": {
+      "en": "Whether you are planning a visit, seeking pastoral care or have a question about the faith, here is how to get in touch.",
+      "am": "ጉብኝት እያቀዱ ይሁን፣ የነፍስ እረኝነት እየፈለጉ ይሁን ወይም ስለ እምነቱ ጥያቄ ካለዎት፣ እንዴት እንደሚያገኙን እነሆ።"
+    },
+    "image": "gallery/debre-maryam-interior-1440.webp",
+    "imageAlt": {
+      "en": "The painted interior of Debre Maryam church near Bahir Dar.",
+      "am": "በባሕር ዳር አቅራቢያ የሚገኘው የደብረ ማርያም ቤተክርስቲያን ባለቀለም የውስጥ ክፍል።"
+    },
+    "imageCredit": {
+      "en": "Debre Maryam, near Bahir Dar · Photo: Adam Jones · CC BY-SA 2.0",
+      "am": "ደብረ ማርያም፣ ባሕር ዳር አቅራቢያ · ፎቶ፦ Adam Jones · CC BY-SA 2.0"
+    }
+  },
+  "intro": {
+    "en": "Direct contact details for the parish — phone, email and social media — are being confirmed and are not yet published. In the meantime, the public map listing and the guidance below are the best ways to reach us.",
+    "am": "የቤተክርስቲያኗ ቀጥተኛ የመገኛ መረጃ — ስልክ፣ ኢሜይልና ማኅበራዊ ሚዲያ — በማረጋገጥ ላይ ሲሆን እስካሁን አልታተመም። በነዚህ ጊዜያት የካርታው ሕዝባዊ መዝገብና ከታች ያለው መመሪያ እኛን ለማግኘት የተሻሉ መንገዶች ናቸው።"
+  },
+  "channels": [
+    {
+      "id": "phone",
+      "icon": "phone",
+      "title": { "en": "Phone", "am": "ስልክ" },
+      "text": {
+        "en": "Not yet published — awaiting confirmation from the parish.",
+        "am": "እስካሁን አልታተመም — ከቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+      },
+      "status": "pending",
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "email",
+      "icon": "mail",
+      "title": { "en": "Email", "am": "ኢሜይል" },
+      "text": {
+        "en": "Not yet published — awaiting confirmation from the parish.",
+        "am": "እስካሁን አልታተመም — ከቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+      },
+      "status": "pending",
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "location",
+      "icon": "map-pin",
+      "title": { "en": "Location", "am": "ቦታ" },
+      "text": {
+        "en": "Kebele 36, Ethiopia — view the public Google Maps listing.",
+        "am": "ቀበሌ 36፣ ኢትዮጵያ — የGoogle Maps ሕዝባዊ መዝገቡን ይመልከቱ።"
+      },
+      "status": "location",
+      "actionLabel": { "en": "Open Google Maps listing", "am": "የGoogle Maps መዝገብ ይክፈቱ" },
+      "actionHref": "https://www.google.com/maps/place?q=place_id:ChIJD2kYtxbLRRYRf9mkNxeOcWU"
+    },
+    {
+      "id": "social",
+      "icon": "globe",
+      "title": { "en": "Social media", "am": "ማኅበራዊ ሚዲያ" },
+      "text": {
+        "en": "Links to the parish's social pages have not yet been published.",
+        "am": "የቤተክርስቲያኗ የማኅበራዊ ሚዲያ ገጾች አገናኞች እስካሁን አልታተሙም።"
+      },
+      "status": "pending",
+      "actionLabel": null,
+      "actionHref": null
+    },
+    {
+      "id": "pastoral",
+      "icon": "heart-handshake",
+      "title": { "en": "Pastoral care", "am": "የነፍስ እረኝነት" },
+      "text": {
+        "en": "For prayer, counsel or urgent pastoral needs, please speak with a priest at the church. Contact arrangements will be published once confirmed.",
+        "am": "ለጸሎት፣ ለምክር ወይም አስቸኳይ የእረኝነት ፍላጎቶች እባክዎ በቤተክርስቲያኗ ያሉትን ካህን ያነጋግሩ። የመገናኛ ዝግጅቶች ከተረጋገጡ በኋላ ይታተማሉ።"
+      },
+      "status": "pending",
+      "actionLabel": null,
+      "actionHref": null
+    }
+  ],
+  "note": {
+    "en": "Please do not send sensitive information through the map listing. For confidential pastoral matters, speak with a priest directly.",
+    "am": "እባክዎ በካርታው መዝገብ በኩል ሚስጥራዊ መረጃ አይላኩ። ለሚስጥራዊ የእረኝነት ጉዳዮች በቀጥታ ካህን ያነጋግሩ።"
+  },
+  "faq": {
+    "eyebrow": {
+      "en": "Quick answers",
+      "am": "አጭር መልሶች"
+    },
+    "title": {
+      "en": "Frequently asked questions",
+      "am": "በተደጋጋሚ የሚጠየቁ ጥያቄዎች"
+    },
+    "items": [
+      {
+        "question": {
+          "en": "What time are the services?",
+          "am": "የአገልግሎቶች ሰዓት ስንት ነው?"
+        },
+        "answer": {
+          "en": "Service times for Shasho Mariam Church are being confirmed with the parish. They will be published here as soon as they are available.",
+          "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ናቸው። እንደተገኙም ወዲያውኑ በዚህ ገጽ ይታተማሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Where is the church located?",
+          "am": "ቤተክርስቲያኗ የምትገኘው የት ነው?"
+        },
+        "answer": {
+          "en": "The public Google Maps listing places Shasho St. Maryam Church at Kebele 36, Ethiopia (coordinates 11.2244948, 38.3597003). These details are provisional until confirmed by the parish — please see the Visit Us page.",
+          "am": "በGoogle Maps ሕዝባዊ መዝገብ መሠረት ሻሾ ቅድስት ማርያም ቤተክርስቲያን በኢትዮጵያ ቀበሌ 36 ትገኛለች (መጋጠሚያ 11.2244948, 38.3597003)። እነዚህ ዝርዝሮች በቤተክርስቲያኗ እስኪረጋገጡ ጊዜያዊ ናቸው — እባክዎ የ'ይጎብኙን' ገጽን ይመልከቱ።"
+        }
+      },
+      {
+        "question": {
+          "en": "What should I wear or do when I visit?",
+          "am": "ስጎበኝ ምን ልልበስ ወይም ምን ላድርግ?"
+        },
+        "answer": {
+          "en": "Dress modestly, remove your shoes at the entrance if that is the local custom, keep your phone silent and follow the example of those around you. See Visit Us for more guidance.",
+          "am": "በአክብሮት ይልበሱ፣ በአካባቢው ልማድ እንደሆነ በመግቢያው ጫማዎን ያውልቁ፣ ስልክዎን ዝም ያድርጉና በዙሪያዎ ያሉትን ሰዎች ይከተሉ። ለተጨማሪ መመሪያ የ'ይጎብኙን' ገጽን ይመልከቱ።"
+        }
+      },
+      {
+        "question": {
+          "en": "How can I request baptism, marriage or a funeral service?",
+          "am": "ጥምቀት፣ ጋብቻ ወይም የቀብር ሥነ ሥርዓት እንዴት መጠየቅ እችላለሁ?"
+        },
+        "answer": {
+          "en": "Please speak with the parish clergy. Arrangements are made directly through the priests; online booking is not available.",
+          "am": "እባክዎ ከቤተክርስቲያኗ ካህናት ጋር ይነጋገሩ። ዝግጅቶቹ በቀጥታ በካህናቱ በኩል ይደረጋሉ፤ በመስመር ላይ ቦታ ማስያዝ አይቻልም።"
+        }
+      },
+      {
+        "question": {
+          "en": "Can I get a blessing or ask about the faith?",
+          "am": "ቡራኬ ማግኘት ወይም ስለ እምነቱ መጠየቅ እችላለሁ?"
+        },
+        "answer": {
+          "en": "Yes. You are welcome to speak with a priest after the liturgy or when you visit. Our Teachings pages offer a gentle starting point.",
+          "am": "አዎ። ከቅዳሴ በኋላ ወይም ሲጎበኙ ከካህን ጋር መነጋገር ይችላሉ። የ'ትምህርቶች' ገጾቻችን ገር መነሻ ይሰጡዎታል።"
+        }
+      }
+    ]
+  }
+}

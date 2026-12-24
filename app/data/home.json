@@ -1,0 +1,220 @@
+{
+  "seo": {
+    "title": {
+      "en": "Shasho Mariam Church | Ethiopian Orthodox Tewahedo Church",
+      "am": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን | የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
+    },
+    "description": {
+      "en": "Welcome to Shasho Mariam Church, an Ethiopian Orthodox Tewahedo parish in Kebele 36, Ethiopia. Explore our worship, feasts, teachings and how to visit.",
+      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን እንኳን በሰላም መጡ። በቀበሌ 36፣ ኢትዮጵያ የምትገኘውን የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን አምልኮ፣ በዓላት፣ ትምህርቶችና የጉብኝት መረጃ ይመልከቱ።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Ethiopian Orthodox Tewahedo Church",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
+    },
+    "title": {
+      "en": "Ancient faith, living welcome",
+      "am": "ጥንታዊ እምነት፣ ሕያው እንግዳ ተቀባይነት"
+    },
+    "welcome": {
+      "en": "A place of prayer, heritage and welcome — where the ancient faith of the Ethiopian Orthodox Tewahedo Church is lived in worship, learning and community.",
+      "am": "የጸሎት፣ የቅርስና የእንግዳ ተቀባይነት ስፍራ — የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ጥንታዊ እምነት በአምልኮ፣ በትምህርትና በማኅበረሰብ የሚኖርበት።"
+    },
+    "location": {
+      "en": "Kebele 36, Ethiopia",
+      "am": "ቀበሌ 36፣ ኢትዮጵያ"
+    },
+    "imageAlt": {
+      "en": "Priests in colourful vestments carry icons of Saint Mary in a Timkat procession in Addis Ababa.",
+      "am": "ካህናት በቀለማዊ ልብሰ ቅዳሴ የቅድስት ማርያምን ሥዕል በአዲስ አበባ በጥምቀት ሰልፍ ሲይዙ።"
+    },
+    "imageCredit": {
+      "en": "Timkat in Addis Ababa · Photo: Jean Rebiffé · CC BY 4.0",
+      "am": "ጥምቀት በአዲስ አበባ · ፎቶ፦ Jean Rebiffé · CC BY 4.0"
+    }
+  },
+  "welcome": {
+    "eyebrow": {
+      "en": "Welcome home",
+      "am": "እንኳን በሰላም መጡ"
+    },
+    "title": {
+      "en": "A house of prayer, a home for all",
+      "am": "የጸሎት ቤት፣ ለሁሉም ቤት"
+    },
+    "paragraphs": {
+      "en": [
+        "Shasho Mariam Church belongs to the Ethiopian Orthodox Tewahedo Church, a community shaped by ancient liturgy, sacred chant, fasting and feast, and a deep love for Kidist Maryam, the Mother of God.",
+        "Whether you are coming to pray, seeking to learn about the faith, or simply passing through, this is a place to pause, listen and be renewed. You are welcome here."
+      ],
+      "am": [
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል ናት፤ ይህች ማኅበረሰብ በጥንታዊ ሥነ ሥርዓት፣ በዜማ፣ በጾምና በበዓል፣ እንዲሁም ለእመቤታችን ለቅድስት ድንግል ማርያም ባላት ጥልቅ ፍቅር ትታወቃለች።",
+        "ለጸሎት የመጣችሁ፣ ስለ እምነቱ ለመማር የፈለጋችሁ ወይም በመንገድ ያለፋችሁ ቢሆን፣ ይህ ለማረፍ፣ ለማዳመጥና ለመታደስ የተዘጋጀ ስፍራ ነው። እንኳን በሰላም መጡ።"
+      ]
+    },
+    "imageAlt": {
+      "en": "An Ethiopian Orthodox monk in traditional white robes, standing in quiet prayer.",
+      "am": "በባህላዊ ነጭ ልብስ ያለ የኢትዮጵያ ኦርቶዶክስ መነኩሴ በጸጥታ ጸሎት ላይ።"
+    },
+    "imageAltSecondary": {
+      "en": "Priests in ceremonial vestments carry Tabots, the consecrated altar tablets, through a Timkat procession.",
+      "am": "ካህናት በበዓል ልብሰ ቅዳሴ የተቀደሱትን ታቦታት በጥምቀት ሰልፍ ሲይዙ።"
+    },
+    "imageCredit": {
+      "en": "Photos: Rod Waddington · CC BY-SA 2.0; Jean Rebiffé · CC BY 4.0",
+      "am": "ፎቶዎች፦ Rod Waddington · CC BY-SA 2.0፤ Jean Rebiffé · CC BY 4.0"
+    },
+    "quote": {
+      "en": "Come to me, all you who are weary and burdened, and I will give you rest.",
+      "am": "እናንተ ደካሞችና ሸክማችሁ የከበደ ሁሉ ወደ እኔ ኑ፤ እኔም አሳርፋችኋለሁ።"
+    },
+    "quoteSource": {
+      "en": "Matthew 11:28",
+      "am": "ማቴዎስ 11፥28"
+    }
+  },
+  "pillars": {
+    "eyebrow": {
+      "en": "A living tradition",
+      "am": "ሕያው ወግ"
+    },
+    "title": {
+      "en": "Rooted in faith, alive in prayer",
+      "am": "በእምነት የተመሠረተ፣ በጸሎት የሚኖር"
+    },
+    "lead": {
+      "en": "Three threads run through the life of the Ethiopian Orthodox Tewahedo Church and every parish that shares in its inheritance.",
+      "am": "ሦስት ነገሮች በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንና በቅርሷ በሚካፈሉ ሁሉ አብያተ ክርስቲያናት ሕይወት ውስጥ ይገኛሉ።"
+    },
+    "items": [
+      {
+        "icon": "church",
+        "title": { "en": "An ancient faith", "am": "ጥንታዊ እምነት" },
+        "text": {
+          "en": "Rooted in the apostolic faith and the witness of the early Church, the Tewahedo tradition has shaped Ethiopian Christian life for centuries.",
+          "am": "በሐዋርያት እምነትና በቀደመችው ቤተክርስቲያን ምስክርነት ላይ የተመሠረተው የተዋሕዶ ወግ ለብዙ መቶ ዘመናት የኢትዮጵያን ክርስቲያናዊ ሕይወት ቀርጿል።"
+        }
+      },
+      {
+        "icon": "book-open",
+        "title": { "en": "Eucharistic worship", "am": "የቅዱስ ቁርባን አምልኮ" },
+        "text": {
+          "en": "The Divine Liturgy stands at the centre of the Church's life, offered in Ge'ez with solemn prayer, chant, incense and the veneration of the tabot.",
+          "am": "ቅዱስ ቁርባን በቤተክርስቲያኗ ሕይወት ማዕከል ይገኛል፤ በግዕዝ ቋንቋ በከበረ ጸሎት፣ በዜማ፣ በዕጣንና በታቦት አክብሮት ይቀርባል።"
+        }
+      },
+      {
+        "icon": "heart-handshake",
+        "title": { "en": "A community of service", "am": "የአገልግሎት ማኅበረሰብ" },
+        "text": {
+          "en": "The parish gathers to worship, to learn, to celebrate the feasts and to care for neighbours in need.",
+          "am": "ምእመናን ለአምልኮ፣ ለትምህርት፣ ለበዓላት አከባበርና ችግረኞችን ጎረቤቶች ለመንከባከብ ይሰበሰባሉ።"
+        }
+      }
+    ]
+  },
+  "explore": {
+    "eyebrow": {
+      "en": "Find your way",
+      "am": "መንገድዎን ያግኙ"
+    },
+    "title": {
+      "en": "Explore the church",
+      "am": "ቤተክርስቲያኗን ይቃኙ"
+    },
+    "lead": {
+      "en": "Everything you need to know before you come, and everything we hope you will discover once you arrive.",
+      "am": "ከመምጣትዎ በፊት ማወቅ ያለብዎትን ነገር ሁሉ፣ እንዲሁም ሲደርሱ እንዲያገኙት የምንመኝውን ሁሉ።"
+    },
+    "items": {
+      "about": {
+        "icon": "landmark",
+        "text": {
+          "en": "Discover the faith we profess, the heritage we share and the story being gathered for this parish.",
+          "am": "የምናምንበትን እምነት፣ የምንጋራውን ቅርስና ለዚህች ቤተክርስቲያን እየተሰበሰበ ያለውን ታሪክ ይወቁ።"
+        }
+      },
+      "services": {
+        "icon": "book-open",
+        "text": {
+          "en": "From the Divine Liturgy to Sunday School, learn how prayer, teaching and care shape parish life.",
+          "am": "ከቅዱስ ቁርባን እስከ ሰንበት ትምህርት፣ ጸሎት፣ ትምህርትና እንክብካቤ የቤተክርስቲያኗን ሕይወት እንዴት እንደሚቀርጹ ይመልከቱ።"
+        }
+      },
+      "events": {
+        "icon": "calendar-days",
+        "text": {
+          "en": "Journey through Timket, Meskel, Gena, Fasika and the feasts of Saint Mary.",
+          "am": "በጥምቀት፣ በመስቀል፣ በገና፣ በፋሲካና በቅድስት ድንግል ማርያም በዓላት የቤተክርስቲያንን ዓመታዊ ጉዞ ይከተሉ።"
+        }
+      },
+      "teachings": {
+        "icon": "book-heart",
+        "text": {
+          "en": "Short, careful introductions to the Tewahedo faith, worship, fasting and devotion.",
+          "am": "ስለ ተዋሕዶ እምነት፣ ስለ አምልኮ፣ ስለ ጾምና ስለ ቅድስት ድንግል ማርያም አክብሮት አጭርና ጥንቃቄ የተላቀቁ መግቢያዎች።"
+        }
+      },
+      "gallery": {
+        "icon": "images",
+        "text": {
+          "en": "Photographs of feasts, architecture, sacred art and the people who carry this heritage.",
+          "am": "የበዓላትን፣ የሕንፃዎችን፣ የቅርስ ጥበብንና ይህን ቅርስ የሚሸከሙትን ሰዎች የሚያሳዩ ምስሎች።"
+        }
+      },
+      "visit": {
+        "icon": "map-pin",
+        "text": {
+          "en": "Find the church, check service details and prepare for a respectful first visit.",
+          "am": "ቤተክርስቲያኗን ያግኙ፣ የአገልግሎት መረጃ ይመልከቱና ለአክብሮት የተሞላበት የመጀመሪያ ጉብኝት ይዘጋጁ።"
+        }
+      }
+    }
+  },
+  "feasts": {
+    "eyebrow": {
+      "en": "The Church's year",
+      "am": "የቤተክርስቲያን ዓመት"
+    },
+    "title": {
+      "en": "Feasts that mark the seasons of grace",
+      "am": "የጸጋን ወቅቶች የሚያመላክቱ በዓላት"
+    },
+    "lead": {
+      "en": "The Ethiopian Orthodox year turns around great celebrations of Christ and the Mother of God. These four feasts are especially dear to the Church; the parish's local programmes are being confirmed.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስና በእመቤታችን ታላላቅ በዓላት ይዞራል። ከቤተክርስቲያኗ ከምትወዳቸው በዓላት አራቱ እነዚህ ናቸው፤ የአካባቢያችን የበዓል መርሐ ግብር በማረጋገጥ ላይ ነው።"
+    }
+  },
+  "visit": {
+    "eyebrow": {
+      "en": "Plan your visit",
+      "am": "ጉብኝትዎን ያቅዱ"
+    },
+    "title": {
+      "en": "Come and see",
+      "am": "ኑና ይመልከቱ"
+    },
+    "text": {
+      "en": "You do not need to know the customs in advance. Come with an open heart; a member of the community will help you find your way.",
+      "am": "ልማዶቹን አስቀድመው ማወቅ አያስፈልግዎትም። በክፍት ልብ ይምጡ፤ የማኅበረሰቡ አባል መንገድዎን እንዲያገኙ ይረዳዎታል።"
+    },
+    "addressLabel": {
+      "en": "Location",
+      "am": "አድራሻ"
+    },
+    "timesLabel": {
+      "en": "Divine Liturgy",
+      "am": "ቅዱስ ቁርባን"
+    },
+    "timesValue": {
+      "en": "Times being confirmed",
+      "am": "ሰዓቱ በማረጋገጥ ላይ ነው"
+    },
+    "note": {
+      "en": "Address and schedule are provisional until confirmed by the parish.",
+      "am": "አድራሻውና የአገልግሎት ሰዓቱ በቤተክርስቲያኑ እስኪረጋገጡ ጊዜያዊ ናቸው።"
+    }
+  }
+}

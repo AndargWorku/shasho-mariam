@@ -1,0 +1,254 @@
+{
+  "seo": {
+    "title": {
+      "en": "About the Church",
+      "am": "ስለ ቤተክርስቲያኑ"
+    },
+    "description": {
+      "en": "Learn about Shasho Mariam Church, its place within the Ethiopian Orthodox Tewahedo Church, the heritage it shares and the Mother of God whose name it bears.",
+      "am": "ስለ ሻሾ ቅድስት ማርያም ቤተክርስቲያን፣ በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ውስጥ ስላላት ቦታ፣ ስለምትጋራው ቅርስና ስሟን ስለምትጠራበት እመቤታችን ይወቁ።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "About the Church",
+      "am": "ስለ ቤተክርስቲያኑ"
+    },
+    "title": {
+      "en": "Rooted in faith, open to all",
+      "am": "በእምነት የተመሠረተ፣ ለሁሉም ክፍት"
+    },
+    "lead": {
+      "en": "Learn who we are as a parish of the Ethiopian Orthodox Tewahedo Church, the heritage we share, and the Mary whose name this church bears.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል ሆነን ማንነታችንን፣ የምንጋራውን ቅርስና ይህች ቤተክርስቲያን በስሟ የምትጠራበትን ቅድስት ድንግል ማርያምን ይወቁ።"
+    },
+    "image": "gallery/debre-damo-720.webp",
+    "imageAlt": {
+      "en": "The monastery of Debre Damo, a historic Ethiopian Orthodox monastery in Tigray.",
+      "am": "የደብረ ዳሞ ገዳም፣ በትግራይ የሚገኝ ጥንታዊ የኢትዮጵያ ኦርቶዶክስ ገዳም።"
+    },
+    "imageCredit": {
+      "en": "Debre Damo Monastery, Tigray · Photo: Rod Waddington · CC BY-SA 2.0",
+      "am": "ደብረ ዳሞ ገዳም፣ ትግራይ · ፎቶ፦ Rod Waddington · CC BY-SA 2.0"
+    }
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "Who we are",
+      "am": "እኛ ማን ነን"
+    },
+    "title": {
+      "en": "A parish of the Tewahedo Church",
+      "am": "የተዋሕዶ ቤተክርስቲያን አካል"
+    },
+    "paragraphs": {
+      "en": [
+        "Shasho Mariam Church is a parish of the Ethiopian Orthodox Tewahedo Church, listed at Kebele 36 in Ethiopia. Its life is shaped by the Church's ancient liturgy, its cycle of fasts and feasts, and its devotion to Kidist Maryam, the Mother of God.",
+        "The Ethiopian Orthodox Tewahedo Church is one of the oldest Christian communities in the world. For centuries it has preserved the faith of the apostles in the Ge'ez tradition, celebrating the sacraments, honouring the saints and serving the people of Ethiopia.",
+        "This website is being prepared as a doorway to the parish: a place to learn about its heritage, to find your way to a service and to discover the life of faith that gathers a community around Christ."
+      ],
+      "am": [
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል ሲሆን በኢትዮጵያ ቀበሌ 36 እንደምትገኝ ተመዝግባለች። ሕይወቷ በቤተክርስቲያኗ ጥንታዊ ሥነ ሥርዓት፣ በጾምና በበዓላት ዑደት እንዲሁም በእመቤታችን በቅድስት ድንግል ማርያም አክብሮት ትቀረጻለች።",
+        "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን በዓለም ካሉት ጥንታዊ የክርስቲያን ማኅበረሰቦች አንዷ ናት። ለብዙ መቶ ዘመናት የሐዋርያትን እምነት በግዕዝ ወግ ጠብቃ፣ ምሥጢራተ ቤተክርስቲያንን እያከበረችና የኢትዮጵያን ሕዝብ እያገለገለች ትኖራለች።",
+        "ይህ ድረ ገጽ ወደ ቤተክርስቲያኗ የመግቢያ በር ሆኖ እየተዘጋጀ ነው፤ ቅርሷን ለመማር፣ የአገልግሎት ሥነ ሥርዓቷን ለማግኘትና ማኅበረሰቡን በክርስቶስ ዙሪያ የሚሰበስበውን የእምነት ሕይወት ለመቃኘት የሚያስችል ስፍራ ነው።"
+      ]
+    },
+    "image": "gallery/priest-tigray-720.webp",
+    "imageAlt": {
+      "en": "An Ethiopian Orthodox priest from Tigray holding a hand cross.",
+      "am": "በእጁ የእጅ መስቀል ይዞ የቆመ የትግራይ የኢትዮጵያ ኦርቶዶክስ ካህን።"
+    },
+    "imageCredit": {
+      "en": "Photo: Rod Waddington · CC BY-SA 2.0",
+      "am": "ፎቶ፦ Rod Waddington · CC BY-SA 2.0"
+    }
+  },
+  "history": {
+    "eyebrow": {
+      "en": "Heritage",
+      "am": "ቅርስ"
+    },
+    "title": {
+      "en": "A story still being told",
+      "am": "አሁንም እየተነገረ ያለ ታሪክ"
+    },
+    "pendingTitle": {
+      "en": "Parish history is being verified",
+      "am": "የቤተክርስቲያኗ ታሪክ በማረጋገጥ ላይ ነው"
+    },
+    "pendingText": {
+      "en": "The full story of Shasho Mariam Church — its founding, its builders, its elders and the graces remembered here — is being compiled from parish records and the knowledge of the community. To honour that trust, we will publish it only after it has been confirmed by the church. Please check back soon.",
+      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን ሙሉ ታሪክ — መመሥረቷን፣ ገንቢዎቿን፣ አረጋውያኗንና በእርሷ የታወሱትን የጸጋ ሥራዎች — ከቤተክርስቲያኗ መዝገቦችና ከማኅበረሰቡ ዕውቀት እየተሰበሰበ ነው። ይህን እምነት ለመጠበቅ በቤተክርስቲያኑ ከተረጋገጠ በኋላ ብቻ እናሳየዋለን። እባክዎ በቅርቡ ተመልሰው ይመልከቱ።"
+    },
+    "heritageLabel": {
+      "en": "The wider Tewahedo heritage",
+      "am": "ሰፊው የተዋሕዶ ቅርስ"
+    },
+    "heritageTitle": {
+      "en": "Milestones of the Ethiopian Orthodox Tewahedo Church",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ትልልቅ እርምጃዎች"
+    },
+    "heritageNote": {
+      "en": "These milestones describe the wider Church, not the specific history of Shasho Mariam parish.",
+      "am": "እነዚህ እርምጃዎች ሰፊውን ቤተክርስቲያን ይገልጣሉ እንጂ የሻሾ ቅድስት ማርያም ቤተክርስቲያንን ልዩ ታሪክ አይደሉም።"
+    },
+    "timeline": [
+      {
+        "period": { "en": "1st century", "am": "1ኛው መቶ ዘመን" },
+        "title": { "en": "The Gospel reaches Ethiopia", "am": "ወንጌል ወደ ኢትዮጵያ ይደርሳል" },
+        "text": {
+          "en": "The Acts of the Apostles records the baptism of the Ethiopian eunuch by Philip. Ethiopian tradition treasures this moment as the dawn of faith in the land.",
+          "am": "የሐዋርያት ሥራ መጽሐፍ ፊልጶስ የኢትዮጵያን ጃንደረባ ማጥመቁን ይመዘግባል። የኢትዮጵያ ቤተክርስቲያን ይህን ክንውን በምድሪቱ የእምነት ጎህ መቅደም አድርጋ ታከብራለች።"
+        }
+      },
+      {
+        "period": { "en": "4th century", "am": "4ኛው መቶ ዘመን" },
+        "title": { "en": "Christianity becomes the faith of the kingdom", "am": "ክርስትና የመንግሥቱ እምነት ይሆናል" },
+        "text": {
+          "en": "St. Frumentius, known in Ethiopia as Abba Selama, is consecrated bishop and serves King Ezana of Aksum.",
+          "am": "ቅዱስ ፍሬምናጦስ — በኢትዮጵያ አባ ሰላማ ተብሎ የሚጠራው — ጳጳስ ተብሎ ተሹሞ የአክሱምን ንጉሥ ኤዛናን ያገለግላል።"
+        }
+      },
+      {
+        "period": { "en": "5th–6th centuries", "am": "5ኛው–6ኛው መቶ ዘመን" },
+        "title": { "en": "The Nine Saints", "am": "ዘጠኙ ቅዱሳን" },
+        "text": {
+          "en": "Syrian monks known as the Nine Saints strengthen monastic life and the translation of Scripture into Ge'ez.",
+          "am": "ዘጠኙ ቅዱሳን በመባል የሚታወቁት የሶርያ መነኮሳት የገዳማዊ ሕይወትን አበረታተው የመጽሐፍ ቅዱስን ትርጉምና ሥነ ጽሑፍ በግዕዝ አጠናክረዋል።"
+        }
+      },
+      {
+        "period": { "en": "12th–13th centuries", "am": "12ኛው–13ኛው መቶ ዘመን" },
+        "title": { "en": "The rock-hewn churches of Lalibela", "am": "የላሊበላ ውቅር አብያተ ክርስቲያናት" },
+        "text": {
+          "en": "King Lalibela commissions eleven churches carved from living rock, which remain places of pilgrimage for Christians around the world.",
+          "am": "ንጉሥ ላሊበላ ከዓለት የተፈለፈሉ አሥራ አንድ አብያተ ክርስቲያናትን አሠራ፤ እነሱም እስከ ዛሬ በዓለም ላይ ላሉ ክርስቲያኖች የሐጅ ስፍራ ሆነው ቀጥለዋል።"
+        }
+      },
+      {
+        "period": { "en": "1959", "am": "1959 እ.ኤ.አ." },
+        "title": { "en": "A patriarchate of its own", "am": "የራሷ ፓትርያርክ" },
+        "text": {
+          "en": "The Church receives autocephaly, and Abune Basilios becomes the first patriarch of the Ethiopian Orthodox Tewahedo Church.",
+          "am": "ቤተክርስቲያኗ ራስን በራስ የማስተዳደር ሥልጣን አገኘች፤ አቡነ ባስልዮስም የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የመጀመሪያ ፓትርያርክ ሆኑ።"
+        }
+      },
+      {
+        "period": { "en": "Today", "am": "ዛሬ" },
+        "title": { "en": "One family of faith", "am": "አንድ የእምነት ቤተሰብ" },
+        "text": {
+          "en": "Parishes in Ethiopia and throughout the world share the same liturgy, fasts and feasts, carrying the Tewahedo heritage into the future.",
+          "am": "በኢትዮጵያና በዓለም ላይ የሚገኙ አብያተ ክርስቲያናት አንድ የሆነ ሥነ ሥርዓት፣ ጾምና በዓል ይጋራሉ፤ የተዋሕዶንም ቅርስ ወደ ቀጣዩ ትውልድ ያስተላልፋሉ።"
+        }
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": {
+      "en": "Our calling",
+      "am": "ጥሪያችን"
+    },
+    "title": {
+      "en": "Mission, vision and values",
+      "am": "ተልዕኮ፣ ራዕይና እሴቶች"
+    },
+    "lead": {
+      "en": "Draft statements prepared for this website, to be published as the parish's official wording once approved by the church.",
+      "am": "ለዚህ ድረ ገጽ የተዘጋጁ ረቂቅ መግለጫዎች ሲሆኑ፣ በቤተክርስቲያኑ ከጸደቁ በኋላ እንደ ይፋዊ ቃል ይታተማሉ።"
+    },
+    "items": [
+      {
+        "icon": "compass",
+        "title": { "en": "Our mission", "am": "ተልዕኮአችን" },
+        "text": {
+          "en": "To worship God in the fullness of the Ethiopian Orthodox Tewahedo tradition, to teach the faith to every generation, and to serve our neighbours with love.",
+          "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶን ሙሉ ወግ ተከትለን እግዚአብሔርን ማምለክ፣ እምነቱን ለትውልድ ሁሉ ማስተማርና ጎረቤቶቻችንን በፍቅር ማገልገል።"
+        }
+      },
+      {
+        "icon": "sunrise",
+        "title": { "en": "Our vision", "am": "ራዕያችን" },
+        "text": {
+          "en": "A parish where prayer, learning and service flourish, and where every visitor is received as family.",
+          "am": "ጸሎት፣ ትምህርትና አገልግሎት የሚበቅሉበት፣ እንግዳም ሁሉ እንደ ቤተሰብ የሚቀበልበት ቤተክርስቲያን።"
+        }
+      }
+    ],
+    "valuesTitle": {
+      "en": "Our values",
+      "am": "እሴቶቻችን"
+    },
+    "values": [
+      {
+        "title": { "en": "Faith and prayer", "am": "እምነትና ጸሎት" },
+        "text": {
+          "en": "We begin with God, seeking his will in Scripture, sacrament and prayer.",
+          "am": "በእግዚአብሔር እንጀምራለን፤ ፈቃዱንም በመጽሐፍ ቅዱስ፣ በምሥጢርና በጸሎት እንፈልጋለን።"
+        }
+      },
+      {
+        "title": { "en": "Hospitality", "am": "እንግዳ ተቀባይነት" },
+        "text": {
+          "en": "Every person who crosses our threshold is a guest of Christ.",
+          "am": "በደጃችን የሚያልፍ ሰው ሁሉ የክርስቶስ እንግዳ ነው።"
+        }
+      },
+      {
+        "title": { "en": "Learning", "am": "መማር" },
+        "text": {
+          "en": "We hand on the faith with patience, clarity and reverence.",
+          "am": "እምነቱን በትዕግሥት፣ በግልጽና በአክብሮት እናስተላልፋለን።"
+        }
+      },
+      {
+        "title": { "en": "Compassion", "am": "ርኅራኄ" },
+        "text": {
+          "en": "We share one another's burdens and care for those in need.",
+          "am": "የእርስ በርሳችንን ሸክም እንጋራለን፤ ችግረኞችንም እንንከባከባለን።"
+        }
+      },
+      {
+        "title": { "en": "Stewardship", "am": "አደራ መጠበቅ" },
+        "text": {
+          "en": "We care for the house of God and the gifts entrusted to us.",
+          "am": "የእግዚአብሔርን ቤትና የተሰጡንን ስጦታዎች በአደራ እንጠብቃለን።"
+        }
+      }
+    ],
+    "draftNote": {
+      "en": "Draft wording for parish review and approval.",
+      "am": "ረቂቅ ቃላት በቤተክርስቲያኑ እንዲታዩና እንዲጸድቁ ቀርበዋል።"
+    }
+  },
+  "mary": {
+    "eyebrow": {
+      "en": "Kidist Maryam",
+      "am": "ቅድስት ማርያም"
+    },
+    "title": {
+      "en": "Mary, the Mother of God",
+      "am": "እመቤታችን ቅድስት ድንግል ማርያም"
+    },
+    "paragraphs": {
+      "en": [
+        "Shasho Mariam Church bears the name of Mary, the Virgin Mother of Christ. In the Ethiopian Orthodox Tewahedo Church she is honoured above all the saints as Wäladitä Amlak — the Mother of God — and as the loving mother of all the faithful.",
+        "The Church praises her with the ancient hymnody of the Weddase Maryam, remembers her covenant of mercy, and keeps her feasts throughout the year. Icons of the Virgin and Child are found in every church and in the homes of the faithful.",
+        "To contemplate Mary is to be led toward her Son. In her yes to God, the Church sees the model of every disciple: attentive to the Word, faithful in service and full of hope."
+      ],
+      "am": [
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን የክርስቶስን እናት የቅድስት ድንግልን ማርያምን ስም ትሸከማለች። በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ከቅዱሳን ሁሉ በላይ ወላዲተ አምላክ በመባልና የምእመናን ሁሉ እናት በመሆን ትከበራለች።",
+        "ቤተክርስቲያኗ በጥንታዊው የውዳሴ ማርያም ዝማሬ ታመሰግናታለች፣ ኪዳነ ምሕረቷንም ታስባለች፣ በዓላቷንም ዓመቱን ሙሉ ታከብራለች። የእመቤታችንና የልጇ ሥዕል በየቤተክርስቲያኑና በምእመናን ቤት ይገኛል።",
+        "ማርያምን ማገናዘብ ወደ ልጇ ወደ ክርስቶስ ይመራል። ቤተክርስቲያኗ ለእግዚአብሔር በሰጠችው ታዛዥ 'ኑር' ውስጥ የምእመናንን ሁሉ ምሳሌ ታይታለች — ቃሉን የምትሰማ፣ በአገልግሎት ታማኝ የሆነችና በተስፋ የተሞላች።"
+      ]
+    },
+    "image": "gallery/mary-triptych-720.webp",
+    "imageAlt": {
+      "en": "Ethiopian triptych icon of the Virgin Mary and Christ Child with saints and angels.",
+      "am": "ቅድስት ድንግል ማርያምንና ሕፃኑን ከቅዱሳንና ከመላእክት ጋር የሚያሳይ የኢትዮጵያ ሦስት ክፍል ሥዕል።"
+    },
+    "imageCredit": {
+      "en": "Triptych icon of the Virgin Mary · Detroit Institute of Arts · Public domain",
+      "am": "የቅድስት ድንግል ማርያም ሦስት ክፍል ሥዕል · Detroit Institute of Arts · Public domain"
+    }
+  }
+}

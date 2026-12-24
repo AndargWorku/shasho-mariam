@@ -1,0 +1,272 @@
+{
+  "seo": {
+    "title": {
+      "en": "Feasts & Celebrations",
+      "am": "በዓላትና ክብረ በዓላት"
+    },
+    "description": {
+      "en": "Explore the feasts that shape the Ethiopian Orthodox year — Timket, Meskel, Gena, Fasika and the feasts of Saint Mary — and how Shasho Mariam Church celebrates them.",
+      "am": "የኢትዮጵያ ኦርቶዶክስን ዓመት የሚቀርጹ በዓላት — ጥምቀት፣ መስቀል፣ ገና፣ ፋሲካና የቅድስት ድንግል ማርያም በዓላት — እና ሻሾ ቅድስት ማርያም ቤተክርስቲያን እንዴት እንደምታከብራቸው ይወቁ።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Feasts & Celebrations",
+      "am": "በዓላትና ክብረ በዓላት"
+    },
+    "title": {
+      "en": "Feasts and celebrations",
+      "am": "በዓላትና ክብረ በዓላት"
+    },
+    "lead": {
+      "en": "The Ethiopian Orthodox year is a journey through the life of Christ, his Mother and the saints. These are some of the celebrations that shape the parish's year; local dates and programmes are being confirmed with the church.",
+      "am": "የኢትዮጵያ ኦርቶዶክስ ዓመት በክርስቶስ፣ በእናቱና በቅዱሳን ሕይወት የሚያልፍ ጉዞ ነው። እነዚህ የቤተክርስቲያኗን ዓመት የሚቀርጹ ከበዓላት መካከል ናቸው፤ የአካባቢያችን ቀኖችና መርሐ ግብሮች ከቤተክርስቲያኑ ጋር በማረጋገጥ ላይ ናቸው።"
+    },
+    "image": "gallery/timkat-procession-720.webp",
+    "imageAlt": {
+      "en": "A priest holds the tabot under an ornate umbrella during the Timket ceremony in Gondar.",
+      "am": "በጎንደር በጥምቀት ሥነ ሥርዓት ወቅት ካህን ታቦቱን በጌጥ ጃንጥላ ሥር ይዞ።"
+    },
+    "imageCredit": {
+      "en": "Timkat, Gondar · Photo: Jialiang Gao (peace-on-earth.org) · CC BY-SA 3.0",
+      "am": "ጥምቀት፣ ጎንደር · ፎቶ፦ Jialiang Gao (peace-on-earth.org) · CC BY-SA 3.0"
+    }
+  },
+  "dateNote": {
+    "en": "Liturgical dates follow the Ethiopian calendar and are confirmed locally each year. Contact the parish for exact dates and times.",
+    "am": "የሥነ ሥርዓት ቀኖች የኢትዮጵያን የቀን አቆጣጠር ይከተላሉ፤ በየዓመቱም በአካባቢው ይረጋገጣሉ። ትክክለኛ ቀኖችንና ሰዓቶችን ለማወቅ ቤተክርስቲያኗን ያግኙ።"
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "The seasons of the Church",
+      "am": "የቤተክርስቲያን ወቅቶች"
+    },
+    "title": {
+      "en": "Walking through the year with Christ",
+      "am": "ከክርስቶስ ጋር ዓመቱን አብሮ ማለፍ"
+    },
+    "paragraphs": {
+      "en": [
+        "The Church's calendar is a living catechism. Beginning with the birth of Christ at Gena, it moves through his baptism at Timket, his public ministry and miracles, his Passion and Resurrection at Fasika, and the gift of the Holy Spirit at Peraklitos — the feast of Pentecost.",
+        "Woven through the year are the fasts that train the body and soul, the weekly rhythm of Sunday worship, and the feasts of the Mother of God and the saints. Two celebrations are especially beloved in Ethiopia: Epiphany (Timket) and the Finding of the True Cross (Meskel).",
+        "Each parish keeps these feasts with its own customs — processions, shared meals, songs and acts of charity. Details of how Shasho Mariam Church celebrates them will be published once confirmed by the church."
+      ],
+      "am": [
+        "የቤተክርስቲያኗ የቀን አቆጣጠር ሕያው የእምነት ትምህርት ነው። በገና ከክርስቶስ ልደት ጀምሮ በጥምቀት ወደ ተጠመቀበት፣ በዓምና አገልግሎቱና ተአምራቱ፣ በፋሲካ በስቃዩና በትንሣኤው እንዲሁም በጰራቅሊጦስ — በጰንጠቆስጤ በዓል — በመንፈስ ቅዱስ ስጦታ ያልፋል።",
+        "በዓመቱ ውስጥ ሰውነትንና ነፍስን የሚያሠለጥኑ ጾማት፣ የሰንበት አምልኮ ሳምንታዊ ሥርዓት፣ የእመቤታችን የቅድስት ድንግል ማርያምና የቅዱሳን በዓላት ተሳስረው ይገኛሉ። በኢትዮጵያ በተለይ የሚወደዱ ሁለት በዓላት አሉ፦ ጥምቀትና መስቀል።",
+        "እያንዳንዱ ቤተክርስቲያን እነዚህን በዓላት በራሱ ልማዶች — ሰልፍ፣ የጋራ ምግብ፣ ዝማሬና የበጎ አድራጎት ሥራዎች — ያከብራል። ሻሾ ቅድስት ማርያም ቤተክርስቲያን እነዚህን እንዴት እንደምታከብር የሚገልጹ ዝርዝሮች በቤተክርስቲያኑ ከተረጋገጡ በኋላ ይታተማሉ።"
+      ]
+    }
+  },
+  "cardsNote": {
+    "en": "Feast descriptions come from the wider teaching of the Ethiopian Orthodox Tewahedo Church. Parish-specific programmes are pending confirmation.",
+    "am": "የበዓላት መግለጫዎች ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሰፊ ትምህርት የተወሰዱ ናቸው። የቤተክርስቲያኗ ልዩ መርሐ ግብር በማረጋገጥ ላይ ነው።"
+  },
+  "items": [
+    {
+      "id": "timket",
+      "image": "gallery/timkat-procession-720.webp",
+      "imageAlt": {
+        "en": "A priest holds the tabot under an ornate umbrella during the Timket ceremony in Gondar.",
+        "am": "በጎንደር በጥምቀት ሥነ ሥርዓት ወቅት ካህን ታቦቱን በጌጥ ጃንጥላ ሥር ይዞ።"
+      },
+      "imageCredit": {
+        "en": "Timkat, Gondar · Photo: Jialiang Gao (peace-on-earth.org) · CC BY-SA 3.0",
+        "am": "ጥምቀት፣ ጎንደር · ፎቶ፦ Jialiang Gao (peace-on-earth.org) · CC BY-SA 3.0"
+      },
+      "title": {
+        "en": "Timket — Epiphany",
+        "am": "ጥምቀት — የክርስቶስ መጠመቅ"
+      },
+      "amharicName": "ጥምቀት",
+      "when": {
+        "en": "19–20 January (Gregorian)",
+        "am": "19–20 ጃንዋሪ (የግሪጎሪያን ቀን አቆጣጠር)"
+      },
+      "summary": {
+        "en": "The baptism of Christ in the Jordan, celebrated with the blessing of water.",
+        "am": "የክርስቶስ በዮርዳኖስ ወንዝ መጠመቅ፣ በውኃ ቡራኬ የሚከበር።"
+      },
+      "description": {
+        "en": "On the eve of Timket the tabot is carried in procession to a place of water, accompanied by prayers, chant and the ringing of sistra. On the feast day the water is blessed and the faithful are sprinkled; in many places the celebration includes a renewal of baptismal vows.",
+        "am": "በጥምቀት ዋዜማ ታቦቱ በጸሎት፣ በዜማና በጸናጽል ድምፅ ታጅቦ ወደ ውኃ ስፍራ ይወጣል። በበዓሉ ቀን ውኃው ተባርኮ ምእመናን ይረጫሉ፤ በብዙ ስፍራዎችም የጥምቀት ቃል ኪዳን ይታደሳል።"
+      },
+      "customs": {
+        "en": [
+          "Procession of the tabot to the water",
+          "Blessing of water",
+          "Night vigil of prayer and chant"
+        ],
+        "am": [
+          "የታቦቱ ወደ ውኃ ስፍራ ሰልፍ",
+          "የውኃ ቡራኬ",
+          "የጸሎትና የዜማ ሌሊት ትንሣኤ"
+        ]
+      }
+    },
+    {
+      "id": "meskel",
+      "image": "gallery/meskel-demera-720.webp",
+      "imageAlt": {
+        "en": "A tall Demera bonfire prepared for the Meskel celebration.",
+        "am": "ለመስቀል በዓል የተዘጋጀ ረጅም ደመራ።"
+      },
+      "imageCredit": {
+        "en": "Meskel Demera · Photo: Khajitdadddy · CC BY-SA 4.0",
+        "am": "የመስቀል ደመራ · ፎቶ፦ Khajitdadddy · CC BY-SA 4.0"
+      },
+      "title": {
+        "en": "Meskel — Finding of the True Cross",
+        "am": "መስቀል — የእውነተኛው መስቀል መገኘት"
+      },
+      "amharicName": "መስቀል",
+      "when": {
+        "en": "17 Meskerem (27 or 28 September)",
+        "am": "17 መስከረም (27 ወይም 28 ሴፕቴምበር)"
+      },
+      "summary": {
+        "en": "The finding of the Cross of Christ by St. Helena, marked with the Demera bonfire.",
+        "am": "ቅድስት እሌኒ የክርስቶስን መስቀል ያገኘችበት በዓል፣ በደመራ እሳት የሚከበር።"
+      },
+      "description": {
+        "en": "A great Demera bonfire is built and lit on the eve of Meskel, recalling the smoke that led St. Helena to the buried Cross. The following day the Church celebrates the finding of the Cross with liturgy, singing and festive gatherings.",
+        "am": "በመስቀል ዋዜማ ታላቅ ደመራ ተደምርሮ ይቀጣጠላል፤ ይህም ቅድስት እሌኒን የተቀበረውን መስቀል ወደማግኘቷ የመራውን ጭስ ያስታውሳል። በማግሥቱ ቤተክርስቲያኗ የመስቀልን መገኘት በሥነ ሥርዓት፣ በዝማሬና በደስታ መሰብሰብ ታከብራለች።"
+      },
+      "customs": {
+        "en": [
+          "Building and lighting the Demera",
+          "Procession and prayer around the fire",
+          "Festive meal with family and neighbours"
+        ],
+        "am": [
+          "ደመራ መደመርና ማቀጣጠል",
+          "በእሳቱ ዙሪያ ሰልፍና ጸሎት",
+          "ከቤተሰብና ከጎረቤቶች ጋር የደስታ ምግብ"
+        ]
+      }
+    },
+    {
+      "id": "gena",
+      "image": "gallery/mary-triptych-720.webp",
+      "imageAlt": {
+        "en": "Ethiopian triptych icon of the Virgin Mary and Christ Child with saints and angels.",
+        "am": "ቅድስት ድንግል ማርያምንና ሕፃኑን ከቅዱሳንና ከመላእክት ጋር የሚያሳይ የኢትዮጵያ ሦስት ክፍል ሥዕል።"
+      },
+      "imageCredit": {
+        "en": "Triptych icon of the Virgin Mary · Detroit Institute of Arts · Public domain",
+        "am": "የቅድስት ድንግል ማርያም ሦስት ክፍል ሥዕል · Detroit Institute of Arts · Public domain"
+      },
+      "title": {
+        "en": "Gena — Birth of Christ",
+        "am": "ገና — የክርስቶስ ልደት"
+      },
+      "amharicName": "ገና",
+      "when": {
+        "en": "7 January (Gregorian) · 29 Tahsas",
+        "am": "7 ጃንዋሪ (የግሪጎሪያን ቀን አቆጣጠር) · 29 ታኅሣሥ"
+      },
+      "summary": {
+        "en": "The Nativity of our Lord and Saviour Jesus Christ.",
+        "am": "የጌታችንና የመድኃኒታችን የኢየሱስ ክርስቶስ ልደት።"
+      },
+      "description": {
+        "en": "Gena is kept with the Christmas Eve liturgy, the singing of special hymns and, in many parishes, the carrying of the tabot in procession. Families gather for a festive meal, and the day reminds the faithful that God has drawn near to us in Christ.",
+        "am": "ገና በልደት ዋዜማ ቅዳሴ፣ በልዩ ዝማሬዎችና በብዙ አብያተ ክርስቲያናት ታቦቱ በሰልፍ ተይዞ ይከበራል። ቤተሰቦች በደስታ ምግብ ይሰበሰባሉ፤ ቀኑም እግዚአብሔር በክርስቶስ ወደ እኛ መቅረቡን ምእመናንን ያስታውሳል።"
+      },
+      "customs": {
+        "en": [
+          "Christmas Eve liturgy",
+          "Special Gena hymns",
+          "Festive family meal"
+        ],
+        "am": [
+          "የልደት ዋዜማ ቅዳሴ",
+          "የገና ልዩ ዝማሬዎች",
+          "የቤተሰብ የደስታ ምግብ"
+        ]
+      }
+    },
+    {
+      "id": "fasika",
+      "image": "gallery/liturgy-worshippers-720.webp",
+      "imageAlt": {
+        "en": "Worshippers in white shawls during the Divine Liturgy.",
+        "am": "በቅዱስ ቁርባን ሥነ ሥርዓት ወቅት ነጭ ሽማ የተጎናጸፉ ምእመናን።"
+      },
+      "imageCredit": {
+        "en": "Photo: Solomon.abt · CC BY-SA 4.0",
+        "am": "ፎቶ፦ Solomon.abt · CC BY-SA 4.0"
+      },
+      "title": {
+        "en": "Fasika — Resurrection of Christ",
+        "am": "ፋሲካ — የክርስቶስ ትንሣኤ"
+      },
+      "amharicName": "ፋሲካ",
+      "when": {
+        "en": "Date varies each year",
+        "am": "ቀኑ በየዓመቱ ይለያያል"
+      },
+      "summary": {
+        "en": "The Feast of Feasts, celebrating Christ's victory over death.",
+        "am": "የበዓላት በዓል፤ የክርስቶስን በሞት ላይ ድል ያከብራል።"
+      },
+      "description": {
+        "en": "Fasika is the greatest feast of the Christian year. After the long fast of Lent and Holy Week, the Church gathers for the Easter vigil, the proclamation of the Resurrection and the Eucharist, then continues the celebration for the whole season.",
+        "am": "ፋሲካ የክርስቲያናዊው ዓመት ታላቁ በዓል ነው። ከአብይ ጾምና ከስቅለት ሳምንት በኋላ ቤተክርስቲያኗ ለትንሣኤ ሌሊት ቅዳሴ፣ የትንሣኤ ስብከትና ለቅዱስ ቁርባን ትሰበሰባለች፤ ከዚያም በዓሉን ሙሉውን ወቅት ትቀጥላለች።"
+      },
+      "customs": {
+        "en": [
+          "Great Lent and Holy Week",
+          "Easter vigil and Resurrection liturgy",
+          "The Paschal greeting"
+        ],
+        "am": [
+          "አብይ ጾምና ስቅለት ሳምንት",
+          "የትንሣኤ ሌሊትና የትንሣኤ ቅዳሴ",
+          "የትንሣኤ ሰላምታ"
+        ]
+      }
+    },
+    {
+      "id": "saint-mary",
+      "image": "gallery/entoto-maryam-720.webp",
+      "imageAlt": {
+        "en": "Entoto Maryam Church in Addis Ababa, dedicated to the Virgin Mary.",
+        "am": "በአዲስ አበባ የሚገኘው የእንጦጦ ማርያም ቤተክርስቲያን፣ ለቅድስት ድንግል ማርያም የተሰየመ።"
+      },
+      "imageCredit": {
+        "en": "Entoto Maryam Church, Addis Ababa · Photo: Ninaras · CC BY 4.0",
+        "am": "የእንጦጦ ማርያም ቤተክርስቲያን፣ አዲስ አበባ · ፎቶ፦ Ninaras · CC BY 4.0"
+      },
+      "title": {
+        "en": "Feasts of Saint Mary",
+        "am": "የቅድስት ድንግል ማርያም በዓላት"
+      },
+      "amharicName": "ማርያም",
+      "when": {
+        "en": "Throughout the year",
+        "am": "ዓመቱን ሙሉ"
+      },
+      "summary": {
+        "en": "The Church keeps many feasts in honour of the Mother of God.",
+        "am": "ቤተክርስቲያኗ ለእመቤታችን ለቅድስት ድንግል ማርያም ክብር ለማቅረብ ብዙ በዓላትን ታከብራለች።"
+      },
+      "description": {
+        "en": "Ethiopian Orthodox Christians honour Kidist Maryam throughout the year, especially on the 21st of each month in the Ethiopian calendar and at her great feasts. Churches dedicated to her, like Shasho Mariam, keep these days with particular devotion.",
+        "am": "የኢትዮጵያ ኦርቶዶክስ ክርስቲያኖች ቅድስት ድንግል ማርያምን ዓመቱን ሙሉ ያከብራሉ፤ በተለይም በየወሩ በኢትዮጵያ የቀን አቆጣጠር 21ኛው ቀንና በታላላቅ በዓላቷ። እንደ ሻሾ ቅድስት ማርያም ስሟ የተሰየሙ አብያተ ክርስቲያናት እነዚህን ቀኖች በልዩ አክብሮት ያከብራሉ።"
+      },
+      "customs": {
+        "en": [
+          "Monthly commemoration on the 21st",
+          "Veneration of the icon of the Virgin",
+          "Hymns from the Weddase Maryam"
+        ],
+        "am": [
+          "በየወሩ በ21ኛው ቀን መታሰቢያ",
+          "የእመቤታችን ሥዕል አክብሮት",
+          "ከውዳሴ ማርያም ዝማሬዎች"
+        ]
+      }
+    }
+  ]
+}

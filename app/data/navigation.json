@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "key": "home",
+      "to": "/",
+      "label": { "en": "Home", "am": "መነሻ" }
+    },
+    {
+      "key": "about",
+      "to": "/about",
+      "label": { "en": "About", "am": "ስለ ቤተክርስቲያኑ" }
+    },
+    {
+      "key": "services",
+      "to": "/services",
+      "label": { "en": "Services", "am": "አገልግሎቶች" }
+    },
+    {
+      "key": "events",
+      "to": "/events",
+      "label": { "en": "Events", "am": "በዓላት" }
+    },
+    {
+      "key": "teachings",
+      "to": "/teachings",
+      "label": { "en": "Teachings", "am": "ትምህርቶች" }
+    },
+    {
+      "key": "gallery",
+      "to": "/gallery",
+      "label": { "en": "Gallery", "am": "ምስሎች" }
+    },
+    {
+      "key": "visit",
+      "to": "/visit",
+      "label": { "en": "Visit Us", "am": "ይጎብኙን" }
+    },
+    {
+      "key": "contact",
+      "to": "/contact",
+      "label": { "en": "Contact", "am": "አግኙን" }
+    }
+  ]
+}

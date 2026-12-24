@@ -1,0 +1,32 @@
+{
+  "name": {
+    "en": "Shasho Mariam Church",
+    "am": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን"
+  },
+  "fullName": {
+    "en": "Shasho Mariam Ethiopian Orthodox Tewahedo Church",
+    "am": "ሻሾ ቅድስት ማርያም የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
+  },
+  "amharicName": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን",
+  "englishName": "Shasho Mariam Church",
+  "denomination": {
+    "en": "Ethiopian Orthodox Tewahedo Church",
+    "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
+  },
+  "address": {
+    "en": "Kebele 36, Ethiopia",
+    "am": "ቀበሌ 36፣ ኢትዮጵያ"
+  },
+  "addressNote": {
+    "en": "Address taken from the public Google Maps listing for Shasho St. Maryam Church; awaiting confirmation from the parish.",
+    "am": "አድራሻው ለሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው፤ በቤተክርስቲያኑ እስኪረጋገጥ ይቀራል።"
+  },
+  "coordinates": {
+    "lat": 11.2244948,
+    "lng": 38.3597003
+  },
+  "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=38.349700%2C11.216495%2C38.369700%2C11.232495&layer=mapnik&marker=11.2244948%2C38.3597003",
+  "mapUrl": "https://www.openstreetmap.org/?mlat=11.2244948&mlon=38.3597003#map=14/11.22449/38.35970",
+  "listingUrl": "https://www.google.com/maps/place?q=place_id:ChIJD2kYtxbLRRYRf9mkNxeOcWU",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=11.2244948,38.3597003"
+}

@@ -1,0 +1,303 @@
+{
+  "seo": {
+    "title": {
+      "en": "Teachings",
+      "am": "ትምህርቶች"
+    },
+    "description": {
+      "en": "Short introductions to the Ethiopian Orthodox Tewahedo faith: the meaning of Tewahedo, the Divine Liturgy, fasting and feasting, and the honour of Mary.",
+      "am": "ስለ ኢትዮጵያ ኦርቶዶክስ ተዋሕዶ እምነት አጫጭር መግቢያዎች፦ የተዋሕዶ ትርጉም፣ ቅዱስ ቁርባን፣ ጾምና በዓል እና የማርያም ክብር።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Faith & formation",
+      "am": "እምነትና ትምህርት"
+    },
+    "title": {
+      "en": "Learning the faith, slowly and together",
+      "am": "እምነቱን በዝግታና አብረን መማር"
+    },
+    "lead": {
+      "en": "Short introductions to the Ethiopian Orthodox Tewahedo faith for curious visitors, new believers and anyone who wishes to go deeper.",
+      "am": "ለማወቅ ለሚፈልጉ እንግዶች፣ ለአዲስ አማኞችና ጥልቅ መረዳት ለሚፈልግ ሁሉ ስለ ኢትዮጵያ ኦርቶዶክስ ተዋሕዶ እምነት አጫጭር መግቢያዎች።"
+    },
+    "image": "gallery/monk-720.webp",
+    "imageAlt": {
+      "en": "An Ethiopian Orthodox monk in traditional robes.",
+      "am": "ባህላዊ ልብስ የለበሰ የኢትዮጵያ ኦርቶዶክስ መነኩሴ።"
+    },
+    "imageCredit": {
+      "en": "Photo: Rod Waddington · CC BY-SA 2.0",
+      "am": "ፎቶ፦ Rod Waddington · CC BY-SA 2.0"
+    }
+  },
+  "disclaimer": {
+    "eyebrow": {
+      "en": "Please note",
+      "am": "እባክዎ ልብ ይበሉ"
+    },
+    "text": {
+      "en": "These articles are gentle introductions written for this website. They draw on the widely held teaching of the Ethiopian Orthodox Tewahedo Church, but they are not official statements of the Church or of Shasho Mariam parish. For pastoral questions, please speak with a priest.",
+      "am": "እነዚህ ጽሑፎች ለዚህ ድረ ገጽ የተዘጋጁ ገር መግቢያዎች ናቸው። ከኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሰፊ ትምህርት የተመሠረቱ ቢሆኑም የቤተክርስቲያኗም ሆነ የሻሾ ቅድስት ማርያም ቤተክርስቲያን ይፋዊ መግለጫዎች አይደሉም። ለእረኝነት ጥያቄዎች እባክዎ ካህን ያነጋግሩ።"
+    }
+  },
+  "articlesNote": {
+    "en": "These introductions are written for the website and await review by the parish's teachers.",
+    "am": "እነዚህ መግቢያዎች ለድረ ገጹ የተጻፉ ሲሆን በቤተክርስቲያኗ አስተማሪዎች እንዲታዩ ቀርበዋል።"
+  },
+  "articles": [
+    {
+      "slug": "tewahedo-faith",
+      "category": { "en": "The faith", "am": "እምነቱ" },
+      "readingTime": 4,
+      "title": {
+        "en": "What does 'Tewahedo' mean?",
+        "am": "'ተዋሕዶ' ማለት ምን ማለት ነው?"
+      },
+      "excerpt": {
+        "en": "A word that speaks of unity: how the Ethiopian Orthodox Church understands the person of Christ.",
+        "am": "አንድነትን የሚናገር ቃል፦ የኢትዮጵያ ኦርቶዶክስ ቤተክርስቲያን የክርስቶስን ማንነት እንዴት እንደምትረዳ።"
+      },
+      "pullQuote": {
+        "en": "He is one Lord, fully God and fully human, who saves us with his whole being.",
+        "am": "እርሱ አንድ ጌታ፣ ሙሉ አምላክና ሙሉ ሰው ነው፤ በሙሉ ማንነቱም ያድነናል።"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "One person, fully God and fully man",
+            "am": "አንድ አካል፣ ሙሉ አምላክና ሙሉ ሰው"
+          },
+          "body": {
+            "en": [
+              "Tewahedo is a Ge'ez word meaning 'made one' or 'united.' It expresses the Church's faith that in Jesus Christ the divine and human natures are united in one person, without confusion, change, division or separation.",
+              "This faith was confessed by the early ecumenical councils and expressed in the teaching of St. Cyril of Alexandria: 'one incarnate nature of God the Word.' The Oriental Orthodox churches, including the Ethiopian Orthodox Tewahedo Church, have maintained this miaphysite confession since the Council of Chalcedon in 451."
+            ],
+            "am": [
+              "ተዋሕዶ የግዕዝ ቃል ሲሆን 'አንድ የተደረገ' ወይም 'የተዋሐደ' ማለት ነው። በኢየሱስ ክርስቶስ መለኮታዊውና ሰብአዊው ተፈጥሮ ያለ ምስቅልቅል፣ ያለ ለውጥ፣ ያለ መከፋፈልና ያለ መለያየት በአንድ አካል መዋሐዳቸውን የቤተክርስቲያኗን እምነት ይገልጣል።",
+              "ይህ እምነት በቀደሙት ዓለም አቀፍ ጉባኤዎች የተነገረና በቅዱስ ቄርሎስ የእስክንድርያ ትምህርት 'የአምላክ ቃል አንድ ሥጋ የለበሰ ተፈጥሮ' በሚለው ቃል የተገለጸ ነው። የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን ጨምሮ ምሥራቃዊ ኦርቶዶክስ አብያተ ክርስቲያናት ከ451 ዓ.ም. ከኬልቄዶን ጉባኤ በኋላ ይህን በ'ሚያፊዚት' ተብሎ የሚጠራውን እምነት ጠብቀዋል።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "Why the name matters",
+            "am": "ስሙ ለምን አስፈለገ"
+          },
+          "body": {
+            "en": [
+              "Christians of different traditions use different words to describe how God became human. For Ethiopian Orthodox Christians, 'Tewahedo' guards a precious balance: Christ is not divided into two persons, nor is his humanity swallowed up by his divinity. He is one Lord, fully God and fully human, who saves us with his whole being."
+            ],
+            "am": [
+              "የተለያዩ ወጎች ክርስቲያኖች እግዚአብሔር እንዴት ሰው እንደሆነ ለመግለጽ የተለያዩ ቃላትን ይጠቀማሉ። ለኢትዮጵያ ኦርቶዶክስ ክርስቲያኖች ግን 'ተዋሕዶ' ውድ ሚዛንን ይጠብቃል፦ ክርስቶስ በሁለት አካላት አይከፈልም፤ ሰብአዊነቱም በመለኮቱ አይዋጥም። እርሱ አንድ ጌታ፣ ሙሉ አምላክና ሙሉ ሰው ነው፤ በሙሉ ማንነቱም ያድነናል።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "A faith to be lived",
+            "am": "በሕይወት የሚኖር እምነት"
+          },
+          "body": {
+            "en": [
+              "The doctrine of Tewahedo is not an abstract puzzle. It shapes how the Church prays, fasts, celebrates the sacraments and honours the saints. When we say that God became one with us in Christ, we are saying that our humanity can be healed and lifted into communion with God."
+            ],
+            "am": [
+              "የተዋሕዶ ትምህርት ረቂቅ እንቆቅልሽ አይደለም። ቤተክርስቲያኗ እንዴት እንደምትጸልይ፣ እንደምትጾም፣ ምሥጢራትን እንደምታከብርና ቅዱሳንን እንደምታከብር ይቀርጻል። እግዚአብሔር በክርስቶስ ከእኛ ጋር አንድ ሆኗል ስንል ሰብአዊነታችን ተፈውሶ ከእግዚአብሔር ጋር ወደ ኅብረት ሊነሳ ይችላል ማለታችን ነው።"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "liturgy-and-geez",
+      "category": { "en": "Worship", "am": "አምልኮ" },
+      "readingTime": 5,
+      "title": {
+        "en": "The Divine Liturgy and the Ge'ez language",
+        "am": "ቅዱስ ቁርባንና የግዕዝ ቋንቋ"
+      },
+      "excerpt": {
+        "en": "Why the Church prays in a language millions no longer speak — and what that language carries.",
+        "am": "ቤተክርስቲያኗ በሚሊዮኖች የማይናገሩት ቋንቋ ለምን እንደምትጸልይ — እና ቋንቋው ምን እንደሚሸከም።"
+      },
+      "pullQuote": {
+        "en": "A young worshipper prays with words that were sung in Aksum more than a thousand years ago.",
+        "am": "በአዲስ አበባ ያለ ወጣት ከሺህ ዓመታት በላይ በአክሱም የተዘመሩ ቃላትን በጸሎት ይጠቀማል።"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "A living language of worship",
+            "am": "ሕያው የአምልኮ ቋንቋ"
+          },
+          "body": {
+            "en": [
+              "Ge'ez is an ancient South Semitic language that became the liturgical language of the Ethiopian Orthodox Tewahedo Church. Today it is no longer spoken as a mother tongue, yet it remains the voice of the Church's liturgy, Scripture readings and sacred chant.",
+              "Because Ge'ez has changed little over the centuries, a young worshipper in Addis Ababa prays with words that were sung in Aksum more than a thousand years ago. The language is a living link to the Church's past."
+            ],
+            "am": [
+              "ግዕዝ የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የአምልኮ ቋንቋ የሆነ ጥንታዊ የደቡብ ሴማዊ ቋንቋ ነው። ዛሬ እንደ እናት ቋንቋ ማንም ባይናገርበትም የቤተክርስቲያኗ ሥነ ሥርዓት፣ የመጽሐፍ ቅዱስ ንባብና የቅዱስ ዜማ ድምፅ ሆኖ ቀጥሏል።",
+              "ግዕዝ በመቶ ዘመናት ብዙም ስላልተለወጠ በአዲስ አበባ ያለ ወጣት ከሺህ ዓመታት በላይ በአክሱም የተዘመሩ ቃላትን በጸሎት ይጠቀማል። ቋንቋው ከቤተክርስቲያኗ ያለፈ ታሪክ ጋር የሚያገናኝ ሕያው ድልድይ ነው።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "What happens in the Liturgy",
+            "am": "በቅዱስ ቁርባን ምን ይከሰታል"
+          },
+          "body": {
+            "en": [
+              "The Divine Liturgy (Qeddase) is offered on consecrated altars and centres on the Eucharistic prayer. Psalms and hymns prepare the community, Scripture is read, the Creed is professed, and bread and wine are offered and received as the Body and Blood of Christ. Incense, vestments, the tabot and the chant of the Church's cantors all draw the senses toward the mystery being celebrated."
+            ],
+            "am": [
+              "ቅዱስ ቁርባን (ቅዳሴ) በተቀደሱ መሠዊያዎች ላይ የሚቀርብ ሲሆን ማዕከሉም የቅዱስ ቁርባን ጸሎት ነው። መዝሙራትና ዝማሬዎች ማኅበረሰቡን ያዘጋጃሉ፣ መጽሐፍ ቅዱስ ይነበባል፣ እምነት ይገለጻል፣ እንጀራና ወይንም ተቀብለው የክርስቶስ ሥጋና ደም ሆነው ይቀበላሉ። ዕጣን፣ ልብሰ ቅዳሴ፣ ታቦትና የቤተክርስቲያኗ የዜማ ባለሙያዎች ዝማሬ ሁሉ የስሜት ሕዋሳትን ወደሚከበረው ምሥጢር ይስባሉ።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "Following along",
+            "am": "አብሮ መከተል"
+          },
+          "body": {
+            "en": [
+              "You do not need to understand every word to pray. Listen to the rhythm of the chant, watch the movements of the liturgy and let the stillness do its work. If you wish to learn more, ask about Ge'ez classes or a bilingual prayer book."
+            ],
+            "am": [
+              "እያንዳንዱን ቃል መረዳት ለመጸለይ አያስፈልግም። የዜማውን ሥርዓት ያዳምጡ፣ የአምልኮውን እንቅስቃሴ ይመልከቱ፣ ፀጥታውም ሥራውን ይሥራ። የበለጠ መማር ከፈለጉ ስለ ግዕዝ ክፍሎች ወይም ስለ ሁለት ቋንቋ የጸሎት መጽሐፍ ይጠይቁ።"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fasting-and-feasting",
+      "category": { "en": "Spiritual life", "am": "መንፈሳዊ ሕይወት" },
+      "readingTime": 4,
+      "title": {
+        "en": "Fasting and feasting",
+        "am": "ጾምና በዓል"
+      },
+      "excerpt": {
+        "en": "Why the Ethiopian Orthodox Church fasts so often — and what the feasts reveal.",
+        "am": "የኢትዮጵያ ኦርቶዶክስ ቤተክርስቲያን ብዙ ጊዜ የምትጾመው ለምን እንደሆነ — በዓላቱም ምን እንደሚገልጹ።"
+      },
+      "pullQuote": {
+        "en": "Fasting makes the feasts shine.",
+        "am": "ጾም በዓላትን የበለጠ ያበራል።"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Why fast?",
+            "am": "ለምን ይጾማል"
+          },
+          "body": {
+            "en": [
+              "Fasting is one of the oldest practices of Christian devotion. In the Ethiopian Orthodox Tewahedo Church it is understood as a school of repentance, self-control and compassion: by setting aside food for a time, the believer learns to hunger for God and to remember the poor.",
+              "The Church fasts on Wednesdays and Fridays, during the Great Lent of Hudade, and in other seasons such as Advent, Nineveh, the Fast of the Apostles and the Fast of the Dormition. On fasting days the faithful typically abstain from animal products and eat a simpler, plant-based diet, often breaking their fast in the afternoon."
+            ],
+            "am": [
+              "ጾም ከጥንታዊ የክርስቲያናዊ አምልኮ ልማዶች አንዱ ነው። በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ጾም የንስሐ፣ የራስን መግዛትና የርኅራኄ ትምህርት ቤት ተደርጎ ይረዳል፤ ምግብን ለጊዜው በመተው አማኙ እግዚአብሔርን መጠገብንና ድሆችን ማስታወስን ይማራል።",
+              "ቤተክርስቲያኗ በረቡዕና በዓርብ፣ በአብይ ጾም (ሁዳዴ) እንዲሁም በገና፣ በነነዌ፣ በሐዋርያት ጾምና በዕረፍተ ማርያም ጾም እንደዚህም በሌሎች ወቅቶች ትጾማለች። በጾም ቀናት ምእመናን በተለምዶ ከእንስሳት ውጤቶች ይቆጠባሉ፤ ቀላልና በአትክልት የበዛ ምግብ በቀኑ በኋላ ይመገባሉ።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "Feasting as praise",
+            "am": "በዓል እንደ ምስጋና"
+          },
+          "body": {
+            "en": [
+              "Fasting makes the feasts shine. On great days like Gena, Timket, Fasika and the feasts of Mary, the Church breaks her fast with joy, gathers for liturgy, shares food and visits family. Feasting is not indulgence; it is thanksgiving for the goodness of God and a foretaste of the heavenly banquet."
+            ],
+            "am": [
+              "ጾም በዓላትን የበለጠ ያበራል። በገና፣ በጥምቀት፣ በፋሲካና በማርያም በዓላት በመሳሰሉ ታላላቅ ቀናት ቤተክርስቲያኗ ጾሟን በደስታ ትፈታለች፣ ለቅዳሴ ትሰበሰባለች፣ ምግብ ትጋራለች ቤተሰቦችንም ትጎበኛለች። በዓል መፍታት ራስን ማዝናናት አይደለም፤ ለእግዚአብሔር ቸርነት ምስጋና ማቅረብና የሰማይን ሠናት ቅድም ቅምሻ ማሰብ ነው።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "A rhythm of grace",
+            "am": "የጸጋ ሥርዓት"
+          },
+          "body": {
+            "en": [
+              "Fasting and feasting together form a rhythm that trains the whole person — body, mind and spirit — to receive everything as gift. The Church does not ask this of visitors, but she invites everyone to discover the freedom it brings."
+            ],
+            "am": [
+              "ጾምና በዓል አብረው ሰውን ሙሉ በሙሉ — ሰውነትን፣ አእምሮንና መንፈስን — ሁሉንም እንደ ስጦታ እንዲቀበል የሚያሠለጥን ሥርዓት ይፈጥራሉ። ቤተክርስቲያኗ ይህን ከእንግዶች አትጠይቅም፤ ነገር ግን የሚሰጠውን ነፃነት እንዲያገኙ ሁሉንም ትጋብዛለች።"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mary-mother-of-god",
+      "category": { "en": "Mary", "am": "ማርያም" },
+      "readingTime": 4,
+      "title": {
+        "en": "Mary, the Theotokos",
+        "am": "ማርያም፣ ወላዲተ አምላክ"
+      },
+      "excerpt": {
+        "en": "Why the Ethiopian Orthodox Church gives Mary a place of honour.",
+        "am": "የኢትዮጵያ ኦርቶዶክስ ቤተክርስቲያን ለማርያም የክብር ስፍራ የምትሰጣት ለምን እንደሆነ።"
+      },
+      "pullQuote": {
+        "en": "Icons of the Virgin and Child are a Gospel in colour: God has become close to us.",
+        "am": "የእመቤታችንና የልጇ ሥዕል በቀለም የተጻፈ ወንጌል ነው፣ ማለትም እግዚአብሔር ወደ እኛ መቅረቡን ያሳያል።"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "The Mother of God",
+            "am": "የእግዚአብሔር እናት"
+          },
+          "body": {
+            "en": [
+              "The Ethiopian Orthodox Tewahedo Church calls Mary 'Wäladitä Amlak' — the Mother of God. This title is not about Mary's own divinity; it is about who her Son is. If Jesus is truly God, then the one who bore him is truly the Mother of God.",
+              "This confession was upheld by the Council of Ephesus in 431. In the Tewahedo tradition, Mary is honoured as the pure, humble woman who said yes to God's call and became the doorway through which the Word of God entered the world."
+            ],
+            "am": [
+              "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ማርያምን 'ወላዲተ አምላክ' — የእግዚአብሔር እናት — ብላ ትጠራታለች። ይህ ማዕረግ ስለ ማርያም መለኮታዊነት አይደለም፤ ስለ ልጇ ማንነት ነው። ኢየሱስ በእርግጥ እግዚአብሔር ከሆነ የወለደችው በእርግጥ የእግዚአብሔር እናት ናት።",
+              "ይህ እምነት በ431 ዓ.ም. በኤፌሶን ጉባኤ ተረጋግጧል። በተዋሕዶ ወግ ማርያም ለእግዚአብሔር ጥሪ 'ኑር' ያለች፣ ንጹሕና ትሑት ሴት ሆና የእግዚአብሔር ቃል ወደ ዓለሙ የገባበት በር ለመሆን በክብር ትከበራለች።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "Honour, not worship",
+            "am": "ክብር እንጂ አምልኮ አይደለም"
+          },
+          "body": {
+            "en": [
+              "The Church distinguishes between the worship offered to God alone and the honour given to Mary and the saints. Mary is loved as the first disciple, the model of faith and the mother who points us always toward her Son. Icons of the Virgin and Child are therefore a Gospel in colour: God has become close to us."
+            ],
+            "am": [
+              "ቤተክርስቲያኗ ለእግዚአብሔር ብቻ የሚቀርበውን አምልኮና ለማርያምና ለቅዱሳን የሚሰጠውን ክብር ትለያለች። ማርያም እንደ መጀመሪያ ደቀ መንት፣ እንደ የእምነት ምሳሌና ሁልጊዜ ወደ ልጇ የምትመራን እናት ትወዳለች። የእመቤታችንና የልጇ ሥዕል በቀለም የተጻፈ ወንጌል ነው፣ ማለትም እግዚአብሔር ወደ እኛ መቅረቡን ያሳያል።"
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "A covenant of mercy",
+            "am": "የምሕረት ቃል ኪዳን"
+          },
+          "body": {
+            "en": [
+              "Ethiopian Christians often turn to Mary in prayer, especially through the Weddase Maryam and the prayer of the covenant of mercy (Kidanä Méhrät). In her they see a mother who intercedes for her children and who encourages them to trust her Son. This devotion is a family inheritance, taught from childhood through hymn and story."
+            ],
+            "am": [
+              "የኢትዮጵያ ክርስቲያኖች በተለይ በውዳሴ ማርያምና በኪዳነ ምሕረት ጸሎት ወደ ማርያም ይመለሳሉ። በእርሷ ስለ ልጆቿ የምታማልድና በልጇ እንዲተማመኑ የምታበረታታ እናትን ያያሉ። ይህ አክብሮት በዝማሬና በታሪክ ከልጅነት ጀምሮ የሚማሩት የቤተሰብ ቅርስ ነው።"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "seo": {
+    "title": {
+      "en": "Services",
+      "am": "አገልግሎቶች"
+    },
+    "description": {
+      "en": "Discover the services of Shasho Mariam Church: Divine Liturgy, daily prayers, Sunday School, religious education, Zema and pastoral care.",
+      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያንን አገልግሎቶች ይወቁ፤ ቅዱስ ቁርባን፣ ዕለታዊ ጸሎት፣ ሰንበት ትምህርት፣ ሃይማኖታዊ ትምህርት፣ ዜማና የነፍስ እረኝነት።"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Worship & Service",
+      "am": "አምልኮና አገልግሎት"
+    },
+    "title": {
+      "en": "Gathered in prayer, sent to serve",
+      "am": "በጸሎት ተሰብስበን፣ ለአገልግሎት ተልከን"
+    },
+    "lead": {
+      "en": "From the Divine Liturgy to the quiet work of caring for neighbours, the life of the Church is one movement of worship and love.",
+      "am": "ከቅዱስ ቁርባን እስከ ጎረቤቶችን የመንከባከብ ፀጥተኛ ሥራ፣ የቤተክርስቲያኗ ሕይወት አንድ የአምልኮና የፍቅር እንቅስቃሴ ነው።"
+    },
+    "image": "gallery/liturgy-worshippers-720.webp",
+    "imageAlt": {
+      "en": "Worshippers in white shawls during the Divine Liturgy.",
+      "am": "በቅዱስ ቁርባን ሥነ ሥርዓት ወቅት ነጭ ሽማ የተጎናጸፉ ምእመናን።"
+    },
+    "imageCredit": {
+      "en": "Photo: Solomon.abt · CC BY-SA 4.0",
+      "am": "ፎቶ፦ Solomon.abt · CC BY-SA 4.0"
+    }
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "The heart of parish life",
+      "am": "የቤተክርስቲያኗ ሕይወት ማዕከል"
+    },
+    "title": {
+      "en": "Prayer, learning and care",
+      "am": "ጸሎት፣ ትምህርትና እንክብካቤ"
+    },
+    "paragraphs": {
+      "en": [
+        "The Church's first work is worship: to stand before God on behalf of the world and to receive his grace in the sacraments. From that fountain flow teaching, fellowship and service to those in need.",
+        "Below is an introduction to the main services of parish life. Service times are being confirmed with the church office; please contact the parish before planning your visit."
+      ],
+      "am": [
+        "የቤተክርስቲያኗ የመጀመሪያ ሥራ አምልኮ ነው፤ ማለትም ስለ ዓለሙ በእግዚአብሔር ፊት መቆምና በምሥጢራት ጸጋውን መቀበል። ከዚያ ምንጭ ትምህርት፣ ኅብረትና ለችግረኞች አገልግሎት ይፈሳሉ።",
+        "ከዚህ በታች የቤተክርስቲያኗ ዋና ዋና አገልግሎቶች መግቢያ ቀርቧል። የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ቢሮ ጋር በማረጋገጥ ላይ ናቸው፤ እባክዎ ከመምጣትዎ በፊት ቤተክርስቲያኗን ያግኙ።"
+      ]
+    }
+  },
+  "scheduleNote": {
+    "en": "Service times are being confirmed with the parish. Please check back soon or contact the church office before travelling.",
+    "am": "የአገልግሎት ሰዓቶች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ናቸው። እባክዎ በቅርቡ ተመልሰው ይመልከቱ ወይም ከመንቀሳቀስዎ በፊት የቤተክርስቲያኗን ቢሮ ያግኙ።"
+  },
+  "items": [
+    {
+      "id": "divine-liturgy",
+      "icon": "church",
+      "title": { "en": "Divine Liturgy", "am": "ቅዱስ ቁርባን" },
+      "summary": {
+        "en": "The Eucharistic sacrifice at the centre of the Church's life.",
+        "am": "በቤተክርስቲያኗ ሕይወት ማዕከል የሚገኘው የቅዱስ ቁርባን ሥነ ሥርዓት።"
+      },
+      "description": {
+        "en": "Celebrated in Ge'ez with solemn prayers, Scripture, chant, incense and the veneration of the tabot. The faithful gather to receive the Body and Blood of Christ and to be sent out in love.",
+        "am": "በግዕዝ ቋንቋ በከበረ ጸሎት፣ በመጽሐፍ ቅዱስ ንባብ፣ በዜማ፣ በዕጣንና በታቦት አክብሮት ይከበራል። ምእመናን የክርስቶስን ሥጋና ደም ለመቀበልና በፍቅር ወደ ውጭ ለመላክ ይሰበሰባሉ።"
+      },
+      "schedule": null
+    },
+    {
+      "id": "daily-prayers",
+      "icon": "sunrise",
+      "title": { "en": "Daily Prayers", "am": "የዕለታዊ ጸሎት" },
+      "summary": {
+        "en": "The rhythm of prayer that sanctifies each day.",
+        "am": "እያንዳንዱን ቀን የሚቀድሰው የጸሎት ሥርዓት።"
+      },
+      "description": {
+        "en": "The Church's daily offices of praise, thanksgiving and intercession gather the faithful at the hours of the day and keep the community close to God.",
+        "am": "የቤተክርስቲያኗ ዕለታዊ የምስጋና፣ የአመልካችነትና የማማለድ ጸሎቶች ምእመናንን በቀኑ ሰዓታት የሚሰበስቡና ማኅበረሰቡን ከእግዚአብሔር አቅራቢያ የሚያደርጉ ናቸው።"
+      },
+      "schedule": null
+    },
+    {
+      "id": "sunday-school",
+      "icon": "book-open",
+      "title": { "en": "Sunday School", "am": "ሰንበት ትምህርት" },
+      "summary": {
+        "en": "Forming children and young people in the faith.",
+        "am": "ልጆችንና ወጣቶችን በእምነት ማስተማር።"
+      },
+      "description": {
+        "en": "Children and young people learn Scripture, Church history, Ge'ez reading, hymns and the teachings of the Tewahedo tradition in a warm, structured setting.",
+        "am": "ልጆችና ወጣቶች የመጽሐፍ ቅዱስን ትምህርት፣ የቤተክርስቲያንን ታሪክ፣ የግዕዝን ንባብ፣ ዝማሬዎችንና የተዋሕዶን ወግ በሞቀና በተደራጀ መልኩ ይማራሉ።"
+      },
+      "schedule": null
+    },
+    {
+      "id": "religious-education",
+      "icon": "graduation-cap",
+      "title": { "en": "Religious Education", "am": "ሃይማኖታዊ ትምህርት" },
+      "summary": {
+        "en": "Going deeper in understanding and discipleship.",
+        "am": "በእውቀትና በደቀ መንበትነት ወደ ጥልቀት መሄድ።"
+      },
+      "description": {
+        "en": "Classes and study circles for adults and older students who wish to understand the faith more deeply — its Scripture, doctrine, worship and history.",
+        "am": "እምነቱን — መጽሐፍ ቅዱሱን፣ ትምህርቱን፣ አምልኮቱንና ታሪኩን — በጥልቀት ለመረዳት ለሚፈልጉ ጎልማሶችና ትልቅ ተማሪዎች የሚሰጡ ክፍሎችና የጥናት ክበቦች።"
+      },
+      "schedule": null
+    },
+    {
+      "id": "zema-choir",
+      "icon": "music",
+      "title": { "en": "Zema & Choir", "am": "ዜማና መዘምራን" },
+      "summary": {
+        "en": "Sacred chant offered with one voice.",
+        "am": "በአንድ ድምፅ የሚቀርብ የቤተክርስቲያን ዜማ።"
+      },
+      "description": {
+        "en": "The Church's ancient chant is sung by trained choirs and congregants, accompanied by the kebero drum and tsenatsel sistrum, carrying the prayers of the liturgy.",
+        "am": "የቤተክርስቲያኗ ጥንታዊ ዜማ በሰለጠኑ መዘምራንና በምእመናን ይዘመራል፤ በከበሮና በጸናጽል ተጨምሮ የሥነ ሥርዓቱን ጸሎቶች ይሸከማል።"
+      },
+      "schedule": null
+    },
+    {
+      "id": "pastoral-care",
+      "icon": "heart-handshake",
+      "title": { "en": "Pastoral Care", "am": "የነፍስ እረኝነት" },
+      "summary": {
+        "en": "Walking with one another in joy and sorrow.",
+        "am": "በደስታና በሐዘን አብሮ መጓዝ።"
+      },
+      "description": {
+        "en": "Prayer, counsel and practical support for the sick, the bereaved, families and anyone in need. Please speak with a priest or the parish office.",
+        "am": "ለታመሙ፣ ለሐዘንተኞች፣ ለቤተሰቦችና ችግር ላጋጠማቸው ሁሉ ጸሎት፣ ምክርና ተግባራዊ ድጋፍ። እባክዎ ከካህን ወይም ከቤተክርስቲያኗ ቢሮ ጋር ይነጋገሩ።"
+      },
+      "schedule": null
+    }
+  ],
+  "expect": {
+    "eyebrow": {
+      "en": "Before you come",
+      "am": "ከመምጣትዎ በፊት"
+    },
+    "title": {
+      "en": "Preparing for worship",
+      "am": "ለአምልኮ መዘጋጀት"
+    },
+    "lead": {
+      "en": "Guests are warmly welcome at any service. Customs differ from place to place, so the simplest guide is to follow the example of those around you.",
+      "am": "እንግዶች በማንኛውም አገልግሎት በደስታ ይቀበላሉ። ልማዶች ከስፍራ በስፍራ ስለሚለያዩ ቀላሉ መመሪያ በዙሪያዎ ያሉትን ሰዎች መምሰል ነው።"
+    },
+    "tips": [
+      {
+        "title": { "en": "Dress modestly", "am": "በአክብሮት ይልበሱ" },
+        "text": {
+          "en": "Choose clean, modest clothing suitable for a sacred space.",
+          "am": "ለቅዱስ ስፍራ የሚመጥን ንጹሕና አክባሪ ልብስ ይምረጡ።"
+        }
+      },
+      {
+        "title": { "en": "Remove your shoes", "am": "ጫማዎን ያውልቁ" },
+        "text": {
+          "en": "As is customary in Ethiopian Orthodox churches, many worshippers remove their shoes at the entrance.",
+          "am": "በኢትዮጵያ ኦርቶዶክስ አብያተ ክርስቲያናት እንደሚለማመደው ብዙ ምእመናን በመግቢያው ጫማቸውን ያወልቃሉ።"
+        }
+      },
+      {
+        "title": { "en": "Cover your head", "am": "ራስዎን ይሸፍኑ" },
+        "text": {
+          "en": "Women traditionally wear a light shawl (netela) over the head; men and women sit in separate areas.",
+          "am": "ሴቶች በተለምዶ ቀላል ነጠላ በራሳቸው ላይ ያደርጋሉ፤ ወንዶችና ሴቶችም በተለያዩ ስፍራዎች ይቀመጣሉ።"
+        }
+      },
+      {
+        "title": { "en": "Come with reverence", "am": "በአክብሮት ይምጡ" },
+        "text": {
+          "en": "Keep phones silent, move calmly and do not take photographs during worship without permission.",
+          "am": "ስልኮችን ዝም ያድርጉ፣ በፀጥታ ይንቀሳቀሱ፤ ያለፈቃድም በአምልኮ ወቅት ፎቶ አያንሱ።"
+        }
+      }
+    ],
+    "note": {
+      "en": "Customs may vary by parish and occasion. If you are unsure, ask a priest or usher.",
+      "am": "ልማዶች እንደ ቤተክርስቲያኑና እንደ ወቅቱ ሊለያዩ ይችላሉ። እርግጠኛ ካልሆኑ ካህኑን ወይም አስተናጋጁን ይጠይቁ።"
+    },
+    "image": "gallery/liturgical-drums-720.webp",
+    "imageAlt": {
+      "en": "Traditional kebero drums used in Ethiopian Orthodox worship.",
+      "am": "በኢትዮጵያ ኦርቶዶክስ አምልኮ የሚያገለግሉ ባህላዊ ከበሮዎች።"
+    },
+    "imageCredit": {
+      "en": "Photo: A. Davey · CC BY 2.0",
+      "am": "ፎቶ፦ A. Davey · CC BY 2.0"
+    }
+  },
+  "sacraments": {
+    "title": {
+      "en": "Sacraments and rites",
+      "am": "ምሥጢራትና ሥነ ሥርዓቶች"
+    },
+    "text": {
+      "en": "Baptism, chrismation, marriage, anointing of the sick and funeral services are celebrated according to the rites of the Church. Arrangements are made through the parish clergy; please speak with them before setting a date.",
+      "am": "ጥምቀት፣ ቅባተ ሜሮን፣ ጋብቻ፣ የበሽተኞች ቅባትና የቀብር ሥነ ሥርዓቶች በቤተክርስቲያኗ ሥርዓት መሠረት ይከበራሉ። ዝግጅቱ በቤተክርስቲያኗ ካህናት በኩል ይደረጋል፤ እባክዎ ቀን ከመወሰንዎ በፊት ከእነሱ ጋር ይነጋገሩ።"
+    }
+  }
+}
