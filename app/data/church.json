@@ -14,12 +14,12 @@
     "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
   },
   "address": {
-    "en": "Kebele 36, Ethiopia",
-    "am": "ቀበሌ 36፣ ኢትዮጵያ"
+    "en": "Shasho Mariam, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia",
+    "am": "ሻሾ ማርያም፣ ቀበሌ 36፣ ስማዳ ወረዳ፣ ደቡብ ጎንደር ዞን፣ አማራ ክልል፣ ኢትዮጵያ"
   },
   "addressNote": {
-    "en": "Address taken from the public Google Maps listing for Shasho St. Maryam Church; awaiting confirmation from the parish.",
-    "am": "አድራሻው ለሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው፤ በቤተክርስቲያኑ እስኪረጋገጥ ይቀራል።"
+    "en": "Map pin based on the public Google Maps listing for Shasho St. Maryam Church in Simada Woreda, South Gondar Zone.",
+    "am": "የካርታው መለያ በደቡብ ጎንደር ዞን በስማዳ ወረዳ ለሚገኘው ሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው።"
   },
   "coordinates": {
     "lat": 11.2244948,

@@ -215,9 +215,9 @@ onBeforeUnmount(() => {
 
         <div class="shrink-0 border-t border-gold/25 bg-burgundy-deep/60 px-6 py-6 sm:px-8">
           <div class="flex items-center justify-between gap-4">
-            <p class="flex items-center gap-2.5 text-sm text-ivory/75">
-              <AppIcon name="map-pin" :size="17" class="shrink-0 text-gold" />
-              <span>{{ t(church.address) }}</span>
+            <p class="flex min-w-0 items-start gap-2.5 text-sm text-ivory/75">
+              <AppIcon name="map-pin" :size="17" class="mt-0.5 shrink-0 text-gold" />
+              <span class="min-w-0 break-words">{{ t(church.address) }}</span>
             </p>
             <div
               class="flex items-center rounded-sm border border-gold/45 p-0.5"

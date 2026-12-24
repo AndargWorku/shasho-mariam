@@ -1,16 +1,18 @@
 # Shasho Mariam Church website
 
-A static, bilingual (English / Amharic), accessible informational website for **Shasho Mariam Ethiopian Orthodox Tewahedo Church** in Kebele 36, Ethiopia.
+A static, bilingual (English / Amharic), accessible informational website for **Shasho Mariam Ethiopian Orthodox Tewahedo Church** in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia.
 
 Built with Nuxt 4, Vue 3, TypeScript and Tailwind CSS. All content lives in local JSON files under `app/data/`, and the site is deployed as plain static files.
 
-## Important: provisional content
+## Important: confirmed and pending content
 
-Only a small amount of public information about this parish was available when the site was built:
+The church location is:
 
-- The public Google Maps listing (`ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church`), which gives the category, address (`Kebele 36, Ethiopia`) and coordinates (`11.2244948, 38.3597003`).
+**Shasho Mariam, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia**
 
-Everything else specific to the parish — service times, phone, email, social media, local history, landmarks and approved recordings — is **intentionally marked as pending confirmation** and must not be invented. The address and coordinates are also labelled provisional until the parish confirms them.
+The map pin uses coordinates `11.2244948, 38.3597003` from the public Google Maps listing (`ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church`); local road names, entrances and transport advice are still being confirmed.
+
+Everything else specific to the parish — service times, phone, email, social media, local history, landmarks, local feast programmes and approved recordings — is **intentionally marked as pending confirmation** and must not be invented.
 
 The wider Ethiopian Orthodox Tewahedo Church background copy (history context, feasts, teachings and worship customs) is general heritage material. It is not an official statement from the parish or the Church, and the Amharic copy has not been reviewed by a native Amharic or Church reviewer. Both should be reviewed before launch.
 
@@ -73,7 +75,7 @@ All copy is in `app/data/`. Bilingual fields use the shape:
 
 Files:
 
-- `church.json` — parish name, address, coordinates, map embed/links and the provisional listing note.
+- `church.json` — parish name, address, coordinates, map embed/links and the map-pin note.
 - `navigation.json` — header and mobile navigation labels and routes.
 - `ui.json` — shared strings: buttons, quick info labels, footer, gallery viewer labels, 404 text and the closing call-to-action band.
 - `home.json`, `about.json`, `services.json`, `events.json`, `teachings.json`, `gallery.json`, `visit.json`, `contact.json` — page content and per-page SEO text.
@@ -97,7 +99,7 @@ Hero and other large images live in `public/images/`. Referencing a path ending 
 
 - Service times: `services.json` (`items[].schedule`), `home.json` (`visit.timesValue`) and `visit.json` cards.
 - Phone, email and social links: `contact.json` `channels` and `visit.json` cards. Change `status` to `location` or update the placeholder text and set `actionLabel` / `actionHref`.
-- Address confirmation: update `church.json` and remove the provisional wording in `home.json`, `visit.json`, `about.json` and `contact.json` as appropriate.
+- Map pin, local directions and travel advice: update `church.json` coordinates/links and the travel wording in `visit.json` once the parish confirms them.
 - Recordings: no approved audio was supplied, so no audio player is included yet. Add an audio field to `TeachingArticle` in `app/types/content.ts` and render it in `app/pages/teachings/[slug].vue` once recordings are approved.
 
 After any content change, re-run `npm run generate`.
@@ -147,7 +149,7 @@ nuxt.config.ts              Modules, SEO defaults, sitemap, prerender config
 
 ## Pre-launch checklist
 
-- [ ] Confirm parish address, coordinates, service times, phone, email and social links with the parish.
+- [ ] Confirm the map pin, local directions, service times, phone, email and social links with the parish.
 - [ ] Review all general Church copy and remove or adjust anything the parish does not want stated as background.
 - [ ] Have the Amharic copy reviewed by a native speaker and a Church reviewer.
 - [ ] Replace the placeholder `NUXT_PUBLIC_SITE_URL` with the real domain.

@@ -5,8 +5,8 @@
       "am": "ይጎብኙን"
     },
     "description": {
-      "en": "Plan your visit to Shasho Mariam Church in Kebele 36, Ethiopia. Find our provisional map location, learn what to expect and prepare for a respectful first visit.",
-      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን በኢትዮጵያ ቀበሌ 36 ጉብኝትዎን ያቅዱ። ጊዜያዊውን የካርታ ቦታ ያግኙ፣ የሚጠበቀውን ይወቁና ለአክባሪ የመጀመሪያ ጉብኝት ይዘጋጁ።"
+      "en": "Plan your visit to Shasho Mariam Church in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia. Find our map location, learn what to expect and prepare for a respectful first visit.",
+      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ጉብኝትዎን ያቅዱ። የካርታ ቦታውን ያግኙ፣ የሚጠበቀውን ይወቁና ለአክባሪ የመጀመሪያ ጉብኝት ይዘጋጁ።"
     }
   },
   "hero": {
@@ -37,10 +37,10 @@
       "id": "address",
       "icon": "map-pin",
       "title": { "en": "Address", "am": "አድራሻ" },
-      "value": { "en": "Kebele 36, Ethiopia", "am": "ቀበሌ 36፣ ኢትዮጵያ" },
+      "value": { "en": "Shasho Mariam, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia", "am": "ሻሾ ማርያም፣ ቀበሌ 36፣ ስማዳ ወረዳ፣ ደቡብ ጎንደር ዞን፣ አማራ ክልል፣ ኢትዮጵያ" },
       "note": {
-        "en": "From the public Google Maps listing; awaiting confirmation from the parish.",
-        "am": "ከGoogle Maps ሕዝባዊ መዝገብ የተወሰደ፤ በቤተክርስቲያኑ እስኪረጋገጥ ይቀራል።"
+        "en": "Map pin based on the public Google Maps listing for Shasho St. Maryam Church.",
+        "am": "የካርታው መለያ ለሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው።"
       },
       "actionLabel": null,
       "actionHref": null
@@ -90,12 +90,12 @@
     },
     "paragraphs": {
       "en": [
-        "Shasho Mariam Church is listed at Kebele 36, Ethiopia, on the public Google Maps listing for ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church.",
-        "The map below uses the listing's coordinates. Because local place names and boundaries are still being verified with the parish, please treat the location as provisional and confirm before travelling."
+        "Shasho Mariam Church is in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia, and is listed on Google Maps as ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church.",
+        "The map below uses the coordinates from the public Google Maps listing. Please use the directions link for route guidance to the church."
       ],
       "am": [
-        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን በኢትዮጵያ ቀበሌ 36 እንደምትገኝ በGoogle Maps ሕዝባዊ መዝገብ ላይ ተመዝግባለች።",
-        "ከታች ያለው ካርታ የመዝገቡን መጋጠሚያዎች ይጠቀማል። የአካባቢው ስሞችና ወሰኖች ከቤተክርስቲያኗ ጋር በማረጋገጥ ላይ ስለሆኑ ቦታውን ጊዜያዊ አድርገው ያስቡና ከመንቀሳቀስዎ በፊት ያረጋግጡ።"
+        "ሻሾ ቅድስት ማርያም ቤተክርስቲያን በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ የምትገኝ ሲሆን በGoogle Maps ላይ እንደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን | Shasho St. Maryam Church ተመዝግባለች።",
+        "ከታች ያለው ካርታ የGoogle Maps ሕዝባዊ መዝገብ መጋጠሚያዎችን ይጠቀማል። እባክዎ ወደ ቤተክርስቲያኗ ለሚያደርሰው መንገድ የአቅጣጫ አገናኙን ይጠቀሙ።"
       ]
     },
     "coordinatesLabel": { "en": "Coordinates", "am": "መጋጠሚያዎች" },
@@ -108,8 +108,8 @@
       "am": "መዝገብ፦ Google Maps place ID ChIJD2kYtxbLRRYRf9mkNxeOcWU"
     },
     "mapTitle": {
-      "en": "Map showing the approximate location of Shasho Mariam Church",
-      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያንን ግምታዊ ቦታ የሚያሳይ ካርታ"
+      "en": "Map showing the location of Shasho Mariam Church in Simada Woreda, South Gondar Zone",
+      "am": "በደቡብ ጎንደር ዞን በስማዳ ወረዳ የሚገኘውን የሻሾ ቅድስት ማርያም ቤተክርስቲያንን ቦታ የሚያሳይ ካርታ"
     },
     "osmLabel": {
       "en": "© OpenStreetMap contributors",
@@ -122,17 +122,17 @@
       "am": "ከመንቀሳቀስዎ በፊት"
     },
     "title": {
-      "en": "Confirming the way",
-      "am": "መንገዱን ማረጋገጥ"
+      "en": "Finding the church",
+      "am": "መንገዱን ማግኘት"
     },
     "paragraphs": {
       "en": [
-        "The coordinates on this page come from a public listing and have not yet been checked on the ground by the parish. Local road names, entrances and transport advice are being confirmed.",
-        "If you are planning a first visit, please contact the church office in advance. Once parish directions are available, they will replace this note."
+        "The church is in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region. The map uses the coordinates from the public Google Maps listing; local road names, entrances and transport advice are being confirmed.",
+        "If you are planning a first visit, please contact the church office in advance. Once parish directions are available, they will be added here."
       ],
       "am": [
-        "በዚህ ገጽ ላይ ያሉት መጋጠሚያዎች ከሕዝባዊ መዝገብ የተወሰዱ ሲሆኑ በቤተክርስቲያኗ በመሬት ላይ ገና አልተረጋገጡም። የአካባቢው የመንገድ ስሞች፣ የመግቢያ ቦታዎችና የትራንስፖርት ምክሮች በማረጋገጥ ላይ ናቸው።",
-        "የመጀመሪያ ጉብኝት እያቀዱ ከሆነ እባክዎ አስቀድመው የቤተክርስቲያኗን ቢሮ ያግኙ። የቤተክርስቲያኗ አቅጣጫ ሲገኝ ይህን ማስታወሻ ይተካል።"
+        "ቤተክርስቲያኗ በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36፣ ሻሾ ትገኛለች። ካርታው የGoogle Maps ሕዝባዊ መዝገብ መጋጠሚያዎችን ይጠቀማል፤ የአካባቢው የመንገድ ስሞች፣ የመግቢያ ቦታዎችና የትራንስፖርት ምክሮች በማረጋገጥ ላይ ናቸው።",
+        "የመጀመሪያ ጉብኝት እያቀዱ ከሆነ እባክዎ አስቀድመው የቤተክርስቲያኗን ቢሮ ያግኙ። የቤተክርስቲያኗ አቅጣጫ ሲገኝ እዚህ ይታከላል።"
       ]
     },
     "landmarksTitle": {
@@ -140,8 +140,8 @@
       "am": "መለያ ምልክቶችና መግቢያዎች"
     },
     "landmarksText": {
-      "en": "A landmark guide for Shasho Mariam Church is being prepared with the community. Until it is published, please use the coordinates and contact the parish if you need help finding the church.",
-      "am": "የሻሾ ቅድስት ማርያም ቤተክርስቲያን የመለያ ምልክት መመሪያ ከማኅበረሰቡ ጋር እየተዘጋጀ ነው። እስኪታተም ድረስ እባክዎ መጋጠሚያዎቹን ይጠቀሙ፤ ቤተክርስቲያኗን ለማግኘት እርዳታ ከፈለጉ ቤተክርስቲያኗን ያግኙ።"
+      "en": "A landmark guide for Shasho Mariam Church in Simada Woreda is being prepared with the community. Until it is published, please use the coordinates and contact the parish if you need help finding the church.",
+      "am": "በስማዳ ወረዳ ለሚገኘው የሻሾ ቅድስት ማርያም ቤተክርስቲያን የመለያ ምልክት መመሪያ ከማኅበረሰቡ ጋር እየተዘጋጀ ነው። እስኪታተም ድረስ እባክዎ መጋጠሚያዎቹን ይጠቀሙ፤ ቤተክርስቲያኗን ለማግኘት እርዳታ ከፈለጉ ቤተክርስቲያኗን ያግኙ።"
     }
   },
   "etiquette": {

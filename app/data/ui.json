@@ -47,14 +47,14 @@
   },
   "footer": {
     "description": {
-      "en": "A parish of the Ethiopian Orthodox Tewahedo Church in Kebele 36, Ethiopia — a place of prayer, heritage and welcome.",
-      "am": "በኢትዮጵያ ቀበሌ 36 የሚገኘች የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል — የጸሎት፣ የቅርስና የእንግዳ ተቀባይነት ስፍራ።"
+      "en": "A parish of the Ethiopian Orthodox Tewahedo Church in Shasho, Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia — a place of prayer, heritage and welcome.",
+      "am": "በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36 በሻሾ የሚገኘች የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን አካል — የጸሎት፣ የቅርስና የእንግዳ ተቀባይነት ስፍራ።"
     },
     "explore": { "en": "Explore", "am": "ያስሱ" },
     "findUs": { "en": "Find us", "am": "እኛን ያግኙ" },
     "addressNote": {
-      "en": "Address from the public listing; awaiting parish confirmation.",
-      "am": "አድራሻው ከሕዝባዊ መዝገብ የተወሰደ፤ በቤተክርስቲያኑ ማረጋገጫ በመጠበቅ ላይ።"
+      "en": "Map pin based on the public Google Maps listing for Shasho St. Maryam Church.",
+      "am": "የካርታው መለያ ለሻሾ ቅድስት ማርያም ቤተክርስቲያን ከሚገኘው የGoogle Maps ሕዝባዊ መዝገብ የተወሰደ ነው።"
     },
     "contactPending": {
       "en": "Phone and email are being confirmed.",

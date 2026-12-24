@@ -5,8 +5,8 @@
       "am": "ሻሾ ቅድስት ማርያም ቤተክርስቲያን | የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
     },
     "description": {
-      "en": "Welcome to Shasho Mariam Church, an Ethiopian Orthodox Tewahedo parish in Kebele 36, Ethiopia. Explore our worship, feasts, teachings and how to visit.",
-      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን እንኳን በሰላም መጡ። በቀበሌ 36፣ ኢትዮጵያ የምትገኘውን የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን አምልኮ፣ በዓላት፣ ትምህርቶችና የጉብኝት መረጃ ይመልከቱ።"
+      "en": "Welcome to Shasho Mariam Church in Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region, Ethiopia — an Ethiopian Orthodox Tewahedo parish. Explore our worship, feasts, teachings and how to visit.",
+      "am": "ወደ ሻሾ ቅድስት ማርያም ቤተክርስቲያን በአማራ ክልል፣ ደቡብ ጎንደር ዞን፣ ስማዳ ወረዳ፣ ቀበሌ 36 እንኳን በሰላም መጡ። የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን አምልኮ፣ በዓላት፣ ትምህርቶችና የጉብኝት መረጃ ይመልከቱ።"
     }
   },
   "hero": {
@@ -23,8 +23,8 @@
       "am": "የጸሎት፣ የቅርስና የእንግዳ ተቀባይነት ስፍራ — የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ጥንታዊ እምነት በአምልኮ፣ በትምህርትና በማኅበረሰብ የሚኖርበት።"
     },
     "location": {
-      "en": "Kebele 36, Ethiopia",
-      "am": "ቀበሌ 36፣ ኢትዮጵያ"
+      "en": "Kebele 36, Simada Woreda, South Gondar Zone, Amhara Region",
+      "am": "ቀበሌ 36፣ ስማዳ ወረዳ፣ ደቡብ ጎንደር ዞን፣ አማራ ክልል"
     },
     "imageAlt": {
       "en": "Priests in colourful vestments carry icons of Saint Mary in a Timkat procession in Addis Ababa.",
@@ -213,8 +213,8 @@
       "am": "ሰዓቱ በማረጋገጥ ላይ ነው"
     },
     "note": {
-      "en": "Address and schedule are provisional until confirmed by the parish.",
-      "am": "አድራሻውና የአገልግሎት ሰዓቱ በቤተክርስቲያኑ እስኪረጋገጡ ጊዜያዊ ናቸው።"
+      "en": "Service times will be published once confirmed by the parish.",
+      "am": "የአገልግሎት ሰዓቶች በቤተክርስቲያኗ ከተረጋገጡ በኋላ ይታተማሉ።"
     }
   }
 }

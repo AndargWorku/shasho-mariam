@@ -55,11 +55,8 @@ onBeforeUnmount(() => {
               <AppIcon :name="card.icon" :size="20" />
             </span>
             <span
-              v-if="card.id !== 'directions'"
-              class="rounded-full border px-2.5 py-1 text-[10px] font-semibold"
-              :class="card.id === 'address'
-                ? 'border-gold/50 bg-gold-pale/40 text-gold-dark'
-                : 'border-cocoa/15 bg-ivory text-cocoa-muted'"
+              v-if="card.id === 'times' || card.id === 'contact'"
+              class="rounded-full border border-cocoa/15 bg-ivory px-2.5 py-1 text-[10px] font-semibold text-cocoa-muted"
             >
               {{ t(ui.pendingConfirmation) }}
             </span>
@@ -161,7 +158,7 @@ onBeforeUnmount(() => {
               referrerpolicy="no-referrer-when-downgrade"
             />
             <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-3 text-xs text-cocoa-soft">
-              <span>{{ t(ui.pendingConfirmation) }} · {{ t(church.address) }}</span>
+              <span>{{ t(church.address) }}</span>
               <a
                 href="https://www.openstreetmap.org/copyright"
                 target="_blank"

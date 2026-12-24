@@ -73,11 +73,9 @@ const lightboxIndex = ref<number | null>(null)
             {{ t(home.hero.welcome) }}
           </p>
 
-          <p class="mt-7 inline-flex items-center gap-2.5 border border-gold/35 bg-burgundy-deep/40 px-3.5 py-2 text-xs font-medium tracking-wide text-gold-light backdrop-blur-sm">
+          <p class="mt-7 inline-flex max-w-full items-center gap-2.5 border border-gold/35 bg-burgundy-deep/40 px-3.5 py-2 text-xs font-medium tracking-wide text-gold-light backdrop-blur-sm">
             <AppIcon name="map-pin" :size="15" class="shrink-0" />
             <span>{{ t(home.hero.location) }}</span>
-            <span class="h-1 w-1 rounded-full bg-gold/70" aria-hidden="true" />
-            <span class="text-ivory/65">{{ t(ui.pendingConfirmation) }}</span>
           </p>
 
           <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -468,10 +466,9 @@ const lightboxIndex = ref<number | null>(null)
               referrerpolicy="no-referrer-when-downgrade"
             />
             <div class="flex flex-wrap items-center justify-between gap-3 px-3 py-3">
-              <p class="flex items-center gap-2 text-xs text-cocoa-soft">
-                <AppIcon name="map-pin" :size="14" class="shrink-0 text-gold-dark" />
+              <p class="flex items-start gap-2 text-xs text-cocoa-soft">
+                <AppIcon name="map-pin" :size="14" class="mt-0.5 shrink-0 text-gold-dark" />
                 <span>{{ t(church.address) }}</span>
-                <span class="text-cocoa-muted">· {{ t(ui.pendingConfirmation) }}</span>
               </p>
               <a
                 :href="church.mapUrl"

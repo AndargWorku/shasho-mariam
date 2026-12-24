@@ -60,7 +60,6 @@ const year = new Date().getFullYear()
               <AppIcon name="map-pin" :size="17" class="mt-0.5 shrink-0 text-gold" />
               <span class="text-ivory/75">
                 {{ t(church.address) }}
-                <span class="mt-1 block text-xs text-ivory/45">{{ t(ui.pendingConfirmation) }}</span>
               </span>
             </p>
             <p class="flex gap-3">
