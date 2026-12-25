@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Localized } from '~/types/content'
-import { gallery } from '~/data'
+import { gallery } from '~/data/gallery'
 
 const { t } = useLocale()
 

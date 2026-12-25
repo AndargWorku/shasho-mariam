@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { services, ui } from '~/data'
+import { services } from '~/data/services'
+import { ui } from '~/data/ui'
 
 const { t } = useLocale()
 

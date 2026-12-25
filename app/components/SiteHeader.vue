@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { church, navigation, ui } from '~/data'
+import { church } from '~/data/church'
+import { navigation } from '~/data/navigation'
+import { ui } from '~/data/ui'
 
 const { locale, t, setLocale } = useLocale()
 const { isDark, toggleTheme } = useTheme()
@@ -73,7 +75,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-gold/30 bg-ivory/95 backdrop-blur-md">
+  <header class="sticky top-0 z-50 border-b border-gold/30 bg-ivory/97">
     <div class="mx-auto flex h-[4.75rem] max-w-7xl items-center justify-between gap-3 px-5 sm:px-8">
       <NuxtLink
         to="/"

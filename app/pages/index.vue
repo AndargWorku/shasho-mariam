@@ -1,6 +1,12 @@
 <script setup lang="ts">
 import type { GalleryItem } from '~/types/content'
-import { church, featuredEvents, featuredTeachings, findGalleryItem, gallery, home, navigation, teachings, ui } from '~/data'
+import { church } from '~/data/church'
+import { featuredEvents } from '~/data/events'
+import { findGalleryItem, gallery } from '~/data/gallery'
+import { home } from '~/data/home'
+import { navigation } from '~/data/navigation'
+import { featuredTeachings, teachings } from '~/data/teachings'
+import { ui } from '~/data/ui'
 
 const { locale, t } = useLocale()
 
@@ -189,7 +195,7 @@ const lightboxIndex = ref<number | null>(null)
               decoding="async"
             >
           </div>
-          <div class="absolute top-8 -right-2 flex h-20 w-20 items-center justify-center rounded-full border border-gold/45 bg-ivory/95 text-burgundy shadow-card backdrop-blur sm:h-24 sm:w-24 lg:-right-5" aria-hidden="true">
+          <div class="absolute top-8 -right-2 flex h-20 w-20 items-center justify-center rounded-full border border-gold/45 bg-ivory/95 text-burgundy shadow-card sm:h-24 sm:w-24 lg:-right-5" aria-hidden="true">
             <AppIcon name="cross" :size="36" :stroke-width="1.2" />
           </div>
           <p class="mt-4 pr-1 text-right text-[10px] leading-snug text-cocoa-muted">
@@ -402,7 +408,7 @@ const lightboxIndex = ref<number | null>(null)
                 <AppIcon name="maximize-2" :size="15" />
               </span>
             </span>
-            <span class="absolute top-2.5 right-2.5 rounded-sm bg-burgundy-deep/65 px-1.5 py-0.5 text-[9px] text-ivory/75 backdrop-blur-sm">
+            <span class="absolute top-2.5 right-2.5 rounded-sm bg-burgundy-deep/65 px-1.5 py-0.5 text-[9px] text-ivory/75">
               {{ item.credit.author }}
             </span>
           </button>

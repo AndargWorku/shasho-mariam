@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { GalleryItem } from '~/types/content'
-import { gallery, ui } from '~/data'
+import { gallery } from '~/data/gallery'
+import { ui } from '~/data/ui'
 
 const props = defineProps<{
   items: GalleryItem[]

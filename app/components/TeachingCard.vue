@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { TeachingArticle } from '~/types/content'
-import { ui } from '~/data'
+import { ui } from '~/data/ui'
 
 defineProps<{
   article: TeachingArticle

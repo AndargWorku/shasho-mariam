@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { church, navigation, ui } from '~/data'
+import { church } from '~/data/church'
+import { navigation } from '~/data/navigation'
+import { ui } from '~/data/ui'
 
 const { locale, t } = useLocale()
 const year = new Date().getFullYear()

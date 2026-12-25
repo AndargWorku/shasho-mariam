@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { EventItem } from '~/types/content'
-import { ui } from '~/data'
+import { ui } from '~/data/ui'
 
 withDefaults(defineProps<{
   event: EventItem
@@ -31,7 +31,7 @@ const { locale, t } = useLocale()
         loading="lazy"
         decoding="async"
       >
-      <p class="absolute bottom-2 left-2 max-w-[85%] rounded-sm bg-burgundy-deep/70 px-2 py-1 text-[9px] leading-snug tracking-wide text-ivory/80 backdrop-blur-sm">
+      <p class="absolute bottom-2 left-2 max-w-[85%] rounded-sm bg-burgundy-deep/70 px-2 py-1 text-[9px] leading-snug tracking-wide text-ivory/80">
         {{ t(event.imageCredit) }}
       </p>
     </div>

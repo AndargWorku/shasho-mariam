@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { church, ui, visit } from '~/data'
+import { church } from '~/data/church'
+import { ui } from '~/data/ui'
+import { visit } from '~/data/visit'
 
 const { locale, t } = useLocale()
 

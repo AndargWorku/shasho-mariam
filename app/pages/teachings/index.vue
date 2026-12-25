@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { teachings, ui } from '~/data'
+import { teachings } from '~/data/teachings'
+import { ui } from '~/data/ui'
 
 usePageSeo({
   title: teachings.seo.title,

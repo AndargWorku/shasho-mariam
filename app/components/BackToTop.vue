@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ui } from '~/data'
+import { ui } from '~/data/ui'
 
 const { t } = useLocale()
 const visible = ref(false)

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { findTeaching, teachings, ui } from '~/data'
+import { findTeaching, teachings } from '~/data/teachings'
+import { ui } from '~/data/ui'
 
 const route = useRoute()
 const { locale, t } = useLocale()

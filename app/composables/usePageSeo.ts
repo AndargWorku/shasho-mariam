@@ -1,5 +1,5 @@
 import type { Localized } from '~/types/content'
-import { church } from '~/data'
+import { church } from '~/data/church'
 
 interface SeoOptions {
   title: Localized | string

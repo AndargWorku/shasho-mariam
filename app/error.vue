@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { NuxtError } from '#app'
-import { church, ui } from '~/data'
+import { church } from '~/data/church'
+import { ui } from '~/data/ui'
 
 const props = defineProps<{
   error: NuxtError

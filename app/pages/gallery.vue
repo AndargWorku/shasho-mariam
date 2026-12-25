@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { gallery, ui } from '~/data'
+import { gallery } from '~/data/gallery'
+import { ui } from '~/data/ui'
 
 const { locale, t } = useLocale()
 
