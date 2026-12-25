@@ -4,6 +4,17 @@ import { church, featuredEvents, featuredTeachings, findGalleryItem, gallery, ho
 
 const { locale, t } = useLocale()
 
+useHead({
+  link: [{
+    rel: 'preload',
+    as: 'image',
+    href: '/images/hero-timkat-1920.webp',
+    imagesrcset: '/images/hero-timkat-640.webp 640w, /images/hero-timkat-960.webp 960w, /images/hero-timkat-1920.webp 1920w',
+    imagesizes: '100vw',
+    fetchpriority: 'high',
+  }],
+})
+
 usePageSeo({
   title: home.seo.title,
   description: home.seo.description,
@@ -42,6 +53,8 @@ const lightboxIndex = ref<number | null>(null)
         src="/images/hero-timkat-1920.webp"
         srcset="/images/hero-timkat-640.webp 640w, /images/hero-timkat-960.webp 960w, /images/hero-timkat-1920.webp 1920w"
         sizes="100vw"
+        width="1920"
+        height="1080"
         :alt="t(home.hero.imageAlt)"
         class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
         loading="eager"

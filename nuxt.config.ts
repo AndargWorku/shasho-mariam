@@ -6,7 +6,7 @@ export default defineNuxtConfig({
 
   modules: ['@nuxt/eslint', '@nuxtjs/sitemap', '@nuxtjs/leaflet'],
 
-  css: ['leaflet/dist/leaflet.css', '~/assets/css/main.css'],
+  css: ['~/assets/css/main.css'],
 
   vite: {
     plugins: [tailwindcss()],
@@ -22,6 +22,13 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'theme-color', content: '#701C2C' },
         { name: 'format-detection', content: 'telephone=no' },
+      ],
+      script: [
+        {
+          // Apply the saved theme before first paint to avoid a light-to-dark flash.
+          innerHTML: "try{if(localStorage.getItem('shasho-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}",
+          tagPosition: 'head',
+        },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
@@ -55,7 +62,14 @@ export default defineNuxtConfig({
     exclude: ['/credits'],
   },
 
+  routeRules: {
+    '/_nuxt/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/fonts/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/images/**': { headers: { 'cache-control': 'public, max-age=2592000, stale-while-revalidate=86400' } },
+  },
+
   nitro: {
+    compressPublicAssets: true,
     prerender: {
       crawlLinks: true,
       routes: ['/robots.txt', '/sitemap.xml'],
