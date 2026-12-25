@@ -25,7 +25,9 @@ const { t } = useLocale()
   <section class="dark-surface relative isolate overflow-hidden bg-burgundy-deep text-ivory">
     <img
       v-if="image"
-      :src="largeMediaUrl(image)"
+      :src="smallMediaUrl(image)"
+      :srcset="mediaSrcSet(image)"
+      sizes="100vw"
       :alt="imageAlt ? t(imageAlt) : ''"
       class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       loading="eager"

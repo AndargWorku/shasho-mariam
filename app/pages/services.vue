@@ -60,7 +60,9 @@ usePageSeo({
           <div class="absolute -bottom-4 -left-4 hidden h-40 w-40 border-b-2 border-l-2 border-gold/60 sm:block" aria-hidden="true" />
           <div class="relative overflow-hidden rounded-sm shadow-soft">
             <img
-              :src="largeMediaUrl(services.expect.image)"
+              :src="smallMediaUrl(services.expect.image)"
+              :srcset="mediaSrcSet(services.expect.image)"
+              sizes="(min-width: 448px) 448px, 100vw"
               :alt="t(services.expect.imageAlt)"
               class="aspect-[4/5] w-full object-cover"
               loading="lazy"

@@ -393,18 +393,27 @@ html[lang="am"] {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23701C2C' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M32 10l6 10 11 2-8 8 2 11-11-6-11 6 2-11-8-8 11-2z'/%3E%3Cpath d='M32 22v20M22 32h20'/%3E%3C/g%3E%3C/svg%3E");
 }
 
+/* Scroll-reveal is pure CSS: content is always visible without JS, and
+   browsers without scroll-driven animations simply show it immediately. */
 @utility reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition:
-    opacity 0.75s var(--ease-sacred),
-    transform 0.75s var(--ease-sacred);
-  transition-delay: var(--reveal-delay, 0ms);
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
 }
 
-@utility reveal-visible {
-  opacity: 1;
-  transform: none;
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @utility no-scrollbar {
@@ -428,28 +437,23 @@ html[lang="am"] {
     scroll-behavior: auto !important;
   }
 
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 @media (scripting: none) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 details > summary::-webkit-details-marker {
   display: none;
 }
 
-.page-enter-active,
-.page-leave-active {
+.page-enter-active {
   transition:
-    opacity 0.24s ease,
-    transform 0.24s var(--ease-sacred);
+    opacity 0.2s ease,
+    transform 0.2s var(--ease-sacred);
+}
+
+.page-leave-active {
+  transition: none;
 }
 
 .page-enter-from {
@@ -457,10 +461,6 @@ details > summary::-webkit-details-marker {
   transform: translateY(10px);
 }
 
-.page-leave-to {
-  opacity: 0;
-  transform: translateY(-6px);
-}
 
 .mobile-menu-enter-active,
 .mobile-menu-leave-active {

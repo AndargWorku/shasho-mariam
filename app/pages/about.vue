@@ -43,7 +43,9 @@ usePageSeo({
           <div class="absolute -right-4 -bottom-4 hidden h-40 w-40 border-r-2 border-b-2 border-gold/60 sm:block" aria-hidden="true" />
           <div class="relative overflow-hidden rounded-sm shadow-soft">
             <img
-              :src="largeMediaUrl(about.intro.image)"
+              :src="smallMediaUrl(about.intro.image)"
+              :srcset="mediaSrcSet(about.intro.image)"
+              sizes="(min-width: 448px) 448px, 100vw"
               :alt="t(about.intro.imageAlt)"
               class="aspect-[4/5] w-full object-cover"
               loading="lazy"
@@ -169,7 +171,9 @@ usePageSeo({
           <div class="absolute -top-4 -left-4 hidden h-36 w-36 border-t-2 border-l-2 border-gold/60 sm:block" aria-hidden="true" />
           <div class="relative overflow-hidden rounded-sm border border-gold/30 bg-ivory p-2 shadow-soft">
             <img
-              :src="largeMediaUrl(about.mary.image)"
+              :src="smallMediaUrl(about.mary.image)"
+              :srcset="mediaSrcSet(about.mary.image)"
+              sizes="(min-width: 448px) 448px, 100vw"
               :alt="t(about.mary.imageAlt)"
               class="aspect-[4/5] w-full object-cover"
               loading="lazy"

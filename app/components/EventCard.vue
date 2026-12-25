@@ -25,7 +25,9 @@ const { locale, t } = useLocale()
         : 'aspect-[16/10]'"
     >
       <img
-        :src="mediaUrl(event.image)"
+        :src="smallMediaUrl(event.image)"
+        :srcset="mediaSrcSet(event.image)"
+        :sizes="detailed ? '(min-width: 1024px) 44vw, 100vw' : '(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw'"
         :alt="t(event.imageAlt)"
         class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
         loading="lazy"
